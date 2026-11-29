@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T17:27+00:00",
+ "generated": "2026-11-29T23:16+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -7,6 +7,26 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Aalborg kørt over af Fredericia",
+     "link": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=12946301#liveblog-embed",
+     "published": "2026-11-29T20:51+00:00"
+    },
+    {
+     "title": "Advarer om glatte veje i hele Nordjylland",
+     "link": "https://www.dr.dk/nyheder/seneste/advarer-om-glatte-veje-i-hele-nordjylland",
+     "published": "2026-11-29T20:08+00:00"
+    },
+    {
+     "title": "AGF kroner perfekt uge med ny storsejr",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12945715#liveblog-embed",
+     "published": "2026-11-29T18:51+00:00"
+    },
+    {
+     "title": "Antonelli tager sin tiende sejr foran uheldig holdkammerat",
+     "link": "https://www.dr.dk/sporten/seneste-sport/antonelli-tager-sin-tiende-sejr-foran-uheldig-holdkammerat",
+     "published": "2026-11-29T17:35+00:00"
+    },
     {
      "title": "Hvo inter vover: Chancefattig topkamp ender i nulløsning",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12944254#liveblog-embed",
@@ -61,26 +81,6 @@
      "title": "Varetægtsfængslet for knivtrussel mod fynsk familie",
      "link": "https://www.dr.dk/nyheder/seneste/varetaegtsfaengslet-knivtrussel-mod-fynsk-familie",
      "published": "2026-11-28T20:57+00:00"
-    },
-    {
-     "title": "Årets mindste overraskelse: Pogacar og Vollering kåret til verdens bedste cykelryttere",
-     "link": "https://www.dr.dk/sporten/cykling/norsk-hold-droemmer-om-jonas-vingegaard-og-mads-pedersen?focusId=12936266#liveblog-embed",
-     "published": "2026-11-28T19:54+00:00"
-    },
-    {
-     "title": "Mercedes snupper de to forreste startpladser i Qatar",
-     "link": "https://www.dr.dk/sporten/seneste-sport/mercedes-snupper-de-forreste-startpladser-i-qatar",
-     "published": "2026-11-28T19:23+00:00"
-    },
-    {
-     "title": "19 såret ved demonstration i Albanien",
-     "link": "https://www.dr.dk/nyheder/seneste/19-saaret-ved-demonstration-i-albanien",
-     "published": "2026-11-28T17:54+00:00"
-    },
-    {
-     "title": "Manchester Uniteds krise fortsætter efter ydmygelse på hjemmebane",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12934540#liveblog-embed",
-     "published": "2026-11-28T16:54+00:00"
     }
    ]
   },
@@ -91,6 +91,26 @@
    "status": "ok",
    "items": [
     {
+     "title": "Aalborg kørt over af Fredericia",
+     "link": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=12946301#liveblog-embed",
+     "published": "2026-11-29T20:51+00:00"
+    },
+    {
+     "title": "Advarer om glatte veje i hele Nordjylland",
+     "link": "https://www.dr.dk/nyheder/seneste/advarer-om-glatte-veje-i-hele-nordjylland",
+     "published": "2026-11-29T20:08+00:00"
+    },
+    {
+     "title": "AGF kroner perfekt uge med ny storsejr",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12945715#liveblog-embed",
+     "published": "2026-11-29T18:51+00:00"
+    },
+    {
+     "title": "Antonelli tager sin tiende sejr foran uheldig holdkammerat",
+     "link": "https://www.dr.dk/sporten/seneste-sport/antonelli-tager-sin-tiende-sejr-foran-uheldig-holdkammerat",
+     "published": "2026-11-29T17:35+00:00"
+    },
+    {
      "title": "Hvo inter vover: Chancefattig topkamp ender i nulløsning",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12944254#liveblog-embed",
      "published": "2026-11-29T16:54+00:00"
@@ -144,26 +164,6 @@
      "title": "Varetægtsfængslet for knivtrussel mod fynsk familie",
      "link": "https://www.dr.dk/nyheder/seneste/varetaegtsfaengslet-knivtrussel-mod-fynsk-familie",
      "published": "2026-11-28T20:57+00:00"
-    },
-    {
-     "title": "Årets mindste overraskelse: Pogacar og Vollering kåret til verdens bedste cykelryttere",
-     "link": "https://www.dr.dk/sporten/cykling/norsk-hold-droemmer-om-jonas-vingegaard-og-mads-pedersen?focusId=12936266#liveblog-embed",
-     "published": "2026-11-28T19:54+00:00"
-    },
-    {
-     "title": "Mercedes snupper de to forreste startpladser i Qatar",
-     "link": "https://www.dr.dk/sporten/seneste-sport/mercedes-snupper-de-forreste-startpladser-i-qatar",
-     "published": "2026-11-28T19:23+00:00"
-    },
-    {
-     "title": "19 såret ved demonstration i Albanien",
-     "link": "https://www.dr.dk/nyheder/seneste/19-saaret-ved-demonstration-i-albanien",
-     "published": "2026-11-28T17:54+00:00"
-    },
-    {
-     "title": "Manchester Uniteds krise fortsætter efter ydmygelse på hjemmebane",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12934540#liveblog-embed",
-     "published": "2026-11-28T16:54+00:00"
     }
    ]
   },
@@ -173,6 +173,26 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
    "status": "ok",
    "items": [
+    {
+     "title": "Skal der være flere datacentre i Danmark, hvis de kan fange CO2? Vi har spurgt ministeren",
+     "link": "https://www.dr.dk/nyheder/indland/skal-der-vaere-flere-datacentre-i-danmark-hvis-de-kan-fange-co2-vi-har-spurgt-ministeren",
+     "published": "2026-11-29T20:08+00:00"
+    },
+    {
+     "title": "Bil kørt ind i Netto-butik i København - tre skadet",
+     "link": "https://www.dr.dk/nyheder/indland/bil-koert-ind-i-netto-butik-paa-noerrebro-tre-skadet",
+     "published": "2026-11-29T18:23+00:00"
+    },
+    {
+     "title": "Professor om finanslovsaftale: Gratis rejser til unge, men dårligere offentlig transport for alle andre",
+     "link": "https://www.dr.dk/nyheder/indland/professor-om-finanslovsaftale-gratis-rejser-til-unge-men-daarligere-offentlig-transport-alle-andre",
+     "published": "2026-11-29T18:01+00:00"
+    },
+    {
+     "title": "Muslimske kvinder: Tørklædet er vores eget valg",
+     "link": "https://www.dr.dk/nyheder/indland/reels/muslimske-kvinder-toerklaedet-er-vores-eget-valg",
+     "published": "2026-11-29T17:42+00:00"
+    },
     {
      "title": "Maja er på Vinted om natten: Psykolog kommer med råd til at få dopaminjagten under kontrol",
      "link": "https://www.dr.dk/nyheder/indland/maja-er-paa-vinted-om-natten-psykolog-kommer-med-raad-til-faa-dopaminjagten-under-kontrol",
@@ -227,26 +247,6 @@
      "title": "'Hvis vi havde forstået alarmsignalerne, kunne drabet være undgået'",
      "link": "https://www.dr.dk/nyheder/indland/hvis-vi-havde-forstaaet-alarmsignalerne-kunne-drabet-vaere-undgaaet",
      "published": "2026-11-29T09:32+00:00"
-    },
-    {
-     "title": "November bød på højeste elpris siden 2022",
-     "link": "https://www.dr.dk/nyheder/indland/november-boed-paa-hoejeste-elpris-siden-2022",
-     "published": "2026-11-29T07:23+00:00"
-    },
-    {
-     "title": "Maria har lavet tre underretninger på sin egen søn: 'Han fortæller os, at han gerne vil dø'",
-     "link": "https://www.dr.dk/nyheder/indland/maria-har-lavet-tre-underretninger-paa-sin-egen-soen-han-fortaeller-os-han-gerne-vil-doe",
-     "published": "2026-11-29T07:03+00:00"
-    },
-    {
-     "title": "Det er 'kæmpestort', mener forskeren selv: Udskældte datacentre kan potentielt fange mere CO2, end hele Danmark udleder",
-     "link": "https://www.dr.dk/nyheder/indland/det-er-kaempestort-mener-forskeren-selv-udskaeldte-datacentre-kan-potentielt-fange-mere-co2-end",
-     "published": "2026-11-29T05:20+00:00"
-    },
-    {
-     "title": "Præsident efter syv år med Rusland som nabo: Ordet ’hybridkrig’ er for uskyldigt til at beskrive det, som Putin gør mod os",
-     "link": "https://www.dr.dk/nyheder/udland/praesident-efter-syv-aar-med-rusland-som-nabo-ordet-hybridkrig-er-uskyldigt-til-beskrive-det-som",
-     "published": "2026-11-28T19:29+00:00"
     }
    ]
   },
@@ -423,6 +423,11 @@
    "status": "ok",
    "items": [
     {
+     "title": "Anne-Grethe Bjarup Riis anede ikke, om hun havde en pensionsopsparing. Og endte med at få økonomisk stress",
+     "link": "https://www.dr.dk/nyheder/penge/anne-grethe-bjarup-riis-anede-ikke-om-hun-havde-en-pensionsopsparing-og-endte-med-faa-oekonomisk",
+     "published": "2026-11-29T20:23+00:00"
+    },
+    {
      "title": "Staten skal betale ugyldig gæld tilbage til folk",
      "link": "https://www.dr.dk/nyheder/penge/staten-skal-betale-ugyldig-gaeld-tilbage-til-folk",
      "published": "2026-11-28T12:15+00:00"
@@ -491,11 +496,6 @@
      "title": "Dansk Industri: Amerikanerne bliver de store tabere, hvis Trump indfører endnu en straftold",
      "link": "https://www.dr.dk/nyheder/penge/dansk-industri-amerikanerne-bliver-de-store-tabere-hvis-trump-indfoerer-endnu-en-straftold",
      "published": "2026-11-25T16:12+00:00"
-    },
-    {
-     "title": "Teknologiaktier oplever store fald ved børsåbning i New York",
-     "link": "https://www.dr.dk/nyheder/penge/teknologiaktier-oplever-store-fald-ved-boersaabning-i-new-york",
-     "published": "2026-11-25T15:38+00:00"
     }
    ]
   },
@@ -506,54 +506,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Raphinha blev hattrickhelt for Barca",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/spanskfodbold/raphinha-blev-hattrickhelt-for-barca/11369485",
-     "published": "2026-11-29T17:14+00:00"
+     "title": "74 piskeslag:\nVreden\nvokser",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/vreden-vokser-efter-straf-med-74-piskeslag/11366288",
+     "published": "2026-11-29T22:48+00:00"
     },
     {
-     "title": "Kæmper med boligsalg:\nSus Wilkins og Nicklas Bendtner\ner flyttet i hus",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/kaemper-med-boligsalg-sus-wilkins-og-nicklas-bendtner-er-flyttet-i-hus/11369279",
-     "published": "2026-11-29T16:58+00:00"
+     "title": "Tåregas-amok: \nMelder om blødninger\nog spontane aborter",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/gik-amok-med-taaregas-kvinder-melder-om-bloedninger-og-spontane-aborter/11367236",
+     "published": "2026-11-29T22:33+00:00"
     },
     {
-     "title": "FCK's problem:\nBlev udstillet",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/5-i-fokus-fcks-store-problem-blev-udstillet/11369464",
-     "published": "2026-11-29T16:58+00:00"
+     "title": "Mie Højlund tvunget til at se på: - Meget mærkeligt",
+     "link": "https://ekstrabladet.dk/sport/haandbold/mie-hoejlund-tvunget-til-at-se-paa-meget-maerkeligt/11366393",
+     "published": "2026-11-29T22:33+00:00"
     },
     {
-     "title": "Dykkere sat ind i eftersøgning: Hvor er Karen?",
-     "link": "https://ekstrabladet.dk/krimi/dykkere-sat-ind-i-eftersoegning-hvor-er-karen/11369445",
-     "published": "2026-11-29T16:56+00:00"
+     "title": "Trump jubler over spansk magtskifte: - Han fortjente at tabe",
+     "link": "https://ekstrabladet.dk/nyheder/politik/trump-jubler-over-spansk-magtskifte-han-fortjente-at-tabe/11369822",
+     "published": "2026-11-29T22:22+00:00"
     },
     {
-     "title": "Ramt af nedtur:\n1,2 millioner \ner væk",
-     "link": "https://ekstrabladet.dk/penge/ramt-af-aktienedtur-12-millioner-kroner-forsvundet-i-vaerdi/11367806",
-     "published": "2026-11-29T16:56+00:00"
+     "title": "Spaniens premierminister erkender valgnederlag",
+     "link": "https://ekstrabladet.dk/nyheder/spaniens-premierminister-erkender-valgnederlag/11369818",
+     "published": "2026-11-29T22:10+00:00"
     },
     {
-     "title": "FC København og FC Midtjylland deler i topbrag",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/fc-koebenhavn-og-fc-midtjylland-deler-i-topbrag/11369456",
-     "published": "2026-11-29T16:55+00:00"
+     "title": "Våd kendis-julefrokost: Se alle billederne her",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/vaad-kendis-julefrokost-se-alle-billederne-her/11369580",
+     "published": "2026-11-29T21:49+00:00"
     },
     {
-     "title": "LIVE: Straffespark på Jysk Park!",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/live-straffespark-paa-jysk-park/11369452",
-     "published": "2026-11-29T16:51+00:00"
+     "title": "Slut med bøder: \nBorgmester vil tillade \nulovlig parkering",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/slut-med-dummeboeder-borgmester-vil-tillade-ulovlig-parkering/11368685",
+     "published": "2026-11-29T21:49+00:00"
     },
     {
-     "title": "Absurde scener:\nRasende over \nudskiftning",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/storch-raser-over-udskiftning-jeg-var-klar-til-at-fortsaette/11369447",
-     "published": "2026-11-29T16:47+00:00"
+     "title": "Hyldede FCK:\n- Undskyld!",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/gogorza-praeciserer-udtalelse-jeg-er-en-ulv-i-hjertet/11369792",
+     "published": "2026-11-29T21:40+00:00"
     },
     {
-     "title": "Chok-nederlag\ntil GOG",
-     "link": "https://ekstrabladet.dk/sport/haandbold/foererholdet-gog-taber-overraskende-til-bundhold/11369423",
-     "published": "2026-11-29T16:42+00:00"
+     "title": "Pengeindsprøjtning: \nDybbøl Mølle reddet fra forfald",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/pengeindsproejtning-dybboel-moelle-reddet-fra-forfald/11369471",
+     "published": "2026-11-29T21:39+00:00"
     },
     {
-     "title": "Tungt opkald\ninden kampen",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/lund-afsloerer-tungt-opkald-er-det-saadan-en-dag/11369427",
-     "published": "2026-11-29T16:36+00:00"
+     "title": "Mænd afbrød under hijabmarch: \nNu svarer arrangørerne",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/maend-afbroed-under-hijabmarch-nu-svarer-arrangoererne/11369785",
+     "published": "2026-11-29T21:22+00:00"
     }
    ]
   },
@@ -564,54 +564,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Centerpartiet stemmer ja til at støtte Ulf Kristersson",
-     "link": "https://ekstrabladet.dk/nyheder/centerpartiet-stemmer-ja-til-at-stoette-ulf-kristersson/11369413",
-     "published": "2026-11-29T16:29+00:00"
+     "title": "74 piskeslag:\nVreden\nvokser",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/vreden-vokser-efter-straf-med-74-piskeslag/11366288",
+     "published": "2026-11-29T22:48+00:00"
     },
     {
-     "title": "Kø kaos i lufthavn: Forvent længere ventetid",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/koe-kaos-i-lufthavn-forvent-laengere-ventetid/11369404",
-     "published": "2026-11-29T16:15+00:00"
+     "title": "Tåregas-amok: \nMelder om blødninger\nog spontane aborter",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/gik-amok-med-taaregas-kvinder-melder-om-bloedninger-og-spontane-aborter/11367236",
+     "published": "2026-11-29T22:33+00:00"
     },
     {
-     "title": "Vildt rum-fund",
-     "link": "https://ekstrabladet.dk/nyheder/videnskab/vildt-fund-i-rummet-astronomer-opdager-nyt-himmel-legeme/11367867",
-     "published": "2026-11-29T15:32+00:00"
+     "title": "Trump jubler over spansk magtskifte: - Han fortjente at tabe",
+     "link": "https://ekstrabladet.dk/nyheder/politik/trump-jubler-over-spansk-magtskifte-han-fortjente-at-tabe/11369822",
+     "published": "2026-11-29T22:22+00:00"
     },
     {
-     "title": "Ny rapport: Advarer om russisk sabotage med mange ofre",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/ny-rapport-advarer-om-russisk-sabotage-med-mange-ofre/11368997",
-     "published": "2026-11-29T15:11+00:00"
+     "title": "Spaniens premierminister erkender valgnederlag",
+     "link": "https://ekstrabladet.dk/nyheder/spaniens-premierminister-erkender-valgnederlag/11369818",
+     "published": "2026-11-29T22:10+00:00"
     },
     {
-     "title": "Spotter mystisk skabning dybt inde i regnskoven",
-     "link": "https://ekstrabladet.dk/nyheder/videnskab/for-foerste-gang-i-85-aar-forskere-spotter-mystisk-skabning-dybt-inde-i-regnskoven/11368746",
-     "published": "2026-11-29T14:40+00:00"
+     "title": "Slut med bøder: \nBorgmester vil tillade \nulovlig parkering",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/slut-med-dummeboeder-borgmester-vil-tillade-ulovlig-parkering/11368685",
+     "published": "2026-11-29T21:49+00:00"
     },
     {
-     "title": "Blå partier kritiserer \"højrød\" finanslov",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/blaa-partier-kritiserer-hoejroed-finanslov/11369257",
-     "published": "2026-11-29T14:32+00:00"
+     "title": "Pengeindsprøjtning: \nDybbøl Mølle reddet fra forfald",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/pengeindsproejtning-dybboel-moelle-reddet-fra-forfald/11369471",
+     "published": "2026-11-29T21:39+00:00"
     },
     {
-     "title": "Ny finanslov:\nHer er vinderne - \nog taberne",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/ny-finanslov-her-er-vinderne-og-taberne/11369174",
-     "published": "2026-11-29T12:59+00:00"
+     "title": "Mænd afbrød under hijabmarch: \nNu svarer arrangørerne",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/maend-afbroed-under-hijabmarch-nu-svarer-arrangoererne/11369785",
+     "published": "2026-11-29T21:22+00:00"
     },
     {
-     "title": "Langballe: 'Hvem er finansloven til for?'",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/langballe-hvem-er-finansloven-til-for/11369172",
-     "published": "2026-11-29T12:32+00:00"
+     "title": "Kæmpe strømnedbrud lammer byer",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/kaempe-stroemnedbrud-lammer-byer/11369782",
+     "published": "2026-11-29T21:04+00:00"
     },
     {
-     "title": "Medie: Iran brugte Starlink mod USA",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/medie-iran-brugte-starlink-mod-usa/11368966",
-     "published": "2026-11-29T12:10+00:00"
+     "title": "Ny undersøgelse:\nVandstanden\nfaldt markant",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/de-varmeste-aar-nogensinde-vandstanden-faldt-markant/11367571",
+     "published": "2026-11-29T20:51+00:00"
     },
     {
-     "title": "Chauffør fra \nskandalefirma \ntiltalt",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/student-fik-kraniebrud-og-hjernebloedning-nu-er-chauffoer-fra-skandalefirma-tiltalt/11367466",
-     "published": "2026-11-29T11:38+00:00"
+     "title": "Millioner at \nhente op til jul",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/rejsekortet-ring-efter-dine-rejsekort-penge/11365983",
+     "published": "2026-11-29T20:30+00:00"
     }
    ]
   },
@@ -622,54 +622,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Politiet leder stadig efter Karen: Søger med dykkere og droner",
-     "link": "https://www.bt.dk/krimi/politiet-leder-stadig-efter-karen-soeger-med-dykkere-og-droner?referrer=RSS",
-     "published": "2026-11-29T17:16+00:00"
+     "title": "Israel godkender første internationale styrke i Gazastriben",
+     "link": "https://www.bt.dk/udland/israel-godkender-foerste-internationale-styrke-i-gazastriben?referrer=RSS",
+     "published": "2026-11-29T23:13+00:00"
     },
     {
-     "title": "SpaceX: Historie om Irans brug af Starlink er åbenlyst forkert",
-     "link": "https://www.bt.dk/udland/spacex-historie-om-irans-brug-af-starlink-er-aabenlyst-forkert?referrer=RSS",
-     "published": "2026-11-29T17:15+00:00"
+     "title": "Hober sig op i hele landet: Det flyder med dem",
+     "link": "https://www.bt.dk/nyheder/hober-sig-op-i-hele-landet-det-flyder-med-dem?referrer=RSS",
+     "published": "2026-11-29T22:46+00:00"
     },
     {
-     "title": "Centerpartiet stemmer ja til at støtte Ulf Kristersson",
-     "link": "https://www.bt.dk/udland/centerpartiet-stemmer-ja-til-at-stoette-ulf-kristersson?referrer=RSS",
-     "published": "2026-11-29T17:08+00:00"
+     "title": "Trump og Meloni glæder sig over spansk sejr til højrefløjen",
+     "link": "https://www.bt.dk/udland/trump-og-meloni-glaeder-sig-over-spansk-sejr-til-hoejrefloejen?referrer=RSS",
+     "published": "2026-11-29T22:45+00:00"
     },
     {
-     "title": "Finanslov giver milliontilskud til fregat og LGBT+-museum",
-     "link": "https://www.bt.dk/politik/finanslov-giver-milliontilskud-til-fregat-og-lgbt-museum?referrer=RSS",
-     "published": "2026-11-29T17:08+00:00"
+     "title": "DMI advarer: Bliver glat i én landsdel",
+     "link": "https://www.bt.dk/vejret/dmi-advarer-bliver-glat-i-en-landsdel?referrer=RSS",
+     "published": "2026-11-29T22:43+00:00"
     },
     {
-     "title": "Schweiziske vælgere stemmer for at lempe regler for våbeneksport",
-     "link": "https://www.bt.dk/udland/schweiziske-vaelgere-stemmer-for-at-lempe-regler-for-vaabeneksport?referrer=RSS",
-     "published": "2026-11-29T17:04+00:00"
+     "title": "Søren Gade med kontant afsked: 'Jeg vil hellere have en rodbehandling'",
+     "link": "https://www.bt.dk/politik/soeren-gade-med-kontant-afsked-jeg-vil-hellere-have-en-rodbehandling?referrer=RSS",
+     "published": "2026-11-29T22:39+00:00"
     },
     {
-     "title": "Israel vil kræve første dødsstraf mod palæstinenser efter ny lov",
-     "link": "https://www.bt.dk/udland/israel-vil-kraeve-foerste-doedsstraf-mod-palaestinenser-efter-ny-lov?referrer=RSS",
-     "published": "2026-11-29T16:13+00:00"
+     "title": "Pedro Sánchez erkender nederlag ved valg i Spanien",
+     "link": "https://www.bt.dk/udland/pedro-sanchez-erkender-nederlag-ved-valg-i-spanien?referrer=RSS",
+     "published": "2026-11-29T22:38+00:00"
     },
     {
-     "title": "Over 45 procent har stemt ved spansk valg",
-     "link": "https://www.bt.dk/udland/over-45-procent-har-stemt-ved-spansk-valg?referrer=RSS",
-     "published": "2026-11-29T16:06+00:00"
+     "title": "Konservativt parti får flest stemmer ved valg i Spanien",
+     "link": "https://www.bt.dk/udland/konservativt-parti-faar-flest-stemmer-ved-valg-i-spanien?referrer=RSS",
+     "published": "2026-11-29T22:28+00:00"
     },
     {
-     "title": "Vandt milliongevinst – så blev han anholdt og udvist",
-     "link": "https://www.bt.dk/udland/vandt-milliongevinst--saa-blev-han-anholdt-og-udvist?referrer=RSS",
-     "published": "2026-11-29T15:55+00:00"
+     "title": "Trump jubler over spansk valgnederlag: 'Han fortjener at tabe'",
+     "link": "https://www.bt.dk/udland/trump-jubler-over-spansk-valgnederlag-han-fortjener-at-tabe?referrer=RSS",
+     "published": "2026-11-29T21:52+00:00"
     },
     {
-     "title": "11 kulminearbejdere kidnappet og dræbt",
-     "link": "https://www.bt.dk/udland/11-kulminearbejdere-kidnappet-og-draebt?referrer=RSS",
-     "published": "2026-11-29T15:39+00:00"
+     "title": "Ukrainsk utilfredshed: Udskift Kushner og Witkoff",
+     "link": "https://www.bt.dk/udland/ukrainsk-utilfredshed-udskift-kushner-og-witkoff?referrer=RSS",
+     "published": "2026-11-29T21:43+00:00"
     },
     {
-     "title": "Ægtepar fanget på altan: Måtte reddes af brandfolk",
-     "link": "https://www.bt.dk/krimi/aegtepar-fanget-paa-altan-maatte-reddes-af-brandfolk?referrer=RSS",
-     "published": "2026-11-29T15:27+00:00"
+     "title": "Højrefløjen erklærer sejr: Sánchez er færdig!",
+     "link": "https://www.bt.dk/udland/hoejrefloejen-erklaerer-sejr-sanchez-er-faerdig?referrer=RSS",
+     "published": "2026-11-29T21:19+00:00"
     }
    ]
   },
@@ -680,54 +680,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Barcelona udnytter Reals svipser med Raphinha som hattrickhelt",
-     "link": "https://www.bt.dk/fodbold/barcelona-udnytter-reals-svipser-med-raphinha-som-hattrickhelt?referrer=RSS",
-     "published": "2026-11-29T17:25+00:00"
+     "title": "Israel godkender første internationale styrke i Gazastriben",
+     "link": "https://www.bt.dk/udland/israel-godkender-foerste-internationale-styrke-i-gazastriben?referrer=RSS",
+     "published": "2026-11-29T23:13+00:00"
     },
     {
-     "title": "Politiet leder stadig efter Karen: Søger med dykkere og droner",
-     "link": "https://www.bt.dk/krimi/politiet-leder-stadig-efter-karen-soeger-med-dykkere-og-droner?referrer=RSS",
-     "published": "2026-11-29T17:16+00:00"
+     "title": "Hober sig op i hele landet: Det flyder med dem",
+     "link": "https://www.bt.dk/nyheder/hober-sig-op-i-hele-landet-det-flyder-med-dem?referrer=RSS",
+     "published": "2026-11-29T22:46+00:00"
     },
     {
-     "title": "SpaceX: Historie om Irans brug af Starlink er åbenlyst forkert",
-     "link": "https://www.bt.dk/udland/spacex-historie-om-irans-brug-af-starlink-er-aabenlyst-forkert?referrer=RSS",
-     "published": "2026-11-29T17:15+00:00"
+     "title": "Trump og Meloni glæder sig over spansk sejr til højrefløjen",
+     "link": "https://www.bt.dk/udland/trump-og-meloni-glaeder-sig-over-spansk-sejr-til-hoejrefloejen?referrer=RSS",
+     "published": "2026-11-29T22:45+00:00"
     },
     {
-     "title": "Centerpartiet stemmer ja til at støtte Ulf Kristersson",
-     "link": "https://www.bt.dk/udland/centerpartiet-stemmer-ja-til-at-stoette-ulf-kristersson?referrer=RSS",
-     "published": "2026-11-29T17:08+00:00"
+     "title": "DMI advarer: Bliver glat i én landsdel",
+     "link": "https://www.bt.dk/vejret/dmi-advarer-bliver-glat-i-en-landsdel?referrer=RSS",
+     "published": "2026-11-29T22:43+00:00"
     },
     {
-     "title": "Finanslov giver milliontilskud til fregat og LGBT+-museum",
-     "link": "https://www.bt.dk/politik/finanslov-giver-milliontilskud-til-fregat-og-lgbt-museum?referrer=RSS",
-     "published": "2026-11-29T17:08+00:00"
+     "title": "Søren Gade med kontant afsked: 'Jeg vil hellere have en rodbehandling'",
+     "link": "https://www.bt.dk/politik/soeren-gade-med-kontant-afsked-jeg-vil-hellere-have-en-rodbehandling?referrer=RSS",
+     "published": "2026-11-29T22:39+00:00"
     },
     {
-     "title": "Schweiziske vælgere stemmer for at lempe regler for våbeneksport",
-     "link": "https://www.bt.dk/udland/schweiziske-vaelgere-stemmer-for-at-lempe-regler-for-vaabeneksport?referrer=RSS",
-     "published": "2026-11-29T17:04+00:00"
+     "title": "Pedro Sánchez erkender nederlag ved valg i Spanien",
+     "link": "https://www.bt.dk/udland/pedro-sanchez-erkender-nederlag-ved-valg-i-spanien?referrer=RSS",
+     "published": "2026-11-29T22:38+00:00"
     },
     {
-     "title": "FCK og FCM deler pointene i Superligaens topbrag",
-     "link": "https://www.bt.dk/fodbold/fck-og-fcm-deler-pointene-i-superligaens-topbrag?referrer=RSS",
-     "published": "2026-11-29T17:01+00:00"
+     "title": "'100 knive’-Kamilla Seidler opdagede, hun havde kendt sin mand i 10 år",
+     "link": "https://www.bt.dk/danske-kendte/100-knive-kamilla-seidler-opdagede-hun-havde-kendt-sin-mand-i-10-aar?referrer=RSS",
+     "published": "2026-11-29T22:37+00:00"
     },
     {
-     "title": "B.T.s dom: Groteske billeder - en langemand til magthaverne",
-     "link": "https://www.bt.dk/fodbold/bts-dom-groteske-billeder-en-langemand-til-magthaverne?referrer=RSS",
-     "published": "2026-11-29T16:52+00:00"
+     "title": "Konservativt parti får flest stemmer ved valg i Spanien",
+     "link": "https://www.bt.dk/udland/konservativt-parti-faar-flest-stemmer-ved-valg-i-spanien?referrer=RSS",
+     "published": "2026-11-29T22:28+00:00"
     },
     {
-     "title": "Legendarisk værtspar tilbage i den røde sofa efter 30 år",
-     "link": "https://www.bt.dk/danske-kendte/legendarisk-vaertspar-tilbage-i-den-roede-sofa-efter-30-aar?referrer=RSS",
-     "published": "2026-11-29T16:37+00:00"
+     "title": "Gogorza afviser tvivl om klubloyalitet efter FCK-kommentar",
+     "link": "https://www.bt.dk/fodbold/gogorza-afviser-tvivl-om-klubloyalitet-efter-fck-kommentar?referrer=RSS",
+     "published": "2026-11-29T22:18+00:00"
     },
     {
-     "title": "LIVE: Følg topbraget i Premier League mellem Arsenal og Manchester City",
-     "link": "https://www.bt.dk/fodbold/live-foelg-topbraget-i-premier-league-mellem-arsenal-og-manchester-city?referrer=RSS",
-     "published": "2026-11-29T16:22+00:00"
+     "title": "Italien holder fast i Davis Cup-tronen",
+     "link": "https://www.bt.dk/tennis/italien-holder-fast-i-davis-cup-tronen?referrer=RSS",
+     "published": "2026-11-29T22:04+00:00"
     }
    ]
   }
