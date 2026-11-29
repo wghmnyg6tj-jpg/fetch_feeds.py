@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T20:24+00:00",
+ "generated": "2026-11-29T01:27+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -7,6 +7,21 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Mikkel Kessler vinder enstemmigt i spektakulært comeback",
+     "link": "https://www.dr.dk/sporten/boksning/mikkel-kessler-goer-comeback-i-bokseringen-efter-13-aar?focusId=12937897#liveblog-embed",
+     "published": "2026-11-28T23:33+00:00"
+    },
+    {
+     "title": "Politiet advarer om glatte veje i det syd- og sønderjyske",
+     "link": "https://www.dr.dk/nyheder/seneste/politiet-advarer-om-glatte-veje-i-det-syd-og-soenderjyske",
+     "published": "2026-11-28T23:21+00:00"
+    },
+    {
+     "title": "Varetægtsfængslet for knivtrussel mod fynsk familie",
+     "link": "https://www.dr.dk/nyheder/seneste/varetaegtsfaengslet-knivtrussel-mod-fynsk-familie",
+     "published": "2026-11-28T20:57+00:00"
+    },
     {
      "title": "Årets mindste overraskelse: Pogacar og Vollering kåret til verdens bedste cykelryttere",
      "link": "https://www.dr.dk/sporten/cykling/norsk-hold-droemmer-om-jonas-vingegaard-og-mads-pedersen?focusId=12936266#liveblog-embed",
@@ -66,21 +81,6 @@
      "title": "Politiet anholder person efter uroligheder mellem ishockeyfans",
      "link": "https://www.dr.dk/nyheder/seneste/politiet-anholder-person-efter-uroligheder-mellem-ishockeyfans",
      "published": "2026-11-28T02:35+00:00"
-    },
-    {
-     "title": "USA angriber fartøj i Omanbugten",
-     "link": "https://www.dr.dk/nyheder/seneste/usa-angriber-fartoej-i-omanbugten",
-     "published": "2026-11-27T18:31+00:00"
-    },
-    {
-     "title": "15-årig død efter trafikulykke i tirsdags",
-     "link": "https://www.dr.dk/nyheder/seneste/15-aarig-doed-efter-trafikulykke-i-tirsdags",
-     "published": "2026-11-27T17:38+00:00"
-    },
-    {
-     "title": "Otte migranter døde i forsøget på at nå Europa",
-     "link": "https://www.dr.dk/nyheder/seneste/otte-migranter-doede-i-forsoeget-paa-naa-europa",
-     "published": "2026-11-27T16:21+00:00"
     }
    ]
   },
@@ -91,6 +91,21 @@
    "status": "ok",
    "items": [
     {
+     "title": "Mikkel Kessler vinder enstemmigt i spektakulært comeback",
+     "link": "https://www.dr.dk/sporten/boksning/mikkel-kessler-goer-comeback-i-bokseringen-efter-13-aar?focusId=12937897#liveblog-embed",
+     "published": "2026-11-28T23:33+00:00"
+    },
+    {
+     "title": "Politiet advarer om glatte veje i det syd- og sønderjyske",
+     "link": "https://www.dr.dk/nyheder/seneste/politiet-advarer-om-glatte-veje-i-det-syd-og-soenderjyske",
+     "published": "2026-11-28T23:21+00:00"
+    },
+    {
+     "title": "Varetægtsfængslet for knivtrussel mod fynsk familie",
+     "link": "https://www.dr.dk/nyheder/seneste/varetaegtsfaengslet-knivtrussel-mod-fynsk-familie",
+     "published": "2026-11-28T20:57+00:00"
+    },
+    {
      "title": "Årets mindste overraskelse: Pogacar og Vollering kåret til verdens bedste cykelryttere",
      "link": "https://www.dr.dk/sporten/cykling/norsk-hold-droemmer-om-jonas-vingegaard-og-mads-pedersen?focusId=12936266#liveblog-embed",
      "published": "2026-11-28T19:54+00:00"
@@ -149,21 +164,6 @@
      "title": "Politiet anholder person efter uroligheder mellem ishockeyfans",
      "link": "https://www.dr.dk/nyheder/seneste/politiet-anholder-person-efter-uroligheder-mellem-ishockeyfans",
      "published": "2026-11-28T02:35+00:00"
-    },
-    {
-     "title": "USA angriber fartøj i Omanbugten",
-     "link": "https://www.dr.dk/nyheder/seneste/usa-angriber-fartoej-i-omanbugten",
-     "published": "2026-11-27T18:31+00:00"
-    },
-    {
-     "title": "15-årig død efter trafikulykke i tirsdags",
-     "link": "https://www.dr.dk/nyheder/seneste/15-aarig-doed-efter-trafikulykke-i-tirsdags",
-     "published": "2026-11-27T17:38+00:00"
-    },
-    {
-     "title": "Otte migranter døde i forsøget på at nå Europa",
-     "link": "https://www.dr.dk/nyheder/seneste/otte-migranter-doede-i-forsoeget-paa-naa-europa",
-     "published": "2026-11-27T16:21+00:00"
     }
    ]
   },
@@ -257,6 +257,11 @@
    "status": "ok",
    "items": [
     {
+     "title": "Arabisk parti i Israel betegner Hamas som terrorgruppe",
+     "link": "https://www.dr.dk/nyheder/udland/arabisk-parti-i-israel-betegner-hamas-som-terrorgruppe",
+     "published": "2026-11-28T22:18+00:00"
+    },
+    {
      "title": "Titusindvis samlet til pro-EU-demonstration i Georgien: 'Vi vil blive ved med at kæmpe'",
      "link": "https://www.dr.dk/nyheder/udland/titusindvis-samlet-til-pro-eu-demonstration-i-georgien-vi-vil-blive-ved-med-kaempe",
      "published": "2026-11-28T20:03+00:00"
@@ -325,11 +330,6 @@
      "title": "Korrespondent om valg i Spanien: 'Det vækker frygten for, at fascismen bliver vakt til live igen'",
      "link": "https://www.dr.dk/nyheder/udland/korrespondent-om-valg-i-spanien-det-vaekker-frygten-fascismen-bliver-vakt-til-live-igen",
      "published": "2026-11-27T20:51+00:00"
-    },
-    {
-     "title": "Mette Frederiksens ord vækker opsigt i Frankrig",
-     "link": "https://www.dr.dk/nyheder/udland/reels/mette-frederiksens-ord-vaekker-opsigt-i-frankrig",
-     "published": "2026-11-27T16:03+00:00"
     }
    ]
   },
@@ -506,54 +506,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Klar besked: - Det findes ikke!",
-     "link": "https://ekstrabladet.dk/sport/haandbold/klar-besked-fra-mathias-gidsel-det-findes-ikke/11367434",
-     "published": "2026-11-28T20:05+00:00"
+     "title": "Gigantisk brøler:\n- Kæft nogle idioter!",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/boksning/gigantisk-broeler-i-hallen-kaeft-nogle-idioter/11368905",
+     "published": "2026-11-29T00:07+00:00"
     },
     {
-     "title": "Uniteds historiske kollaps: Rekorderne står i kø",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/uniteds-historiske-kollaps-rekorderne-staar-i-koe/11368724",
-     "published": "2026-11-28T20:01+00:00"
+     "title": "Brasilianere sikrer sig fjerde sejr i Sydamerikas største turnering",
+     "link": "https://ekstrabladet.dk/sport/fodbold/brasilianere-sikrer-sig-fjerde-sejr-i-sydamerikas-stoerste-turnering/11368882",
+     "published": "2026-11-28T23:54+00:00"
     },
     {
-     "title": "Familiefar solgte sex i skjul",
-     "link": "https://ekstrabladet.dk/sex_og_samliv/familiefar-solgte-sex-i-skjul/11357996",
-     "published": "2026-11-28T19:53+00:00"
+     "title": "Spektakulært fund",
+     "link": "https://ekstrabladet.dk/nyheder/videnskab/ikke-set-i-100-aar-spektakulaert-vikingetids-fund/11368740",
+     "published": "2026-11-28T23:41+00:00"
     },
     {
-     "title": "Massivt til stede: Luk døre og vinduer",
-     "link": "https://ekstrabladet.dk/krimi/massivt-til-stede-luk-doere-og-vinduer/11368790",
-     "published": "2026-11-28T19:31+00:00"
+     "title": "Mikkel Kessler sejrer overbevisende i comeback",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/boksning/mikkel-kessler-sejrer-overbevisende-i-comeback/11368854",
+     "published": "2026-11-28T23:22+00:00"
     },
     {
-     "title": "Janni Ree afslører:\n- Jeg blev slået",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/janni-ree-melder-ud-blev-slaaet-under-optagelser-paa-forsidefruerne/11368650",
-     "published": "2026-11-28T19:25+00:00"
+     "title": "Rødt og pibekoncert: Real Madrid skuffede fælt mod Alaves",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/spanskfodbold/roedt-og-pibekoncert-real-madrid-skuffede-faelt-mod-alaves/11368862",
+     "published": "2026-11-28T22:08+00:00"
     },
     {
-     "title": "Isaksen og Provstgaard sænkede Torino",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/italienskfodbold/isaksen-og-provstgaard-saenkede-torino/11368760",
-     "published": "2026-11-28T19:23+00:00"
+     "title": "Anders Hemmingsens Instagram-profil forsvandt: - Det bliver dyrt",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/anders-hemmingsens-instagram-profil-forsvandt-det-bliver-dyrt/11368762",
+     "published": "2026-11-28T22:04+00:00"
     },
     {
-     "title": "AFD-dronning \ntaler ud om \nsin seksualitet",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/afd-dronning-taler-ud-om-seksualitet-jeg-finder-ogsaa-maend-attraktive/11367577",
-     "published": "2026-11-28T19:20+00:00"
+     "title": "Genoa var chanceløse mod Inter",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/italienskfodbold/genoa-var-chanceloese-mod-inter/11368856",
+     "published": "2026-11-28T21:51+00:00"
     },
     {
-     "title": "Mercedes snupper de to forreste startpladser i Qatar",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/motorsport/mercedes-snupper-de-to-forreste-startpladser-i-qatar/11368768",
-     "published": "2026-11-28T19:13+00:00"
+     "title": "Største fald:\n29 milliarder \ner væk",
+     "link": "https://ekstrabladet.dk/penge/coloplast-familiens-formue-falder-29-milliarder/11368364",
+     "published": "2026-11-28T21:41+00:00"
     },
     {
-     "title": "Hvem arver \ndit Rejsekort?",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/rejsekortet-hent-pengene-ellers-faar-andre-dem/11365341",
-     "published": "2026-11-28T19:05+00:00"
+     "title": "Nazimarch i Stockholm: Én anholdt",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/nazi-demo-i-stockholm-en-anholdt/11368783",
+     "published": "2026-11-28T21:41+00:00"
     },
     {
-     "title": "TDC ramt af sikkerhedsbrud hos teleudbyder",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/tdc-ramt-af-sikkerhedsbrud-hos-teleudbyder/11368751",
-     "published": "2026-11-28T18:47+00:00"
+     "title": "Politiet efterlyser 14-årig: \n'Vi er bekymret'",
+     "link": "https://ekstrabladet.dk/krimi/politiet-efterlyser-14-aarig-vi-er-bekymret/11368830",
+     "published": "2026-11-28T20:47+00:00"
     }
    ]
   },
@@ -563,6 +563,16 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Spektakulært fund",
+     "link": "https://ekstrabladet.dk/nyheder/videnskab/ikke-set-i-100-aar-spektakulaert-vikingetids-fund/11368740",
+     "published": "2026-11-28T23:41+00:00"
+    },
+    {
+     "title": "Nazimarch i Stockholm: Én anholdt",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/nazi-demo-i-stockholm-en-anholdt/11368783",
+     "published": "2026-11-28T21:41+00:00"
+    },
     {
      "title": "AFD-dronning \ntaler ud om \nsin seksualitet",
      "link": "https://ekstrabladet.dk/nyheder/Udland/afd-dronning-taler-ud-om-seksualitet-jeg-finder-ogsaa-maend-attraktive/11367577",
@@ -602,16 +612,6 @@
      "title": "Finanslov på vej: Indkalder til pressemøde",
      "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/finanslov-paa-vej-indkalder-til-pressemoede/11368526",
      "published": "2026-11-28T13:39+00:00"
-    },
-    {
-     "title": "3,2 millioner husstande får fysisk pjece med opdaterede kriseråd",
-     "link": "https://ekstrabladet.dk/nyheder/politik/32-millioner-husstande-faar-fysisk-pjece-med-opdaterede-kriseraad/11368474",
-     "published": "2026-11-28T12:54+00:00"
-    },
-    {
-     "title": "Netop udgivet: Bidens bog flopper",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/netop-landet-paa-hylderne-bidens-bog-flopper/11368369",
-     "published": "2026-11-28T12:38+00:00"
     }
    ]
   },
@@ -622,54 +622,54 @@
    "status": "ok",
    "items": [
     {
+     "title": "Zelenskyj vil begrænse mediers dækning af angreb på infrastruktur",
+     "link": "https://www.bt.dk/udland/zelenskyj-vil-begraense-mediers-daekning-af-angreb-paa-infrastruktur?referrer=RSS",
+     "published": "2026-11-29T01:11+00:00"
+    },
+    {
+     "title": "Australsk mand får tapperhedsmedalje for at gribe ind i masseskyderi",
+     "link": "https://www.bt.dk/udland/australsk-mand-faar-tapperhedsmedalje-for-at-gribe-ind-i-masseskyderi?referrer=RSS",
+     "published": "2026-11-29T00:40+00:00"
+    },
+    {
+     "title": "DMI advarer: 'Det er ikke noget, man skal spøge med'",
+     "link": "https://www.bt.dk/vejret/dmi-advarer-det-er-ikke-noget-man-skal-spoege-med?referrer=RSS",
+     "published": "2026-11-28T23:30+00:00"
+    },
+    {
+     "title": "Trumps svigersøn storroser Putin: 'Det er tankevækkende'",
+     "link": "https://www.bt.dk/udland/trumps-svigersoen-storroser-putin-det-er-tankevaekkende?referrer=RSS",
+     "published": "2026-11-28T22:07+00:00"
+    },
+    {
+     "title": "Arabisk parti i Israel betegner Hamas som terrorgruppe",
+     "link": "https://www.bt.dk/udland/arabisk-parti-i-israel-betegner-hamas-som-terrorgruppe?referrer=RSS",
+     "published": "2026-11-28T21:21+00:00"
+    },
+    {
+     "title": "Kærestepar fængslet for hjemmerøveri mod familie på Fyn",
+     "link": "https://www.bt.dk/krimi/kaerestepar-faengslet-for-hjemmeroeveri-mod-familie-paa-fyn?referrer=RSS",
+     "published": "2026-11-28T21:04+00:00"
+    },
+    {
+     "title": "Video går verden rundt: Utroligt syn",
+     "link": "https://www.bt.dk/udland/video-gaar-verden-rundt-utroligt-syn?referrer=RSS",
+     "published": "2026-11-28T21:02+00:00"
+    },
+    {
+     "title": "14-årig pige forsvundet: 'Vi er bekymret'",
+     "link": "https://www.bt.dk/krimi/14-aarig-pige-forsvundet-vi-er-bekymret?referrer=RSS",
+     "published": "2026-11-28T20:43+00:00"
+    },
+    {
+     "title": "Rekordlav pålidelighed: Direktør beklager",
+     "link": "https://www.bt.dk/samfund/rekordlav-paalidelighed-direktoer-beklager?referrer=RSS",
+     "published": "2026-11-28T20:35+00:00"
+    },
+    {
      "title": "Titusindvis samlet til pro-EU-demonstration i Georgien",
      "link": "https://www.bt.dk/udland/titusindvis-samlet-til-pro-eu-demonstration-i-georgien?referrer=RSS",
      "published": "2026-11-28T20:06+00:00"
-    },
-    {
-     "title": "Jordskælv rammer Los Angeles: ‘Et af de kraftigste’",
-     "link": "https://www.bt.dk/udland/jordskaelv-rammer-los-angeles-et-af-de-kraftigste?referrer=RSS",
-     "published": "2026-11-28T19:53+00:00"
-    },
-    {
-     "title": "Netanyahu vil give rival premierministerpost først i foreslået rotation",
-     "link": "https://www.bt.dk/udland/netanyahu-vil-give-rival-premierministerpost-foerst-i-foreslaaet-rotation?referrer=RSS",
-     "published": "2026-11-28T19:45+00:00"
-    },
-    {
-     "title": "Brudt ud i brand: Politiet opfordrer til at blive indendøre",
-     "link": "https://www.bt.dk/krimi/brudt-ud-i-brand-politiet-opfordrer-til-at-blive-indendoere?referrer=RSS",
-     "published": "2026-11-28T19:38+00:00"
-    },
-    {
-     "title": "TDC ramt af sikkerhedsbrud hos teleudbyder",
-     "link": "https://www.bt.dk/samfund/tdc-ramt-af-sikkerhedsbrud-hos-teleudbyder?referrer=RSS",
-     "published": "2026-11-28T19:24+00:00"
-    },
-    {
-     "title": "Utøya-overlever taler ud til B.T.: Mette Frederiksen legitimerer Breiviks retorik",
-     "link": "https://www.bt.dk/debat/utoeya-overlever-taler-ud-til-bt-mette-frederiksen-legitimerer-breiviks-retorik?referrer=RSS",
-     "published": "2026-11-28T19:05+00:00"
-    },
-    {
-     "title": "TV 2 i ny brøler: 'Dybt beklagelig'",
-     "link": "https://www.bt.dk/nyheder/tv-2-i-ny-broeler-dybt-beklagelig?referrer=RSS",
-     "published": "2026-11-28T18:45+00:00"
-    },
-    {
-     "title": "Motorvej helt spærret: Find andre veje",
-     "link": "https://www.bt.dk/trafik/motorvej-helt-spaerret-find-andre-veje?referrer=RSS",
-     "published": "2026-11-28T17:37+00:00"
-    },
-    {
-     "title": "Putin afslører nyt våben",
-     "link": "https://www.bt.dk/udland/putin-afsloerer-nyt-vaaben?referrer=RSS",
-     "published": "2026-11-28T17:34+00:00"
-    },
-    {
-     "title": "17 er såret ved demonstration mod Albaniens regering",
-     "link": "https://www.bt.dk/udland/17-er-saaret-ved-demonstration-mod-albaniens-regering?referrer=RSS",
-     "published": "2026-11-28T17:14+00:00"
     }
    ]
   },
@@ -680,54 +680,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Lotte Heise tager selv maden med til julemiddag hos sin søn: 'Så drikker jeg rødvin med de andre'",
-     "link": "https://www.bt.dk/danske-kendte/lotte-heise-tager-selv-maden-med-til-julemiddag-hos-sin-soen-saa-drikker-jeg-roedvin-med-de-andre?referrer=RSS",
-     "published": "2026-11-28T20:15+00:00"
+     "title": "Zelenskyj vil begrænse mediers dækning af angreb på infrastruktur",
+     "link": "https://www.bt.dk/udland/zelenskyj-vil-begraense-mediers-daekning-af-angreb-paa-infrastruktur?referrer=RSS",
+     "published": "2026-11-29T01:11+00:00"
     },
     {
-     "title": "Titusindvis samlet til pro-EU-demonstration i Georgien",
-     "link": "https://www.bt.dk/udland/titusindvis-samlet-til-pro-eu-demonstration-i-georgien?referrer=RSS",
-     "published": "2026-11-28T20:06+00:00"
+     "title": "Australsk mand får tapperhedsmedalje for at gribe ind i masseskyderi",
+     "link": "https://www.bt.dk/udland/australsk-mand-faar-tapperhedsmedalje-for-at-gribe-ind-i-masseskyderi?referrer=RSS",
+     "published": "2026-11-29T00:40+00:00"
     },
     {
-     "title": "Jordskælv rammer Los Angeles: ‘Et af de kraftigste’",
-     "link": "https://www.bt.dk/udland/jordskaelv-rammer-los-angeles-et-af-de-kraftigste?referrer=RSS",
-     "published": "2026-11-28T19:53+00:00"
+     "title": "Kessler nægter at spå om fremtiden efter sejr i comeback",
+     "link": "https://www.bt.dk/boksning/kessler-naegter-at-spaa-om-fremtiden-efter-sejr-i-comeback?referrer=RSS",
+     "published": "2026-11-29T00:37+00:00"
     },
     {
-     "title": "Netanyahu vil give rival premierministerpost først i foreslået rotation",
-     "link": "https://www.bt.dk/udland/netanyahu-vil-give-rival-premierministerpost-foerst-i-foreslaaet-rotation?referrer=RSS",
-     "published": "2026-11-28T19:45+00:00"
+     "title": "Mikkel Kessler besejrer amerikaner i sit comeback",
+     "link": "https://www.bt.dk/boksning/mikkel-kessler-besejrer-amerikaner-i-sit-comeback?referrer=RSS",
+     "published": "2026-11-28T23:38+00:00"
     },
     {
-     "title": "Brudt ud i brand: Politiet opfordrer til at blive indendøre",
-     "link": "https://www.bt.dk/krimi/brudt-ud-i-brand-politiet-opfordrer-til-at-blive-indendoere?referrer=RSS",
-     "published": "2026-11-28T19:38+00:00"
+     "title": "DMI advarer: 'Det er ikke noget, man skal spøge med'",
+     "link": "https://www.bt.dk/vejret/dmi-advarer-det-er-ikke-noget-man-skal-spoege-med?referrer=RSS",
+     "published": "2026-11-28T23:30+00:00"
     },
     {
-     "title": "TDC ramt af sikkerhedsbrud hos teleudbyder",
-     "link": "https://www.bt.dk/samfund/tdc-ramt-af-sikkerhedsbrud-hos-teleudbyder?referrer=RSS",
-     "published": "2026-11-28T19:24+00:00"
+     "title": "Brasilianere sikrer sig fjerde sejr i Sydamerikas største turnering",
+     "link": "https://www.bt.dk/fodbold/brasilianere-sikrer-sig-fjerde-sejr-i-sydamerikas-stoerste-turnering?referrer=RSS",
+     "published": "2026-11-28T23:25+00:00"
     },
     {
-     "title": "Mercedes snupper de to forreste startpladser i Qatar",
-     "link": "https://www.bt.dk/sport/mercedes-snupper-de-to-forreste-startpladser-i-qatar?referrer=RSS",
-     "published": "2026-11-28T19:14+00:00"
+     "title": "B.T.s dom over Kessler: Gør Parken klar - han er tilbage, Danmark",
+     "link": "https://www.bt.dk/boksning/bts-dom-over-kessler-goer-parken-klar-han-er-tilbage-danmark?referrer=RSS",
+     "published": "2026-11-28T23:21+00:00"
     },
     {
-     "title": "Utøya-overlever taler ud til B.T.: Mette Frederiksen legitimerer Breiviks retorik",
-     "link": "https://www.bt.dk/debat/utoeya-overlever-taler-ud-til-bt-mette-frederiksen-legitimerer-breiviks-retorik?referrer=RSS",
-     "published": "2026-11-28T19:05+00:00"
+     "title": "Fortæller om udfordring: 'Det er latterligt upraktisk'",
+     "link": "https://www.bt.dk/danske-kendte/fortaeller-om-udfordring-det-er-latterligt-upraktisk?referrer=RSS",
+     "published": "2026-11-28T22:59+00:00"
     },
     {
-     "title": "Provstgaard og Isaksen scorer i ny Lazio-sejr",
-     "link": "https://www.bt.dk/fodbold/provstgaard-og-isaksen-scorer-i-ny-lazio-sejr?referrer=RSS",
-     "published": "2026-11-28T19:04+00:00"
+     "title": "Volbeat-stjerne afslører vild byttehandel med Kessler",
+     "link": "https://www.bt.dk/danske-kendte/volbeat-stjerne-afsloerer-vild-byttehandel-med-kessler?referrer=RSS",
+     "published": "2026-11-28T22:42+00:00"
     },
     {
-     "title": "United-ydmygelse udløser nådesløs besked fra tribunerne",
-     "link": "https://www.bt.dk/fodbold/united-ydmygelse-udloeser-naadesloes-besked-fra-tribunerne?referrer=RSS",
-     "published": "2026-11-28T18:50+00:00"
+     "title": "Bellingham filmer sig til rødt i Real Madrid-nedtur",
+     "link": "https://www.bt.dk/fodbold/bellingham-filmer-sig-til-roedt-i-real-madrid-nedtur?referrer=RSS",
+     "published": "2026-11-28T22:09+00:00"
     }
    ]
   }
