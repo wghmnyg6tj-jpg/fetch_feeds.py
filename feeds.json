@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T23:16+00:00",
+ "generated": "2026-11-30T04:21+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -257,6 +257,11 @@
    "status": "ok",
    "items": [
     {
+     "title": "Valg i Spanien: Højrefløjen løb med sejren, Sánchez erkender nederlag",
+     "link": "https://www.dr.dk/nyheder/udland/valg-i-spanien-hoejrefloejen-loeb-med-sejren-sanchez-erkender-nederlag",
+     "published": "2026-11-30T03:53+00:00"
+    },
+    {
      "title": "ANALYSE Svensk politik har i dag ændret sig fundamentalt med opsigtsvækkende kursskifte",
      "link": "https://www.dr.dk/nyheder/udland/analyse-svensk-politik-har-i-dag-aendret-sig-fundamentalt-med-opsigtsvaekkende-kursskifte",
      "published": "2026-11-29T16:30+00:00"
@@ -325,11 +330,6 @@
      "title": "Præsident efter syv år med Rusland som nabo: Ordet ’hybridkrig’ er for uskyldigt til at beskrive det, som Putin gør mod os",
      "link": "https://www.dr.dk/nyheder/udland/praesident-efter-syv-aar-med-rusland-som-nabo-ordet-hybridkrig-er-uskyldigt-til-beskrive-det-som",
      "published": "2026-11-28T19:29+00:00"
-    },
-    {
-     "title": "Legeplads i Spanien skjulte ulovlig cannabisfarm",
-     "link": "https://www.dr.dk/nyheder/udland/reels/legeplads-i-spanien-skjulte-ulovlig-cannabisfarm",
-     "published": "2026-11-28T19:16+00:00"
     }
    ]
   },
@@ -506,6 +506,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ikke sket i 16 år:\nNeestrup vil bryde\nforbandelsen",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/ikke-sket-i-16-aar-jacob-neestrup-vil-bryde-forbandelsen/11365956",
+     "published": "2026-11-30T03:55+00:00"
+    },
+    {
+     "title": "- Det er en farce",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/casper-christensen-det-er-en-farce/11369109",
+     "published": "2026-11-30T03:55+00:00"
+    },
+    {
      "title": "74 piskeslag:\nVreden\nvokser",
      "link": "https://ekstrabladet.dk/nyheder/Udland/vreden-vokser-efter-straf-med-74-piskeslag/11366288",
      "published": "2026-11-29T22:48+00:00"
@@ -544,16 +554,6 @@
      "title": "Hyldede FCK:\n- Undskyld!",
      "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/gogorza-praeciserer-udtalelse-jeg-er-en-ulv-i-hjertet/11369792",
      "published": "2026-11-29T21:40+00:00"
-    },
-    {
-     "title": "Pengeindsprøjtning: \nDybbøl Mølle reddet fra forfald",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/pengeindsproejtning-dybboel-moelle-reddet-fra-forfald/11369471",
-     "published": "2026-11-29T21:39+00:00"
-    },
-    {
-     "title": "Mænd afbrød under hijabmarch: \nNu svarer arrangørerne",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/maend-afbroed-under-hijabmarch-nu-svarer-arrangoererne/11369785",
-     "published": "2026-11-29T21:22+00:00"
     }
    ]
   },
@@ -622,6 +622,36 @@
    "status": "ok",
    "items": [
     {
+     "title": "Afdæmpet spanier uden global erfaring kan blive premierminister",
+     "link": "https://www.bt.dk/udland/afdaempet-spanier-uden-global-erfaring-kan-blive-premierminister?referrer=RSS",
+     "published": "2026-11-30T03:43+00:00"
+    },
+    {
+     "title": "Avisledere kritiserer økonomisk gavebod i finansloven",
+     "link": "https://www.bt.dk/politik/avisledere-kritiserer-oekonomisk-gavebod-i-finansloven?referrer=RSS",
+     "published": "2026-11-30T03:29+00:00"
+    },
+    {
+     "title": "Konservativt parti får flest stemmer ved valg i Spanien",
+     "link": "https://www.bt.dk/udland/konservativt-parti-faar-flest-stemmer-ved-valg-i-spanien?referrer=RSS",
+     "published": "2026-11-30T03:26+00:00"
+    },
+    {
+     "title": "Kim Jong-un har planer om Kina-tur efter invitation fra Xi",
+     "link": "https://www.bt.dk/udland/kim-jong-un-har-planer-om-kina-tur-efter-invitation-fra-xi?referrer=RSS",
+     "published": "2026-11-30T02:31+00:00"
+    },
+    {
+     "title": "Frankrig genåbner uopklaret sag om ministers død fra 1979",
+     "link": "https://www.bt.dk/udland/frankrig-genaabner-uopklaret-sag-om-ministers-doed-fra-1979?referrer=RSS",
+     "published": "2026-11-30T01:06+00:00"
+    },
+    {
+     "title": "Trump og Meloni glæder sig over spansk sejr til højrefløjen",
+     "link": "https://www.bt.dk/udland/trump-og-meloni-glaeder-sig-over-spansk-sejr-til-hoejrefloejen?referrer=RSS",
+     "published": "2026-11-29T23:40+00:00"
+    },
+    {
      "title": "Israel godkender første internationale styrke i Gazastriben",
      "link": "https://www.bt.dk/udland/israel-godkender-foerste-internationale-styrke-i-gazastriben?referrer=RSS",
      "published": "2026-11-29T23:13+00:00"
@@ -632,11 +662,6 @@
      "published": "2026-11-29T22:46+00:00"
     },
     {
-     "title": "Trump og Meloni glæder sig over spansk sejr til højrefløjen",
-     "link": "https://www.bt.dk/udland/trump-og-meloni-glaeder-sig-over-spansk-sejr-til-hoejrefloejen?referrer=RSS",
-     "published": "2026-11-29T22:45+00:00"
-    },
-    {
      "title": "DMI advarer: Bliver glat i én landsdel",
      "link": "https://www.bt.dk/vejret/dmi-advarer-bliver-glat-i-en-landsdel?referrer=RSS",
      "published": "2026-11-29T22:43+00:00"
@@ -645,31 +670,6 @@
      "title": "Søren Gade med kontant afsked: 'Jeg vil hellere have en rodbehandling'",
      "link": "https://www.bt.dk/politik/soeren-gade-med-kontant-afsked-jeg-vil-hellere-have-en-rodbehandling?referrer=RSS",
      "published": "2026-11-29T22:39+00:00"
-    },
-    {
-     "title": "Pedro Sánchez erkender nederlag ved valg i Spanien",
-     "link": "https://www.bt.dk/udland/pedro-sanchez-erkender-nederlag-ved-valg-i-spanien?referrer=RSS",
-     "published": "2026-11-29T22:38+00:00"
-    },
-    {
-     "title": "Konservativt parti får flest stemmer ved valg i Spanien",
-     "link": "https://www.bt.dk/udland/konservativt-parti-faar-flest-stemmer-ved-valg-i-spanien?referrer=RSS",
-     "published": "2026-11-29T22:28+00:00"
-    },
-    {
-     "title": "Trump jubler over spansk valgnederlag: 'Han fortjener at tabe'",
-     "link": "https://www.bt.dk/udland/trump-jubler-over-spansk-valgnederlag-han-fortjener-at-tabe?referrer=RSS",
-     "published": "2026-11-29T21:52+00:00"
-    },
-    {
-     "title": "Ukrainsk utilfredshed: Udskift Kushner og Witkoff",
-     "link": "https://www.bt.dk/udland/ukrainsk-utilfredshed-udskift-kushner-og-witkoff?referrer=RSS",
-     "published": "2026-11-29T21:43+00:00"
-    },
-    {
-     "title": "Højrefløjen erklærer sejr: Sánchez er færdig!",
-     "link": "https://www.bt.dk/udland/hoejrefloejen-erklaerer-sejr-sanchez-er-faerdig?referrer=RSS",
-     "published": "2026-11-29T21:19+00:00"
     }
    ]
   },
@@ -680,6 +680,41 @@
    "status": "ok",
    "items": [
     {
+     "title": "Afdæmpet spanier uden global erfaring kan blive premierminister",
+     "link": "https://www.bt.dk/udland/afdaempet-spanier-uden-global-erfaring-kan-blive-premierminister?referrer=RSS",
+     "published": "2026-11-30T03:43+00:00"
+    },
+    {
+     "title": "Avisledere kritiserer økonomisk gavebod i finansloven",
+     "link": "https://www.bt.dk/politik/avisledere-kritiserer-oekonomisk-gavebod-i-finansloven?referrer=RSS",
+     "published": "2026-11-30T03:29+00:00"
+    },
+    {
+     "title": "Konservativt parti får flest stemmer ved valg i Spanien",
+     "link": "https://www.bt.dk/udland/konservativt-parti-faar-flest-stemmer-ved-valg-i-spanien?referrer=RSS",
+     "published": "2026-11-30T03:26+00:00"
+    },
+    {
+     "title": "Kim Jong-un har planer om Kina-tur efter invitation fra Xi",
+     "link": "https://www.bt.dk/udland/kim-jong-un-har-planer-om-kina-tur-efter-invitation-fra-xi?referrer=RSS",
+     "published": "2026-11-30T02:31+00:00"
+    },
+    {
+     "title": "Frankrig genåbner uopklaret sag om ministers død fra 1979",
+     "link": "https://www.bt.dk/udland/frankrig-genaabner-uopklaret-sag-om-ministers-doed-fra-1979?referrer=RSS",
+     "published": "2026-11-30T01:06+00:00"
+    },
+    {
+     "title": "Trump og Meloni glæder sig over spansk sejr til højrefløjen",
+     "link": "https://www.bt.dk/udland/trump-og-meloni-glaeder-sig-over-spansk-sejr-til-hoejrefloejen?referrer=RSS",
+     "published": "2026-11-29T23:40+00:00"
+    },
+    {
+     "title": "City kræver svar fra dommerorganisation efter drama mod Arsenal",
+     "link": "https://www.bt.dk/fodbold/city-kraever-svar-fra-dommerorganisation-efter-drama-mod-arsenal?referrer=RSS",
+     "published": "2026-11-29T23:40+00:00"
+    },
+    {
      "title": "Israel godkender første internationale styrke i Gazastriben",
      "link": "https://www.bt.dk/udland/israel-godkender-foerste-internationale-styrke-i-gazastriben?referrer=RSS",
      "published": "2026-11-29T23:13+00:00"
@@ -690,44 +725,9 @@
      "published": "2026-11-29T22:46+00:00"
     },
     {
-     "title": "Trump og Meloni glæder sig over spansk sejr til højrefløjen",
-     "link": "https://www.bt.dk/udland/trump-og-meloni-glaeder-sig-over-spansk-sejr-til-hoejrefloejen?referrer=RSS",
-     "published": "2026-11-29T22:45+00:00"
-    },
-    {
      "title": "DMI advarer: Bliver glat i én landsdel",
      "link": "https://www.bt.dk/vejret/dmi-advarer-bliver-glat-i-en-landsdel?referrer=RSS",
      "published": "2026-11-29T22:43+00:00"
-    },
-    {
-     "title": "Søren Gade med kontant afsked: 'Jeg vil hellere have en rodbehandling'",
-     "link": "https://www.bt.dk/politik/soeren-gade-med-kontant-afsked-jeg-vil-hellere-have-en-rodbehandling?referrer=RSS",
-     "published": "2026-11-29T22:39+00:00"
-    },
-    {
-     "title": "Pedro Sánchez erkender nederlag ved valg i Spanien",
-     "link": "https://www.bt.dk/udland/pedro-sanchez-erkender-nederlag-ved-valg-i-spanien?referrer=RSS",
-     "published": "2026-11-29T22:38+00:00"
-    },
-    {
-     "title": "'100 knive’-Kamilla Seidler opdagede, hun havde kendt sin mand i 10 år",
-     "link": "https://www.bt.dk/danske-kendte/100-knive-kamilla-seidler-opdagede-hun-havde-kendt-sin-mand-i-10-aar?referrer=RSS",
-     "published": "2026-11-29T22:37+00:00"
-    },
-    {
-     "title": "Konservativt parti får flest stemmer ved valg i Spanien",
-     "link": "https://www.bt.dk/udland/konservativt-parti-faar-flest-stemmer-ved-valg-i-spanien?referrer=RSS",
-     "published": "2026-11-29T22:28+00:00"
-    },
-    {
-     "title": "Gogorza afviser tvivl om klubloyalitet efter FCK-kommentar",
-     "link": "https://www.bt.dk/fodbold/gogorza-afviser-tvivl-om-klubloyalitet-efter-fck-kommentar?referrer=RSS",
-     "published": "2026-11-29T22:18+00:00"
-    },
-    {
-     "title": "Italien holder fast i Davis Cup-tronen",
-     "link": "https://www.bt.dk/tennis/italien-holder-fast-i-davis-cup-tronen?referrer=RSS",
-     "published": "2026-11-29T22:04+00:00"
     }
    ]
   }
