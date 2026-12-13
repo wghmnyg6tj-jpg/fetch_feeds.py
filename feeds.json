@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T07:57+00:00",
+ "generated": "2026-12-13T23:25+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -7,6 +7,51 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Thomas Frank forværrer Manchester Uniteds krise med forløsende sejr",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039648#liveblog-embed",
+     "published": "2026-12-13T20:59+00:00"
+    },
+    {
+     "title": "Klasseforskel: Midtjylland tæver FCK igen",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039060#liveblog-embed",
+     "published": "2026-12-13T18:52+00:00"
+    },
+    {
+     "title": "20-årig sikrer sig topscorer-titel i Norge efter at være blevet frasorteret i FCK",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13038782#liveblog-embed",
+     "published": "2026-12-13T18:08+00:00"
+    },
+    {
+     "title": "Brabrands pokaleventyr slutter med stort nederlag mod AGF",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13036650#liveblog-embed",
+     "published": "2026-12-13T15:58+00:00"
+    },
+    {
+     "title": "Efterforsker mulig sabotage mod ny togrute mellem Holland og Tyskland",
+     "link": "https://www.dr.dk/nyheder/seneste/efterforsker-mulig-sabotage-mod-ny-togrute-mellem-holland-og-tyskland",
+     "published": "2026-12-13T14:38+00:00"
+    },
+    {
+     "title": "Zelenskyj: Norge vil tale Ukraines sag til G20-topmøde",
+     "link": "https://www.dr.dk/nyheder/seneste/zelenskyj-norge-vil-tale-ukraines-sag-til-g20-topmoede",
+     "published": "2026-12-13T14:01+00:00"
+    },
+    {
+     "title": "Paven udpeger syv nye kardinaler til februar",
+     "link": "https://www.dr.dk/nyheder/seneste/paven-udpeger-syv-nye-kardinaler-til-februar",
+     "published": "2026-12-13T12:22+00:00"
+    },
+    {
+     "title": "Taxa kørt ind i fitnesscenter i Aarhus",
+     "link": "https://www.dr.dk/nyheder/seneste/taxa-koert-ind-i-fitnesscenter-i-aarhus",
+     "published": "2026-12-13T09:20+00:00"
+    },
+    {
+     "title": "Vestjyder får flere direkte tog til hovedstaden",
+     "link": "https://www.dr.dk/nyheder/seneste/vestjyder-faar-flere-direkte-tog-til-hovedstaden",
+     "published": "2026-12-13T09:19+00:00"
+    },
     {
      "title": "Republikanerne snupper de sidste to mandater i Repræsentanternes Hus",
      "link": "https://www.dr.dk/nyheder/seneste/republikanerne-snupper-de-sidste-mandater-i-repraesentanternes-hus",
@@ -36,51 +81,6 @@
      "title": "Norsk stregspiller rejser hjem før møde med Danmark",
      "link": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=13026622#liveblog-embed",
      "published": "2026-12-12T10:26+00:00"
-    },
-    {
-     "title": "USA godkender Novo-rivals vægttabspille",
-     "link": "https://www.dr.dk/nyheder/seneste/usa-godkender-novo-rivals-vaegttabspille",
-     "published": "2026-12-12T05:35+00:00"
-    },
-    {
-     "title": "Verdens ældste person er død",
-     "link": "https://www.dr.dk/nyheder/seneste/verdens-aeldste-nulevende-person-er-doed",
-     "published": "2026-12-11T20:15+00:00"
-    },
-    {
-     "title": "Plaster på såret på vej til pendlere ramt af togbusser",
-     "link": "https://www.dr.dk/nyheder/seneste/plaster-paa-saaret-paa-vej-til-pendlere-ramt-af-togbusser",
-     "published": "2026-12-11T17:52+00:00"
-    },
-    {
-     "title": "Politikreds sætter jagten ind på pirattaxaer",
-     "link": "https://www.dr.dk/nyheder/seneste/politikreds-saetter-jagten-ind-paa-pirattaxaer",
-     "published": "2026-12-11T14:20+00:00"
-    },
-    {
-     "title": "Fire dræbt i eksplosion i Ukraines hovedstad Kyiv",
-     "link": "https://www.dr.dk/nyheder/seneste/fire-draebt-i-eksplosion-i-ukraines-hovedstad-kyiv",
-     "published": "2026-12-11T14:01+00:00"
-    },
-    {
-     "title": "Midtjysk lærer er fængslet for voldtægt af elev",
-     "link": "https://www.dr.dk/nyheder/seneste/midtjysk-laerer-er-faengslet-voldtaegt-af-elev",
-     "published": "2026-12-11T13:57+00:00"
-    },
-    {
-     "title": "Iran fortsætter med at lukke dele af samfundet ned",
-     "link": "https://www.dr.dk/nyheder/seneste/iran-fortsaetter-med-lukke-dele-af-samfundet-ned",
-     "published": "2026-12-11T13:35+00:00"
-    },
-    {
-     "title": "Kohberg tilbagekalder rugbrød",
-     "link": "https://www.dr.dk/nyheder/seneste/kohberg-tilbagekalder-rugbroed",
-     "published": "2026-12-11T12:05+00:00"
-    },
-    {
-     "title": "27-årig varetægtsfængslet i sag om trusler mod politi",
-     "link": "https://www.dr.dk/nyheder/seneste/27-aarig-anholdt-i-sag-om-trusler-mod-politi",
-     "published": "2026-12-11T11:39+00:00"
     }
    ]
   },
@@ -91,6 +91,51 @@
    "status": "ok",
    "items": [
     {
+     "title": "Thomas Frank forværrer Manchester Uniteds krise med forløsende sejr",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039648#liveblog-embed",
+     "published": "2026-12-13T20:59+00:00"
+    },
+    {
+     "title": "Klasseforskel: Midtjylland tæver FCK igen",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039060#liveblog-embed",
+     "published": "2026-12-13T18:52+00:00"
+    },
+    {
+     "title": "20-årig sikrer sig topscorer-titel i Norge efter at være blevet frasorteret i FCK",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13038782#liveblog-embed",
+     "published": "2026-12-13T18:08+00:00"
+    },
+    {
+     "title": "Brabrands pokaleventyr slutter med stort nederlag mod AGF",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13036650#liveblog-embed",
+     "published": "2026-12-13T15:58+00:00"
+    },
+    {
+     "title": "Efterforsker mulig sabotage mod ny togrute mellem Holland og Tyskland",
+     "link": "https://www.dr.dk/nyheder/seneste/efterforsker-mulig-sabotage-mod-ny-togrute-mellem-holland-og-tyskland",
+     "published": "2026-12-13T14:38+00:00"
+    },
+    {
+     "title": "Zelenskyj: Norge vil tale Ukraines sag til G20-topmøde",
+     "link": "https://www.dr.dk/nyheder/seneste/zelenskyj-norge-vil-tale-ukraines-sag-til-g20-topmoede",
+     "published": "2026-12-13T14:01+00:00"
+    },
+    {
+     "title": "Paven udpeger syv nye kardinaler til februar",
+     "link": "https://www.dr.dk/nyheder/seneste/paven-udpeger-syv-nye-kardinaler-til-februar",
+     "published": "2026-12-13T12:22+00:00"
+    },
+    {
+     "title": "Taxa kørt ind i fitnesscenter i Aarhus",
+     "link": "https://www.dr.dk/nyheder/seneste/taxa-koert-ind-i-fitnesscenter-i-aarhus",
+     "published": "2026-12-13T09:20+00:00"
+    },
+    {
+     "title": "Vestjyder får flere direkte tog til hovedstaden",
+     "link": "https://www.dr.dk/nyheder/seneste/vestjyder-faar-flere-direkte-tog-til-hovedstaden",
+     "published": "2026-12-13T09:19+00:00"
+    },
+    {
      "title": "Republikanerne snupper de sidste to mandater i Repræsentanternes Hus",
      "link": "https://www.dr.dk/nyheder/seneste/republikanerne-snupper-de-sidste-mandater-i-repraesentanternes-hus",
      "published": "2026-12-13T03:31+00:00"
@@ -119,51 +164,6 @@
      "title": "Norsk stregspiller rejser hjem før møde med Danmark",
      "link": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=13026622#liveblog-embed",
      "published": "2026-12-12T10:26+00:00"
-    },
-    {
-     "title": "USA godkender Novo-rivals vægttabspille",
-     "link": "https://www.dr.dk/nyheder/seneste/usa-godkender-novo-rivals-vaegttabspille",
-     "published": "2026-12-12T05:35+00:00"
-    },
-    {
-     "title": "Verdens ældste person er død",
-     "link": "https://www.dr.dk/nyheder/seneste/verdens-aeldste-nulevende-person-er-doed",
-     "published": "2026-12-11T20:15+00:00"
-    },
-    {
-     "title": "Plaster på såret på vej til pendlere ramt af togbusser",
-     "link": "https://www.dr.dk/nyheder/seneste/plaster-paa-saaret-paa-vej-til-pendlere-ramt-af-togbusser",
-     "published": "2026-12-11T17:52+00:00"
-    },
-    {
-     "title": "Politikreds sætter jagten ind på pirattaxaer",
-     "link": "https://www.dr.dk/nyheder/seneste/politikreds-saetter-jagten-ind-paa-pirattaxaer",
-     "published": "2026-12-11T14:20+00:00"
-    },
-    {
-     "title": "Fire dræbt i eksplosion i Ukraines hovedstad Kyiv",
-     "link": "https://www.dr.dk/nyheder/seneste/fire-draebt-i-eksplosion-i-ukraines-hovedstad-kyiv",
-     "published": "2026-12-11T14:01+00:00"
-    },
-    {
-     "title": "Midtjysk lærer er fængslet for voldtægt af elev",
-     "link": "https://www.dr.dk/nyheder/seneste/midtjysk-laerer-er-faengslet-voldtaegt-af-elev",
-     "published": "2026-12-11T13:57+00:00"
-    },
-    {
-     "title": "Iran fortsætter med at lukke dele af samfundet ned",
-     "link": "https://www.dr.dk/nyheder/seneste/iran-fortsaetter-med-lukke-dele-af-samfundet-ned",
-     "published": "2026-12-11T13:35+00:00"
-    },
-    {
-     "title": "Kohberg tilbagekalder rugbrød",
-     "link": "https://www.dr.dk/nyheder/seneste/kohberg-tilbagekalder-rugbroed",
-     "published": "2026-12-11T12:05+00:00"
-    },
-    {
-     "title": "27-årig varetægtsfængslet i sag om trusler mod politi",
-     "link": "https://www.dr.dk/nyheder/seneste/27-aarig-anholdt-i-sag-om-trusler-mod-politi",
-     "published": "2026-12-11T11:39+00:00"
     }
    ]
   },
@@ -174,79 +174,79 @@
    "status": "ok",
    "items": [
     {
-     "title": "Nyt angreb på CPR-registret er blevet stoppet",
-     "link": "https://www.dr.dk/nyheder/indland/nyt-angreb-paa-cpr-registret-er-blevet-stoppet",
-     "published": "2026-12-13T07:12+00:00"
+     "title": "Danskerne har fået et alternativ til Facebook. Tre brugere fælder deres dom",
+     "link": "https://www.dr.dk/nyheder/indland/danskerne-har-faaet-et-alternativ-til-facebook-tre-brugere-faelder-deres-dom",
+     "published": "2026-12-13T20:55+00:00"
     },
     {
-     "title": "Naturminister varsler nye reguleringer af dansk landbrug",
-     "link": "https://www.dr.dk/nyheder/indland/naturminister-varsler-nye-reguleringer-af-dansk-landbrug",
-     "published": "2026-12-12T22:52+00:00"
+     "title": "Louise og Katharina har knækket koden til smalltalk?",
+     "link": "https://www.dr.dk/nyheder/indland/reels/louise-og-katharina-har-knaekket-koden-til-smalltalk",
+     "published": "2026-12-13T20:22+00:00"
     },
     {
-     "title": "Grønlandske unge: 'Noget særligt at trække i uniformen'",
-     "link": "https://www.dr.dk/nyheder/indland/groenland/reels/groenlandske-unge-noget-saerligt-traekke-i-uniformen",
-     "published": "2026-12-12T20:00+00:00"
+     "title": "Er du også træt af grannåle på gulvet? Sådan får du juletræet til at holde længe(re)",
+     "link": "https://www.dr.dk/nyheder/indland/er-du-ogsaa-traet-af-grannaale-paa-gulvet-saadan-faar-du-juletraeet-til-holde-laenge-re",
+     "published": "2026-12-13T19:42+00:00"
     },
     {
-     "title": "Antallet af danske julemarkeder er stukket af, men hvorfor og hvilke er bedst?",
-     "link": "https://www.dr.dk/nyheder/indland/antallet-af-danske-julemarkeder-er-stukket-af-men-hvorfor-og-hvilke-er-bedst",
-     "published": "2026-12-12T19:34+00:00"
+     "title": "Brand i nedlagt virksomhed ved Nykøbing Sjælland",
+     "link": "https://www.dr.dk/nyheder/indland/brand-i-nedlagt-virksomhed-ved-nykoebing-sjaelland",
+     "published": "2026-12-13T18:51+00:00"
     },
     {
-     "title": "Ønsker til børn i pressede familier bliver revet væk: 'Det er fantastisk'",
-     "link": "https://www.dr.dk/nyheder/indland/oensker-til-boern-i-pressede-familier-bliver-revet-vaek-det-er-fantastisk",
-     "published": "2026-12-12T18:37+00:00"
+     "title": "Letbanetog kolliderer med taxa",
+     "link": "https://www.dr.dk/nyheder/indland/letbanetog-kolliderer-med-taxa",
+     "published": "2026-12-13T17:52+00:00"
     },
     {
-     "title": "Politibetjent erkender brud på tavshedspligt efter anekdote om kongen",
-     "link": "https://www.dr.dk/nyheder/indland/politibetjent-erkender-brud-paa-tavshedspligt-efter-anekdote-om-kongen",
-     "published": "2026-12-12T18:35+00:00"
+     "title": "Flydende luciaoptog fejrer 20-års jubilæum i Københavns kanaler",
+     "link": "https://www.dr.dk/nyheder/indland/flydende-luciaoptog-fejrer-20-aars-jubilaeum-i-koebenhavns-kanaler",
+     "published": "2026-12-13T17:00+00:00"
     },
     {
-     "title": "Line har købt gave til et barn, hun aldrig møder",
-     "link": "https://www.dr.dk/nyheder/indland/reels/line-har-koebt-gave-til-et-barn-hun-aldrig-moeder",
-     "published": "2026-12-12T18:03+00:00"
+     "title": "Katharinas dans med autisme: 'Jeg ville ikke være alene'",
+     "link": "https://www.dr.dk/nyheder/indland/reels/katharinas-dans-med-autisme-jeg-ville-ikke-vaere-alene",
+     "published": "2026-12-13T16:54+00:00"
     },
     {
-     "title": "Forud for bidende kold nat og varslet snevejr: Kør efter forholdene",
-     "link": "https://www.dr.dk/nyheder/indland/forud-bidende-kold-nat-og-varslet-snevejr-koer-efter-forholdene",
-     "published": "2026-12-12T16:39+00:00"
+     "title": "De har 19 forskellige nationaliteter ansat: Plejecenter har holdt julebootcamps",
+     "link": "https://www.dr.dk/nyheder/indland/de-har-19-forskellige-nationaliteter-ansat-plejecenter-har-holdt-julebootcamps",
+     "published": "2026-12-13T16:29+00:00"
     },
     {
-     "title": "Teknisk fejl fra 2017 skaber bekymring hos familier med donorbørn",
-     "link": "https://www.dr.dk/nyheder/indland/teknisk-fejl-fra-2017-skaber-bekymring-hos-familier-med-donorboern",
-     "published": "2026-12-12T16:35+00:00"
+     "title": "Danskerne holder fast i juleoplevelserne trods stigende priser",
+     "link": "https://www.dr.dk/nyheder/indland/danskerne-holder-fast-i-juleoplevelserne-trods-stigende-priser",
+     "published": "2026-12-13T14:36+00:00"
     },
     {
-     "title": "Direktøren havde store forventninger til Badehotellet: Virkeligheden overgik dem",
-     "link": "https://www.dr.dk/nyheder/indland/direktoeren-havde-store-forventninger-til-badehotellet-virkeligheden-overgik-dem",
-     "published": "2026-12-12T14:32+00:00"
+     "title": "Ny masteruddannelse skal styrke folkeskolen",
+     "link": "https://www.dr.dk/nyheder/indland/ny-kandidatuddannelse-skal-styrke-folkeskolen",
+     "published": "2026-12-13T14:23+00:00"
     },
     {
-     "title": "Fodboldbane til 20 millioner kan ikke holde til lokale idrætsklubber",
-     "link": "https://www.dr.dk/nyheder/indland/fodboldbane-til-20-millioner-kan-ikke-holde-til-lokale-idraetsklubber",
-     "published": "2026-12-12T13:37+00:00"
+     "title": "Genbrugslegetøj hitter: Vi jagter særligt tre kategorier",
+     "link": "https://www.dr.dk/nyheder/indland/genbrugslegetoej-hitter-vi-jagter-saerligt-tre-kategorier",
+     "published": "2026-12-13T13:04+00:00"
     },
     {
-     "title": "Kaptajn har undervist både danskere og grønlændere i Forsvaret. Én særlig ting adskiller dem",
-     "link": "https://www.dr.dk/nyheder/indland/groenland/kaptajn-har-undervist-baade-danskere-og-groenlaendere-i-forsvaret-en-saerlig-ting-adskiller-dem",
-     "published": "2026-12-12T13:04+00:00"
+     "title": "I morgen flyver kampfly i juletræsformation",
+     "link": "https://www.dr.dk/nyheder/indland/i-morgen-flyver-kampfly-i-juletraesformation",
+     "published": "2026-12-13T12:56+00:00"
     },
     {
-     "title": "Sådan kan du undgå køb af farlige og ulovlige varer",
-     "link": "https://www.dr.dk/nyheder/indland/reels/saadan-kan-du-undgaa-koeb-af-farlige-og-ulovlige-varer",
-     "published": "2026-12-12T12:02+00:00"
+     "title": "5 råd til at fjerne julestressen: Giv dit barn et nej i julegave og lad sovsen skille",
+     "link": "https://www.dr.dk/nyheder/indland/5-raad-til-fjerne-julestressen-giv-dit-barn-et-nej-i-julegave-og-lad-sovsen-skille",
+     "published": "2026-12-13T12:12+00:00"
     },
     {
-     "title": "Youtube-tvillingers firma fik stor bøde: Nu vil de starte brancheforening, men eksperter er skeptiske",
-     "link": "https://www.dr.dk/nyheder/indland/youtube-tvillingers-firma-fik-stor-boede-nu-vil-de-starte-brancheforening-men-eksperter-er-skeptiske",
-     "published": "2026-12-12T11:02+00:00"
+     "title": "Eksplosiv stigning i danskere på autisme-spektret: Hvordan udfordrer vores samfund i stigende grad den autistiske hjerne?",
+     "link": "https://www.dr.dk/nyheder/indland/eksplosiv-stigning-i-danskere-paa-autisme-spektret-hvordan-udfordrer-vores-samfund-i-stigende-grad",
+     "published": "2026-12-13T11:21+00:00"
     },
     {
-     "title": "Skilsmisser og sygdom: Facebooksider deler opdigtede historier om kendte danskere",
-     "link": "https://www.dr.dk/verificerer/skilsmisser-og-sygdom-facebooksider-deler-opdigtede-historier-om-kendte-danskere",
-     "published": "2026-12-12T06:00+00:00"
+     "title": "Karens læge kaldte hendes arbejdsevne for 'ikke eksisterende' - kommunen mener, hun kan arbejde fuld tid",
+     "link": "https://www.dr.dk/nyheder/indland/karens-laege-kaldte-hendes-arbejdsevne-ikke-eksisterende-kommunen-mener-hun-kan-arbejde-fuld-tid",
+     "published": "2026-12-13T10:21+00:00"
     }
    ]
   },
@@ -256,6 +256,51 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
    "status": "ok",
    "items": [
+    {
+     "title": "Korrespondent: Vestbredden vil kunne se forskel efter ny israelsk regering",
+     "link": "https://www.dr.dk/nyheder/udland/korrespondent-vestbredden-vil-kunne-se-forskel-efter-ny-israelsk-regering",
+     "published": "2026-12-13T19:28+00:00"
+    },
+    {
+     "title": "BBC: Kongehus sendte advarsel om Andrew-forbindelsestur til Nordkorea",
+     "link": "https://www.dr.dk/nyheder/udland/bbc-kongehus-sendte-advarsel-om-andrew-forbindelsestur-til-nordkorea",
+     "published": "2026-12-13T18:21+00:00"
+    },
+    {
+     "title": "Valerija undgik at blive dræbt af sin hoveddør",
+     "link": "https://www.dr.dk/nyheder/udland/reels/valerija-undgik-blive-draebt-af-sin-hoveddoer",
+     "published": "2026-12-13T16:51+00:00"
+    },
+    {
+     "title": "Dansk ekspert reagerer på Putins nye Satan 2-missil: 'Og hvad så?'",
+     "link": "https://www.dr.dk/nyheder/udland/dansk-ekspert-reagerer-paa-putins-nye-satan-2-missil-og-hvad-saa",
+     "published": "2026-12-13T16:09+00:00"
+    },
+    {
+     "title": "Ny israelsk minister vil sende ambassadører tilbage til kritiske lande",
+     "link": "https://www.dr.dk/nyheder/udland/ny-israelsk-minister-vil-sende-ambassadoerer-tilbage-til-kritiske-lande",
+     "published": "2026-12-13T12:47+00:00"
+    },
+    {
+     "title": "Bruxellesboblen: Le Pen er klar til 'styrkeprøve' mod Mette Frederiksen og hendes kollegaer",
+     "link": "https://www.dr.dk/nyheder/udland/eu/bruxellesboblen-le-pen-er-klar-til-styrkeproeve-mod-mette-frederiksen-og-hendes-kollegaer",
+     "published": "2026-12-13T10:34+00:00"
+    },
+    {
+     "title": "Flixbus væltet i Tyskland: En person har mistet livet",
+     "link": "https://www.dr.dk/nyheder/udland/flixbus-vaeltet-i-tyskland-en-person-har-mistet-livet",
+     "published": "2026-12-13T10:19+00:00"
+    },
+    {
+     "title": "ANALYSE: Ingen kunne slå Le Pen – før Monsieur Lisnard kom på banen",
+     "link": "https://www.dr.dk/nyheder/udland/analyse-ingen-kunne-slaa-le-pen-foer-monsieur-lisnard-kom-paa-banen",
+     "published": "2026-12-13T09:12+00:00"
+    },
+    {
+     "title": "Russisk spionsatellit fløj helt tæt på. Nu sætter finner ord på den kolde krig i rummet",
+     "link": "https://www.dr.dk/nyheder/udland/russisk-spionsatellit-floej-helt-taet-paa-nu-saetter-finner-ord-paa-den-kolde-krig-i-rummet",
+     "published": "2026-12-13T09:00+00:00"
+    },
     {
      "title": "Kemiker om eksplosion: Jeg er glad for, jeg ikke var der",
      "link": "https://www.dr.dk/nyheder/udland/reels/kemiker-om-eksplosion-jeg-er-glad-jeg-ikke-var-der",
@@ -285,51 +330,6 @@
      "title": "Familie til dræbt kinesisk kok ankommet til USA",
      "link": "https://www.dr.dk/nyheder/udland/familie-til-draebt-kinesisk-kok-ankommet-til-usa",
      "published": "2026-12-12T20:23+00:00"
-    },
-    {
-     "title": "Ministerie: Ingen meldinger om tilskadekomne danskere i Serbien",
-     "link": "https://www.dr.dk/nyheder/udland/ministerie-ingen-meldinger-om-tilskadekomne-danskere-i-serbien",
-     "published": "2026-12-12T19:11+00:00"
-    },
-    {
-     "title": "Mand anholdt for 'sex-lyde' under 'Vild med Dans' på BBC",
-     "link": "https://www.dr.dk/nyheder/udland/mand-anholdt-sex-lyde-under-vild-med-dans-paa-bbc",
-     "published": "2026-12-12T18:08+00:00"
-    },
-    {
-     "title": "Moskvakontoret: Hollywood hylder russiske gråzoner",
-     "link": "https://www.dr.dk/nyheder/udland/moskvakontoret-hollywood-hylder-russiske-graazoner",
-     "published": "2026-12-12T17:49+00:00"
-    },
-    {
-     "title": "Kraftige eksplosioner rammer Serbien midt i et politisk magtskifte",
-     "link": "https://www.dr.dk/nyheder/udland/kraftige-eksplosioner-rammer-serbien-midt-i-et-politisk-magtskifte",
-     "published": "2026-12-12T15:40+00:00"
-    },
-    {
-     "title": "Efter ni års eksil: Tidligere catalansk separatistleder er vendt hjem",
-     "link": "https://www.dr.dk/nyheder/seneste/efter-ni-aars-eksil-tidligere-catalansk-separatistleder-er-vendt-hjem",
-     "published": "2026-12-12T13:31+00:00"
-    },
-    {
-     "title": "Sprængstoffabrik sprang i luften: 'Vi blev kastet rundt som kludedukker'",
-     "link": "https://www.dr.dk/nyheder/udland/spraengstoffabrik-sprang-i-luften-vi-blev-kastet-rundt-som-kludedukker",
-     "published": "2026-12-12T12:52+00:00"
-    },
-    {
-     "title": "ANALYSE Europas unge har rystet magten - men har de vundet?",
-     "link": "https://www.dr.dk/nyheder/udland/analyse-europas-unge-har-rystet-magten-men-har-de-vundet",
-     "published": "2026-12-12T09:34+00:00"
-    },
-    {
-     "title": "Voldsom eksplosion rystede forstad til Beograd",
-     "link": "https://www.dr.dk/nyheder/udland/reels/voldsom-eksplosion-rystede-forstad-til-beograd",
-     "published": "2026-12-12T09:00+00:00"
-    },
-    {
-     "title": "Israel har fået ny leder efter snart to årtier: Her er hvad han vil med landet",
-     "link": "https://www.dr.dk/nyheder/udland/israel-har-faaet-ny-leder-efter-snart-aartier-her-er-hvad-han-vil-med-landet",
-     "published": "2026-12-12T07:45+00:00"
     }
    ]
   },
@@ -506,54 +506,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Flere biler i flammer nær Aarhus",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/flere-biler-i-flammer-naer-aarhus/11383089",
-     "published": "2026-12-13T07:36+00:00"
+     "title": "Spanien \nvar bange \nfor Ronaldo",
+     "link": "https://ekstrabladet.dk/sport/fodbold/landsholdsfodbold/VM2026/ny-dokumentar-spanierne-var-bange-for-ronaldo/11382605",
+     "published": "2026-12-13T22:46+00:00"
     },
     {
-     "title": "DF-politiker sponsorerede Clara Tauson: Mistede næsten 100.000 kroner",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/tennis/df-politiker-sponsorerede-clara-tauson-mistede-naesten-100.000-kroner/11380654",
-     "published": "2026-12-13T07:19+00:00"
+     "title": "To Froholdt-mål baner vejen for ny Porto-sejr",
+     "link": "https://ekstrabladet.dk/sport/fodbold/to-froholdt-maal-baner-vejen-for-ny-porto-sejr/11383707",
+     "published": "2026-12-13T22:46+00:00"
     },
     {
-     "title": "Din kat taler til dig",
-     "link": "https://ekstrabladet.dk/nyheder/videnskab/din-kat-taler-til-dig/11382647",
-     "published": "2026-12-13T07:15+00:00"
+     "title": "Tidligere canadisk \npremierminister \nPaul Martin er død",
+     "link": "https://ekstrabladet.dk/forbrug/Teknologi/tidligere-canadisk-premierminister-paul-martin-er-doed/11383712",
+     "published": "2026-12-13T22:32+00:00"
     },
     {
-     "title": "Nyt massivt angreb på CPR stoppet",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/nyt-massivt-angreb-paa-cpr-stoppet/11383078",
-     "published": "2026-12-13T07:06+00:00"
+     "title": "Voldsom kritik",
+     "link": "https://ekstrabladet.dk/forbrug/Teknologi/fortnite-under-voldsom-kritik/11382629",
+     "published": "2026-12-13T22:23+00:00"
     },
     {
-     "title": "Åbner op:\nFrygter ikke døden",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/paprika-steen-om-sygdomsforloeb-jeg-er-ikke-bange-for-at-doe/11382694",
-     "published": "2026-12-13T07:00+00:00"
+     "title": "Tullberg føler med små hold: Nærmest umuligt med dobbeltopgør",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/tullberg-foeler-med-smaa-hold-naermest-umuligt-med-dobbeltopgoer/11383656",
+     "published": "2026-12-13T22:19+00:00"
     },
     {
-     "title": "Sensation ved VM: - Slår en mand",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/anden_sport/sensation-ved-vm-i-dart-beau-greaves-sender-james-wade-ud/11383063",
-     "published": "2026-12-13T06:57+00:00"
+     "title": "Pornostjerne \nChantal Danielle død:  \nBlev kun 31 år",
+     "link": "https://ekstrabladet.dk/underholdning/udlandkendte/pornostjerne-doed-blev-kun-31-aar/11383545",
+     "published": "2026-12-13T21:50+00:00"
     },
     {
-     "title": "Elprisen styrtdykket",
-     "link": "https://ekstrabladet.dk/penge/elprisen-styrtdykket/11383069",
-     "published": "2026-12-13T06:56+00:00"
+     "title": "Droneforbud og kilometervis af hegn skal sikre G20-topmøde",
+     "link": "https://ekstrabladet.dk/nyheder/politik/droneforbud-og-kilometervis-af-hegn-skal-sikre-g20-topmoede/11383653",
+     "published": "2026-12-13T21:50+00:00"
     },
     {
-     "title": "Løssluppen\ntiger indfanget",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/efter-massiv-eftersoegning-loessluppen-tiger-indfanget/11383065",
-     "published": "2026-12-13T06:55+00:00"
+     "title": "Afviser: Ikke ondskaben selv",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/stoklund-nogen-har-en-interesse-i-at-fremstille-os-som-ondskaben-selv/11381233",
+     "published": "2026-12-13T21:46+00:00"
     },
     {
-     "title": "Jesper Sørensens mandskab spillede sig overlegent i finalen",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/jesper-soerensens-mandskab-spillede-sig-overlegent-i-finalen/11383057",
-     "published": "2026-12-13T06:25+00:00"
+     "title": "J.K. Rowling dropper premieren på hypet Harry Potter-serie",
+     "link": "https://ekstrabladet.dk/underholdning/filmogtv/j.k.-rowling-dropper-premieren-paa-hypet-harry-potter-serie/11383674",
+     "published": "2026-12-13T21:37+00:00"
     },
     {
-     "title": "Lukrativ pensionsfinte:\nGiver 29.000 kr.\nekstra om året",
-     "link": "https://ekstrabladet.dk/penge/lukrativ-pensionsfinte-giver-29.000-kroner-ekstra-om-aaret/11382029",
-     "published": "2026-12-13T06:13+00:00"
+     "title": "Klar besked: - FCK er i krise",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/alle-lamper-maa-blinke-fc-koebenhavn-er-i-krise/11383682",
+     "published": "2026-12-13T21:24+00:00"
     }
    ]
   },
@@ -564,54 +564,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Flere biler i flammer nær Aarhus",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/flere-biler-i-flammer-naer-aarhus/11383089",
-     "published": "2026-12-13T07:36+00:00"
+     "title": "Droneforbud og kilometervis af hegn skal sikre G20-topmøde",
+     "link": "https://ekstrabladet.dk/nyheder/politik/droneforbud-og-kilometervis-af-hegn-skal-sikre-g20-topmoede/11383653",
+     "published": "2026-12-13T21:50+00:00"
     },
     {
-     "title": "Din kat taler til dig",
-     "link": "https://ekstrabladet.dk/nyheder/videnskab/din-kat-taler-til-dig/11382647",
-     "published": "2026-12-13T07:15+00:00"
+     "title": "Afviser: Ikke ondskaben selv",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/stoklund-nogen-har-en-interesse-i-at-fremstille-os-som-ondskaben-selv/11381233",
+     "published": "2026-12-13T21:46+00:00"
     },
     {
-     "title": "Nyt massivt angreb på CPR stoppet",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/nyt-massivt-angreb-paa-cpr-stoppet/11383078",
-     "published": "2026-12-13T07:06+00:00"
+     "title": "Thorning ejer stadig aktier i kendt skattely",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/thorning-ejer-stadig-aktier-i-kendt-skattely/11383349",
+     "published": "2026-12-13T20:52+00:00"
     },
     {
-     "title": "Løssluppen\ntiger indfanget",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/efter-massiv-eftersoegning-loessluppen-tiger-indfanget/11383065",
-     "published": "2026-12-13T06:55+00:00"
+     "title": "Kæmpe afsløring: Spor efter mystisk menneskeart",
+     "link": "https://ekstrabladet.dk/nyheder/videnskab/kaempe-afsloering-spor-efter-mystisk-menneskeart/11382095",
+     "published": "2026-12-13T20:41+00:00"
     },
     {
-     "title": "Forældre har fået nok: - Forfærdeligt",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/foraeldre-har-faaet-nok-det-er-forfaerdeligt/11379598",
-     "published": "2026-12-13T06:11+00:00"
+     "title": "Interne mails afslører: Barfods sekretariat var advaret om elendigt arbejdsmiljø",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/interne-mails-afsloerer-barfods-sekretariat-var-advaret-om-elendigt-arbejdsmiljoe/11381100",
+     "published": "2026-12-13T20:41+00:00"
     },
     {
-     "title": "Tissespørgsmålet løst: Stående eller siddende?",
-     "link": "https://ekstrabladet.dk/nyheder/videnskab/vildt-spoergsmaal-loest-staaende-eller-siddende/11382110",
-     "published": "2026-12-13T06:02+00:00"
+     "title": "Aarhus-rapport \ntegner dystert \nbillede",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/aarhus-rapport-tegner-dystert-billede-piger-loves-bort-og-drenge-er-bevaebnede/11380711",
+     "published": "2026-12-13T19:41+00:00"
     },
     {
-     "title": "Studie: Sanktioner har stor effekt på russiske olietankere",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/studie-sanktioner-har-stor-effekt-paa-russiske-olietankere/11383027",
-     "published": "2026-12-13T04:48+00:00"
+     "title": "Medie:\nKrigsmateriel fra Serbien\ner endt i Ukraine",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/new-york-times-krigsmateriel-fra-serbien-er-endt-i-ukraine/11383606",
+     "published": "2026-12-13T19:27+00:00"
     },
     {
-     "title": "Trump: Putin deltager virtuelt i G20-topmøde i Florida",
-     "link": "https://ekstrabladet.dk/nyheder/politik/trump-putin-deltager-virtuelt-i-g20-topmoede-i-florida/11383036",
-     "published": "2026-12-13T04:47+00:00"
+     "title": "Familie flygtede fra vuggestue: \n- Rædselsfuldt",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/familie-flygtede-fra-vuggestue-det-var-raedselsfuldt/11380914",
+     "published": "2026-12-13T19:23+00:00"
     },
     {
-     "title": "Medie: Republikanere tager de sidste to sæder i Repræsentanternes Hus",
-     "link": "https://ekstrabladet.dk/nyheder/politik/medie-republikanere-tager-de-sidste-to-saeder-i-repraesentanternes-hus/11383039",
-     "published": "2026-12-13T04:47+00:00"
+     "title": "Dødstal\nstiger igen",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/eksplosioner-paa-serbisk-fabrik-doedstallet-stiger-til-14/11383564",
+     "published": "2026-12-13T18:33+00:00"
     },
     {
-     "title": "Daniel Ortega forsvandt fra offentligheden: nu er han indlagt",
-     "link": "https://ekstrabladet.dk/nyheder/daniel-ortega-forsvandt-fra-offentligheden-nu-er-han-indlagt/11383025",
-     "published": "2026-12-12T22:55+00:00"
+     "title": "Kongehuset advarede om Andrews pengemand",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/kongehuset-advarede-om-andrews-pengemand/11383534",
+     "published": "2026-12-13T18:12+00:00"
     }
    ]
   },
@@ -622,54 +622,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "CPR ramt af tredje massive angreb på fire måneder",
-     "link": "https://www.bt.dk/samfund/cpr-ramt-af-tredje-massive-angreb-paa-fire-maaneder?referrer=RSS",
-     "published": "2026-12-13T07:50+00:00"
+     "title": "DMI advarer om lumsk vejrfænomen: 'Det er det glatteste, vi kan få i Danmark'",
+     "link": "https://www.bt.dk/vejret/dmi-advarer-om-lumsk-vejrfaenomen-det-er-det-glatteste-vi-kan-faa-i-danmark?referrer=RSS",
+     "published": "2026-12-13T22:48+00:00"
     },
     {
-     "title": "Kaldt ud til større brand",
-     "link": "https://www.bt.dk/krimi/kaldt-ud-til-stoerre-brand?referrer=RSS",
-     "published": "2026-12-13T07:44+00:00"
+     "title": "Ni anholdt i israelsk militærs aktion mod bosættere på Vestbredden",
+     "link": "https://www.bt.dk/udland/ni-anholdt-i-israelsk-militaers-aktion-mod-bosaettere-paa-vestbredden?referrer=RSS",
+     "published": "2026-12-13T22:29+00:00"
     },
     {
-     "title": "Myndighed melder ud: Massivt angreb i Danmark",
-     "link": "https://www.bt.dk/krimi/myndighed-melder-ud-massivt-angreb-i-danmark?referrer=RSS",
-     "published": "2026-12-13T07:03+00:00"
+     "title": "Tidligere canadisk premierminister død",
+     "link": "https://www.bt.dk/udland/tidligere-canadisk-premierminister-doed?referrer=RSS",
+     "published": "2026-12-13T21:51+00:00"
     },
     {
-     "title": "Mindst 20 kinesiske arbejdere sårede efter eksplosioner i Serbien",
-     "link": "https://www.bt.dk/udland/mindst-20-kinesiske-arbejdere-saarede-efter-eksplosioner-i-serbien?referrer=RSS",
-     "published": "2026-12-13T06:59+00:00"
+     "title": "Droneforbud og kilometervis af hegn skal sikre G20-topmøde",
+     "link": "https://www.bt.dk/udland/droneforbud-og-kilometervis-af-hegn-skal-sikre-g20-topmoede?referrer=RSS",
+     "published": "2026-12-13T21:29+00:00"
     },
     {
-     "title": "Chok i Stockholm: Skeletter fundet i lejlighedskælder",
-     "link": "https://www.bt.dk/samfund/chok-i-stockholm-skeletter-fundet-i-lejlighedskaelder?referrer=RSS",
-     "published": "2026-12-13T06:58+00:00"
+     "title": "Raseri ved moské: Kører ind i menneskemængde",
+     "link": "https://www.bt.dk/udland/raseri-ved-moske-koerer-ind-i-menneskemaengde?referrer=RSS",
+     "published": "2026-12-13T21:14+00:00"
     },
     {
-     "title": "Danmark har store udfordringer med Putins trick - her er vores muligheder",
-     "link": "https://www.bt.dk/udland/danmark-har-store-udfordringer-med-putins-trick-her-er-vores-muligheder?referrer=RSS",
-     "published": "2026-12-13T06:37+00:00"
+     "title": "15-årig sigtet for at kaste brændende sok op på bosteds tag",
+     "link": "https://www.bt.dk/krimi/15-aarig-sigtet-for-at-kaste-braendende-sok-op-paa-bosteds-tag?referrer=RSS",
+     "published": "2026-12-13T20:49+00:00"
     },
     {
-     "title": "LIVE: Danmark ramt af snevejr",
-     "link": "https://www.bt.dk/vejret/live-danmark-ramt-af-snevejr-1?referrer=RSS",
-     "published": "2026-12-13T06:13+00:00"
+     "title": "Mellemøstlige navne topper liste over konkurskarantæner",
+     "link": "https://www.bt.dk/samfund/mellemoestlige-navne-topper-liste-over-konkurskarantaener?referrer=RSS",
+     "published": "2026-12-13T20:42+00:00"
     },
     {
-     "title": "Anmeldelse: Her glemmer du alt om sprøde svær",
-     "link": "https://www.bt.dk/guides/anmeldelse-her-glemmer-du-alt-om-sproede-svaer?referrer=RSS",
-     "published": "2026-12-13T05:59+00:00"
+     "title": "Tidligere ejer og nabo om voldsom brand: 'Det brænder fra taget af'",
+     "link": "https://www.bt.dk/samfund/tidligere-ejer-og-nabo-om-voldsom-brand-det-braender-fra-taget-af?referrer=RSS",
+     "published": "2026-12-13T20:34+00:00"
     },
     {
-     "title": "Søndag byder på snevejr i store dele af landet",
-     "link": "https://www.bt.dk/samfund/soendag-byder-paa-snevejr-i-store-dele-af-landet?referrer=RSS",
-     "published": "2026-12-13T05:53+00:00"
+     "title": "Han er ikke et sekund i tvivl: Har aldrig været så voldsomt - nu gør vi mere end nogensinde",
+     "link": "https://www.bt.dk/udland/han-er-ikke-et-sekund-i-tvivl-har-aldrig-vaeret-saa-voldsomt-nu-goer-vi-mere-end-nogensinde?referrer=RSS",
+     "published": "2026-12-13T20:26+00:00"
     },
     {
-     "title": "Dystre tal: Hver fjerde dansker står til skattesmæk - og regningen vokser",
-     "link": "https://www.bt.dk/samfund/dystre-tal-hver-fjerde-dansker-staar-til-skattesmaek-og-regningen-vokser?referrer=RSS",
-     "published": "2026-12-13T05:12+00:00"
+     "title": "Qvortrup om stor opbakning til Mette F.-udtalelse: Derfor taber hun paradoksalt nok på det",
+     "link": "https://www.bt.dk/politik/qvortrup-om-stor-opbakning-til-mette-f-udtalelse-derfor-taber-hun-paradoksalt-nok-paa-det?referrer=RSS",
+     "published": "2026-12-13T20:11+00:00"
     }
    ]
   },
@@ -680,54 +680,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "CPR ramt af tredje massive angreb på fire måneder",
-     "link": "https://www.bt.dk/samfund/cpr-ramt-af-tredje-massive-angreb-paa-fire-maaneder?referrer=RSS",
-     "published": "2026-12-13T07:50+00:00"
+     "title": "14. december: Kan du svare rigtigt på dagens spørgsmål?",
+     "link": "https://www.bt.dk/film-tv-og-streaming/14-december-kan-du-svare-rigtigt-paa-dagens-spoergsmaal?referrer=RSS",
+     "published": "2026-12-13T23:02+00:00"
     },
     {
-     "title": "Kaldt ud til større brand",
-     "link": "https://www.bt.dk/krimi/kaldt-ud-til-stoerre-brand?referrer=RSS",
-     "published": "2026-12-13T07:44+00:00"
+     "title": "Frank efter forløsende sejr over United: Intet slår denne følelse",
+     "link": "https://www.bt.dk/fodbold/frank-efter-forloesende-sejr-over-united-intet-slaar-denne-foelelse?referrer=RSS",
+     "published": "2026-12-13T22:52+00:00"
     },
     {
-     "title": "Venindens store mareridt: 'Det har været hårdt'",
-     "link": "https://www.bt.dk/haandbold/venindens-store-mareridt-det-har-vaeret-haardt?referrer=RSS",
-     "published": "2026-12-13T07:37+00:00"
+     "title": "DMI advarer om lumsk vejrfænomen: 'Det er det glatteste, vi kan få i Danmark'",
+     "link": "https://www.bt.dk/vejret/dmi-advarer-om-lumsk-vejrfaenomen-det-er-det-glatteste-vi-kan-faa-i-danmark?referrer=RSS",
+     "published": "2026-12-13T22:48+00:00"
     },
     {
-     "title": "Hendes 16-årige søn blev truet på fritidsjobbet: Nu kommer hun med opråb",
-     "link": "https://www.bt.dk/penge/hendes-16-aarige-soen-blev-truet-paa-fritidsjobbet-nu-kommer-hun-med-opraab?referrer=RSS",
-     "published": "2026-12-13T07:26+00:00"
+     "title": "Gustav Salinas har en helt særlig juletradition: 'Jeg er ikke så vild med julemad'",
+     "link": "https://www.bt.dk/danske-kendte/gustav-salinas-har-en-helt-saerlig-juletradition-jeg-er-ikke-saa-vild-med-julemad?referrer=RSS",
+     "published": "2026-12-13T22:31+00:00"
     },
     {
-     "title": "Britisk dartkvinde føler sig komplet efter historisk VM-sejr",
-     "link": "https://www.bt.dk/sport/britisk-dartkvinde-foeler-sig-komplet-efter-historisk-vm-sejr?referrer=RSS",
-     "published": "2026-12-13T07:20+00:00"
+     "title": "Ni anholdt i israelsk militærs aktion mod bosættere på Vestbredden",
+     "link": "https://www.bt.dk/udland/ni-anholdt-i-israelsk-militaers-aktion-mod-bosaettere-paa-vestbredden?referrer=RSS",
+     "published": "2026-12-13T22:29+00:00"
     },
     {
-     "title": "Myndighed melder ud: Massivt angreb i Danmark",
-     "link": "https://www.bt.dk/krimi/myndighed-melder-ud-massivt-angreb-i-danmark?referrer=RSS",
-     "published": "2026-12-13T07:03+00:00"
+     "title": "Vinicius scorer kanonmål i Real Madrid-opvisning",
+     "link": "https://www.bt.dk/fodbold/vinicius-scorer-kanonmaal-i-real-madrid-opvisning?referrer=RSS",
+     "published": "2026-12-13T21:59+00:00"
     },
     {
-     "title": "Mindst 20 kinesiske arbejdere sårede efter eksplosioner i Serbien",
-     "link": "https://www.bt.dk/udland/mindst-20-kinesiske-arbejdere-saarede-efter-eksplosioner-i-serbien?referrer=RSS",
-     "published": "2026-12-13T06:59+00:00"
+     "title": "Tidligere canadisk premierminister død",
+     "link": "https://www.bt.dk/udland/tidligere-canadisk-premierminister-doed?referrer=RSS",
+     "published": "2026-12-13T21:51+00:00"
     },
     {
-     "title": "Chok i Stockholm: Skeletter fundet i lejlighedskælder",
-     "link": "https://www.bt.dk/samfund/chok-i-stockholm-skeletter-fundet-i-lejlighedskaelder?referrer=RSS",
-     "published": "2026-12-13T06:58+00:00"
+     "title": "Droneforbud og kilometervis af hegn skal sikre G20-topmøde",
+     "link": "https://www.bt.dk/udland/droneforbud-og-kilometervis-af-hegn-skal-sikre-g20-topmoede?referrer=RSS",
+     "published": "2026-12-13T21:29+00:00"
     },
     {
-     "title": "Tidligere Superliga-stjerne i voldsomt biluheld: Smadrede Lamborghini ind i lygtepæl",
-     "link": "https://www.bt.dk/fodbold/tidligere-superliga-stjerne-i-voldsomt-biluheld-smadrede-lamborghini-ind-i-lygtepael?referrer=RSS",
-     "published": "2026-12-13T06:53+00:00"
+     "title": "Raseri ved moské: Kører ind i menneskemængde",
+     "link": "https://www.bt.dk/udland/raseri-ved-moske-koerer-ind-i-menneskemaengde?referrer=RSS",
+     "published": "2026-12-13T21:14+00:00"
     },
     {
-     "title": "Danmark har store udfordringer med Putins trick - her er vores muligheder",
-     "link": "https://www.bt.dk/udland/danmark-har-store-udfordringer-med-putins-trick-her-er-vores-muligheder?referrer=RSS",
-     "published": "2026-12-13T06:37+00:00"
+     "title": "Thomas Frank får første sejr og trækker United tilbage i sølet",
+     "link": "https://www.bt.dk/fodbold/thomas-frank-faar-foerste-sejr-og-traekker-united-tilbage-i-soelet?referrer=RSS",
+     "published": "2026-12-13T21:02+00:00"
     }
    ]
   }
