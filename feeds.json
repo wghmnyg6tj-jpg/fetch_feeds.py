@@ -1,503 +1,47 @@
 {
- "generated": "2026-12-17T23:14+00:00",
+ "generated": "2026-12-18T02:18+00:00",
  "feeds": [
   {
    "source": "DR",
    "name": "Seneste nyt",
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Mindst 13 omkommet i mudderskred i Peru",
-     "link": "https://www.dr.dk/nyheder/seneste/mindst-13-omkommet-i-mudderskred-i-peru",
-     "published": "2026-12-17T17:45+00:00"
-    },
-    {
-     "title": "Repræsentanternes Hus stemmer for forbud mod kinesiske biler",
-     "link": "https://www.dr.dk/nyheder/seneste/repraesentanternes-hus-stemmer-forbud-mod-kinesiske-biler",
-     "published": "2026-12-17T16:52+00:00"
-    },
-    {
-     "title": "Nationalbanken følger ECB og hæver renten",
-     "link": "https://www.dr.dk/nyheder/seneste/nationalbanken-foelger-ecb-og-haever-renten-3",
-     "published": "2026-12-17T16:10+00:00"
-    },
-    {
-     "title": "Formodet bagmand i narkosag udleveret fra Dubai og varetægtsfængslet",
-     "link": "https://www.dr.dk/nyheder/seneste/formodet-bagmand-i-narkosag-udleveret-fra-dubai-og-varetaegtsfaengslet",
-     "published": "2026-12-17T15:57+00:00"
-    },
-    {
-     "title": "Lidl tilbagekalder ænder",
-     "link": "https://www.dr.dk/nyheder/seneste/lidl-tilbagekalder-aender",
-     "published": "2026-12-17T15:17+00:00"
-    },
-    {
-     "title": "21-årig tiltalt for at fremme terror på sociale medier",
-     "link": "https://www.dr.dk/nyheder/seneste/21-aarig-tiltalt-fremme-terror-paa-sociale-medier",
-     "published": "2026-12-17T14:31+00:00"
-    },
-    {
-     "title": "Flere anholdt efter knivstikkeri i Nysted på Lolland",
-     "link": "https://www.dr.dk/nyheder/seneste/flere-anholdt-efter-knivstikkeri-i-nysted-paa-lolland",
-     "published": "2026-12-17T14:19+00:00"
-    },
-    {
-     "title": "ECB hæver renten",
-     "link": "https://www.dr.dk/nyheder/seneste/ecb-haever-renten",
-     "published": "2026-12-17T13:38+00:00"
-    },
-    {
-     "title": "Imran Rashid er ny formand for Børnerådet",
-     "link": "https://www.dr.dk/nyheder/seneste/imran-rashid-er-ny-formand-boerneraadet",
-     "published": "2026-12-17T13:09+00:00"
-    },
-    {
-     "title": "Til februar bliver de første spadestik taget til Københavns nye metrolinje",
-     "link": "https://www.dr.dk/nyheder/seneste/til-februar-bliver-de-foerste-spadestik-taget-til-koebenhavns-nye-metrolinje",
-     "published": "2026-12-17T11:43+00:00"
-    },
-    {
-     "title": "EU vedtager den 22. sanktionspakke mod Rusland",
-     "link": "https://www.dr.dk/nyheder/seneste/eu-vedtager-den-22-sanktionspakke-mod-rusland",
-     "published": "2026-12-17T11:30+00:00"
-    },
-    {
-     "title": "Fire historier er nomineret til Cavlingprisen",
-     "link": "https://www.dr.dk/nyheder/seneste/fire-historier-er-nomineret-til-cavlingprisen",
-     "published": "2026-12-17T10:59+00:00"
-    },
-    {
-     "title": "Filippinernes vicepræsident fundet skyldig ved rigsret",
-     "link": "https://www.dr.dk/nyheder/seneste/filippinernes-vicepraesident-fundet-skyldig-ved-rigsret",
-     "published": "2026-12-17T09:59+00:00"
-    },
-    {
-     "title": "Nyt stenrev har på et år skabt liv på havbunden",
-     "link": "https://www.dr.dk/nyheder/seneste/nyt-stenrev-har-paa-et-aar-skabt-liv-paa-havbunden",
-     "published": "2026-12-17T08:16+00:00"
-    },
-    {
-     "title": "TV 2 bliver medejer af Ritzau",
-     "link": "https://www.dr.dk/nyheder/seneste/tv-2-bliver-medejer-af-ritzau",
-     "published": "2026-12-17T08:14+00:00"
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "DR",
    "name": "Alle nyheder",
    "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Mindst 13 omkommet i mudderskred i Peru",
-     "link": "https://www.dr.dk/nyheder/seneste/mindst-13-omkommet-i-mudderskred-i-peru",
-     "published": "2026-12-17T17:45+00:00"
-    },
-    {
-     "title": "Repræsentanternes Hus stemmer for forbud mod kinesiske biler",
-     "link": "https://www.dr.dk/nyheder/seneste/repraesentanternes-hus-stemmer-forbud-mod-kinesiske-biler",
-     "published": "2026-12-17T16:52+00:00"
-    },
-    {
-     "title": "Nationalbanken følger ECB og hæver renten",
-     "link": "https://www.dr.dk/nyheder/seneste/nationalbanken-foelger-ecb-og-haever-renten-3",
-     "published": "2026-12-17T16:10+00:00"
-    },
-    {
-     "title": "Formodet bagmand i narkosag udleveret fra Dubai og varetægtsfængslet",
-     "link": "https://www.dr.dk/nyheder/seneste/formodet-bagmand-i-narkosag-udleveret-fra-dubai-og-varetaegtsfaengslet",
-     "published": "2026-12-17T15:57+00:00"
-    },
-    {
-     "title": "Lidl tilbagekalder ænder",
-     "link": "https://www.dr.dk/nyheder/seneste/lidl-tilbagekalder-aender",
-     "published": "2026-12-17T15:17+00:00"
-    },
-    {
-     "title": "21-årig tiltalt for at fremme terror på sociale medier",
-     "link": "https://www.dr.dk/nyheder/seneste/21-aarig-tiltalt-fremme-terror-paa-sociale-medier",
-     "published": "2026-12-17T14:31+00:00"
-    },
-    {
-     "title": "Flere anholdt efter knivstikkeri i Nysted på Lolland",
-     "link": "https://www.dr.dk/nyheder/seneste/flere-anholdt-efter-knivstikkeri-i-nysted-paa-lolland",
-     "published": "2026-12-17T14:19+00:00"
-    },
-    {
-     "title": "ECB hæver renten",
-     "link": "https://www.dr.dk/nyheder/seneste/ecb-haever-renten",
-     "published": "2026-12-17T13:38+00:00"
-    },
-    {
-     "title": "Imran Rashid er ny formand for Børnerådet",
-     "link": "https://www.dr.dk/nyheder/seneste/imran-rashid-er-ny-formand-boerneraadet",
-     "published": "2026-12-17T13:09+00:00"
-    },
-    {
-     "title": "Til februar bliver de første spadestik taget til Københavns nye metrolinje",
-     "link": "https://www.dr.dk/nyheder/seneste/til-februar-bliver-de-foerste-spadestik-taget-til-koebenhavns-nye-metrolinje",
-     "published": "2026-12-17T11:43+00:00"
-    },
-    {
-     "title": "EU vedtager den 22. sanktionspakke mod Rusland",
-     "link": "https://www.dr.dk/nyheder/seneste/eu-vedtager-den-22-sanktionspakke-mod-rusland",
-     "published": "2026-12-17T11:30+00:00"
-    },
-    {
-     "title": "Fire historier er nomineret til Cavlingprisen",
-     "link": "https://www.dr.dk/nyheder/seneste/fire-historier-er-nomineret-til-cavlingprisen",
-     "published": "2026-12-17T10:59+00:00"
-    },
-    {
-     "title": "Filippinernes vicepræsident fundet skyldig ved rigsret",
-     "link": "https://www.dr.dk/nyheder/seneste/filippinernes-vicepraesident-fundet-skyldig-ved-rigsret",
-     "published": "2026-12-17T09:59+00:00"
-    },
-    {
-     "title": "Nyt stenrev har på et år skabt liv på havbunden",
-     "link": "https://www.dr.dk/nyheder/seneste/nyt-stenrev-har-paa-et-aar-skabt-liv-paa-havbunden",
-     "published": "2026-12-17T08:16+00:00"
-    },
-    {
-     "title": "TV 2 bliver medejer af Ritzau",
-     "link": "https://www.dr.dk/nyheder/seneste/tv-2-bliver-medejer-af-ritzau",
-     "published": "2026-12-17T08:14+00:00"
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "DR",
    "name": "Indland",
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Kunstig intelligens opdager, når de ældre falder",
-     "link": "https://www.dr.dk/nyheder/indland/reels/kunstig-intelligens-opdager-naar-de-aeldre-falder",
-     "published": "2026-12-17T20:34+00:00"
-    },
-    {
-     "title": "Hvem har ansvaret, hvis banken ikke passer godt nok på dine penge?",
-     "link": "https://www.dr.dk/nyheder/penge/hvem-har-ansvaret-hvis-banken-ikke-passer-godt-nok-paa-dine-penge",
-     "published": "2026-12-17T19:50+00:00"
-    },
-    {
-     "title": "Forslag om forbud mod datacentre på Lolland bliver nedstemt",
-     "link": "https://www.dr.dk/nyheder/indland/forslag-om-forbud-mod-datacentre-paa-lolland-bliver-nedstemt",
-     "published": "2026-12-17T19:40+00:00"
-    },
-    {
-     "title": "Får danskerne en dyrere elregning?",
-     "link": "https://www.dr.dk/nyheder/indland/reels/faar-danskerne-en-dyrere-elregning",
-     "published": "2026-12-17T19:00+00:00"
-    },
-    {
-     "title": "Dorthe mistede sin datter for tre år siden: Nu åbner hun kirken for andre med sorg",
-     "link": "https://www.dr.dk/nyheder/indland/dorthe-mistede-sin-datter-tre-aar-siden-nu-aabner-hun-kirken-andre-med-sorg",
-     "published": "2026-12-17T18:36+00:00"
-    },
-    {
-     "title": "Jacob Mchangama: Ny lov bryder med demokratiske principper",
-     "link": "https://www.dr.dk/nyheder/indland/reels/jacob-mchangama-ny-lov-bryder-med-demokratiske-principper",
-     "published": "2026-12-17T18:03+00:00"
-    },
-    {
-     "title": "Landets første rødlys-kameraer i gang i berygtet dødskryds",
-     "link": "https://www.dr.dk/nyheder/indland/landets-foerste-roedlys-kameraer-i-gang-i-berygtet-doedskryds",
-     "published": "2026-12-17T17:55+00:00"
-    },
-    {
-     "title": "Influenza ventes at ramme flere hen over julen",
-     "link": "https://www.dr.dk/nyheder/indland/influenza-ventes-ramme-flere-hen-over-julen",
-     "published": "2026-12-17T17:53+00:00"
-    },
-    {
-     "title": "Støvsuger, gebis og 30 år gammelt skolefoto: Se de vilde ting, vi glemmer i toget",
-     "link": "https://www.dr.dk/nyheder/indland/stoevsuger-gebis-og-30-aar-gammelt-skolefoto-se-de-vilde-ting-vi-glemmer-i-toget",
-     "published": "2026-12-17T17:05+00:00"
-    },
-    {
-     "title": "Picasso fik rekordmange af os på kunstmuseum – og der kommer mere af samme skuffe",
-     "link": "https://www.dr.dk/nyheder/indland/picasso-fik-rekordmange-af-os-paa-kunstmuseum-og-der-kommer-mere-af-samme-skuffe",
-     "published": "2026-12-17T14:19+00:00"
-    },
-    {
-     "title": "Guldsmed i København røvet ved højlys dag",
-     "link": "https://www.dr.dk/nyheder/indland/reels/guldsmed-i-koebenhavn-roevet-ved-hoejlys-dag",
-     "published": "2026-12-17T14:02+00:00"
-    },
-    {
-     "title": "De fik 100 kroner hver og skulle få dem til at vokse. I dag blev det afsløret, hvor meget de har tjent",
-     "link": "https://www.dr.dk/nyheder/indland/de-fik-100-kroner-hver-og-skulle-faa-dem-til-vokse-i-dag-blev-det-afsloeret-hvor-meget-de-har-tjent",
-     "published": "2026-12-17T12:32+00:00"
-    },
-    {
-     "title": "8-årige Eliza får stor juleoverraskelse",
-     "link": "https://www.dr.dk/nyheder/indland/reels/8-aarige-eliza-faar-stor-juleoverraskelse",
-     "published": "2026-12-17T12:00+00:00"
-    },
-    {
-     "title": "Københavns Politi jagter fem gerningsmænd efter rambuk-røveri mod guldsmed",
-     "link": "https://www.dr.dk/nyheder/indland/koebenhavns-politi-jagter-fem-gerningsmaend-efter-rambuk-roeveri-mod-guldsmed",
-     "published": "2026-12-17T11:42+00:00"
-    },
-    {
-     "title": "EU giver TikTok bøde på 14 milliarder",
-     "link": "https://www.dr.dk/nyheder/indland/eu-giver-tiktok-boede-paa-14-milliarder",
-     "published": "2026-12-17T11:00+00:00"
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "DR",
    "name": "Udland",
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Politiker advarer mod én ting ved ungdomsoprøret i 2026",
-     "link": "https://www.dr.dk/nyheder/udland/reels/politiker-advarer-mod-en-ting-ved-ungdomsoproeret-i-2026",
-     "published": "2026-12-17T16:25+00:00"
-    },
-    {
-     "title": "Repræsentanternes Hus afviser Trump-veto mod lov om Epstein-filer",
-     "link": "https://www.dr.dk/nyheder/udland/repraesentanternes-hus-afviser-trump-veto-af-lov-om-epstein-filer",
-     "published": "2026-12-17T16:21+00:00"
-    },
-    {
-     "title": "Trump vil være Mr. Veto – men hvor meget kan han egentlig bestemme?",
-     "link": "https://www.dr.dk/nyheder/udland/trump-vil-vaere-mr-veto-men-hvor-meget-kan-han-egentlig-bestemme",
-     "published": "2026-12-17T16:09+00:00"
-    },
-    {
-     "title": "Burnham vil af med Overhuset og skabe nyt folkevalgt kammer",
-     "link": "https://www.dr.dk/nyheder/udland/burnham-vil-af-med-overhuset-og-skabe-nyt-folkevalgt-kammer",
-     "published": "2026-12-17T13:30+00:00"
-    },
-    {
-     "title": "Ukrainske teenagepiger forgifter deres soldater på Ruslands bestilling, advarer ukrainsk politi",
-     "link": "https://www.dr.dk/nyheder/udland/ukrainske-teenagepiger-forgifter-deres-soldater-paa-ruslands-bestilling-advarer-ukrainsk-politi",
-     "published": "2026-12-17T08:48+00:00"
-    },
-    {
-     "title": "Kongressen tilsidesætter Trumps veto mod frigivelse af nye Epstein-dokumenter",
-     "link": "https://www.dr.dk/nyheder/udland/trump-nedlaegger-veto-i-epstein-sag",
-     "published": "2026-12-17T05:22+00:00"
-    },
-    {
-     "title": "Trump nedlægger veto mod lov, der vil offentliggøre flere Epstein-filer",
-     "link": "https://www.dr.dk/nyheder/udland/trump-nedlaegger-veto-mod-lov-om-offentliggoerelse-af-flere-epstein-filer",
-     "published": "2026-12-17T05:06+00:00"
-    },
-    {
-     "title": "Mere end 20 meldes såret i luftangreb i det østlige Ukraine",
-     "link": "https://www.dr.dk/nyheder/udland/mere-end-20-meldes-saaret-i-luftangreb-i-det-oestlige-ukraine",
-     "published": "2026-12-17T03:28+00:00"
-    },
-    {
-     "title": "Tidligere IDF-soldat: Se, hvor dybt vi er sunket",
-     "link": "https://www.dr.dk/nyheder/udland/reels/tidligere-idf-soldat-se-hvor-dybt-vi-er-sunket",
-     "published": "2026-12-16T20:16+00:00"
-    },
-    {
-     "title": "Ny trusselsvurdering peger på øget tilstedeværelse i Kaliningrad: Data peger i samme retning",
-     "link": "https://www.dr.dk/verificerer/ny-trusselsvurdering-peger-paa-oeget-tilstedevaerelse-i-kaliningrad-data-peger-i-samme-retning",
-     "published": "2026-12-16T19:40+00:00"
-    },
-    {
-     "title": "AfD indleder opgør med Tysklands public service-medier",
-     "link": "https://www.dr.dk/nyheder/udland/afd-indleder-opgoer-med-tysklands-public-service-medier",
-     "published": "2026-12-16T19:20+00:00"
-    },
-    {
-     "title": "På den anden side af Østersøen advarer de også om flere hybridangreb. Men den militære trussel fra Rusland ser ikke ud til at ændre sig",
-     "link": "https://www.dr.dk/nyheder/udland/paa-den-anden-side-af-oestersoeen-advarer-de-ogsaa-om-flere-hybridangreb-men-den-militaere-trussel",
-     "published": "2026-12-16T19:03+00:00"
-    },
-    {
-     "title": "På dagen hvor FE advarer om øget russisk trussel mod Danmark, åbner minister kontor for ukrainsk prestigeprojekt",
-     "link": "https://www.dr.dk/nyheder/indland/paa-dagen-hvor-fe-advarer-om-oeget-russisk-trussel-mod-danmark-aabner-minister-kontor-ukrainsk",
-     "published": "2026-12-16T17:56+00:00"
-    },
-    {
-     "title": "På få timer fjernede amerikanske elitesoldater Maduro: Er turen kommet til Cuba?",
-     "link": "https://www.dr.dk/nyheder/udland/paa-faa-timer-fjernede-amerikanske-elitesoldater-maduro-er-turen-kommet-til-cuba",
-     "published": "2026-12-16T17:32+00:00"
-    },
-    {
-     "title": "Rusland afviser påstande om indblanding i eksplosion i Serbien",
-     "link": "https://www.dr.dk/nyheder/udland/rusland-afviser-paastande-om-indblanding-i-eksplosion-i-serbien",
-     "published": "2026-12-16T14:20+00:00"
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "DR",
    "name": "Politik",
    "url": "https://www.dr.dk/nyheder/service/feeds/politik",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Jacob Mchangama: Ny lov bryder med demokratiske principper",
-     "link": "https://www.dr.dk/nyheder/indland/reels/jacob-mchangama-ny-lov-bryder-med-demokratiske-principper",
-     "published": "2026-12-17T18:03+00:00"
-    },
-    {
-     "title": "Regeringen vil løfte Beredskabsstyrelsen med millionbeløb",
-     "link": "https://www.dr.dk/nyheder/politik/regeringen-vil-loefte-beredskabsstyrelsen-med-millionbeloeb",
-     "published": "2026-12-17T15:29+00:00"
-    },
-    {
-     "title": "Wammen: Slut med at imamer og kriminelle familier hæver sig over loven",
-     "link": "https://www.dr.dk/nyheder/politik/wammen-slut-med-imamer-og-kriminelle-familier-haever-sig-over-loven",
-     "published": "2026-12-17T12:21+00:00"
-    },
-    {
-     "title": "Kontroversiel lov om ny medieombudsmand endeligt vedtaget",
-     "link": "https://www.dr.dk/nyheder/politik/kontroversiel-lov-om-ny-medieombudsmand-endeligt-vedtaget",
-     "published": "2026-12-17T12:04+00:00"
-    },
-    {
-     "title": "Hvad er der sat penge af til i 2027? Spørg Jens Ringberg",
-     "link": "https://www.dr.dk/nyheder/politik/hvad-betyder-finansloven-dig",
-     "published": "2026-12-17T10:25+00:00"
-    },
-    {
-     "title": "Svinebønder sprøjter medicin i raske dyr",
-     "link": "https://www.dr.dk/nyheder/politik/svineboender-sproejter-medicin-i-raske-dyr",
-     "published": "2026-12-17T04:50+00:00"
-    },
-    {
-     "title": "Magtens Morgenbrief: Løkke tog en fez på sammen med kongen og sparkede Mette Frederiksen over skinnebenet",
-     "link": "https://www.dr.dk/nyheder/politik/magtens-morgenbrief-loekke-tog-en-fez-paa-sammen-med-kongen-og-sparkede-mette-frederiksen-over",
-     "published": "2026-12-17T04:00+00:00"
-    },
-    {
-     "title": "Mette Frederiksen: 'Ukraine er en del af den europæiske familie'",
-     "link": "https://www.dr.dk/nyheder/politik/mette-frederiksen-ukraine-er-en-del-af-den-europaeiske-familie",
-     "published": "2026-12-16T19:40+00:00"
-    },
-    {
-     "title": "Blå partier vil afskaffe loft over boligejernes rentefradrag",
-     "link": "https://www.dr.dk/nyheder/politik/blaa-partier-vil-afskaffe-loft-over-boligejernes-rentefradrag",
-     "published": "2026-12-16T19:00+00:00"
-    },
-    {
-     "title": "Loft over rentefradraget vil ramme de rigeste, sagde statsministeren: Men det rammer også de fattigste, viser tallene",
-     "link": "https://www.dr.dk/nyheder/politik/loft-over-rentefradraget-vil-ramme-de-rigeste-sagde-statsministeren-men-det-rammer-ogsaa-de",
-     "published": "2026-12-16T15:00+00:00"
-    },
-    {
-     "title": "Advokater med tørklæde må godt repræsentere staten hos Kammeradvokaten",
-     "link": "https://www.dr.dk/nyheder/politik/advokater-med-toerklaede-maa-godt-repraesentere-staten-hos-kammeradvokaten",
-     "published": "2026-12-16T12:20+00:00"
-    },
-    {
-     "title": "For et år siden tordnede minister mod torskekvoter. Nu er hun selv med til at give nye kvoter",
-     "link": "https://www.dr.dk/nyheder/politik/et-aar-siden-tordnede-minister-mod-torskekvoter-nu-er-hun-selv-med-til-give-nye-kvoter",
-     "published": "2026-12-16T11:00+00:00"
-    },
-    {
-     "title": "Løkke er uenig med Mette Frederiksen i tørklædedebat",
-     "link": "https://www.dr.dk/nyheder/politik/loekke-er-uenig-med-mette-frederiksen-i-toerklaededebat",
-     "published": "2026-12-16T07:14+00:00"
-    },
-    {
-     "title": "6 ud af 10 vil af med privat krudt – hvad mener partierne?",
-     "link": "https://www.dr.dk/nyheder/politik/reels/6-ud-af-10-vil-af-med-privat-krudt-hvad-mener-partierne",
-     "published": "2026-12-15T17:43+00:00"
-    },
-    {
-     "title": "Inger Støjberg udlodder 20.000 kroner til en heldig vinder: 'Hun gør nar af danskerne'",
-     "link": "https://www.dr.dk/nyheder/politik/inger-stoejberg-udlodder-20-000-kroner-til-en-heldig-vinder-hun-goer-nar-af-danskerne",
-     "published": "2026-12-14T16:50+00:00"
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "DR",
    "name": "Penge",
    "url": "https://www.dr.dk/nyheder/service/feeds/penge",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Hvem har ansvaret, hvis banken ikke passer godt nok på dine penge?",
-     "link": "https://www.dr.dk/nyheder/penge/hvem-har-ansvaret-hvis-banken-ikke-passer-godt-nok-paa-dine-penge",
-     "published": "2026-12-17T19:50+00:00"
-    },
-    {
-     "title": "Ledelse får kritik i 'fortroligt' brev: Filmskolen ventede i månedsvis med at slå alarm i svindelsag",
-     "link": "https://www.dr.dk/nyheder/penge/ledelse-faar-kritik-i-fortroligt-brev-filmskolen-ventede-i-maanedsvis-med-slaa-alarm-i-svindelsag",
-     "published": "2026-12-17T13:07+00:00"
-    },
-    {
-     "title": "Royal Unibrew misser Coca-Cola-rettigheder",
-     "link": "https://www.dr.dk/nyheder/penge/royal-unibrew-misser-coca-cola-rettigheder",
-     "published": "2026-12-17T11:31+00:00"
-    },
-    {
-     "title": "Trods opbremsning i boligsalget kan 2026 ende som et af de bedste",
-     "link": "https://www.dr.dk/nyheder/penge/trods-opbremsning-i-boligsalget-kan-2026-ende-som-et-af-de-bedste",
-     "published": "2026-12-17T06:46+00:00"
-    },
-    {
-     "title": "Finanstilsynet advarer: Mange danske banker er for dårligt rustede til at passe på dine penge",
-     "link": "https://www.dr.dk/nyheder/penge/finanstilsynet-advarer-mange-danske-banker-er-daarligt-rustede-til-passe-paa-dine-penge",
-     "published": "2026-12-17T05:00+00:00"
-    },
-    {
-     "title": "Vestas afviser, at designfejl var skyld i vingeknæk",
-     "link": "https://www.dr.dk/nyheder/penge/vestas-afviser-designfejl-var-skyld-i-vingeknaek",
-     "published": "2026-12-16T08:49+00:00"
-    },
-    {
-     "title": "Eli Lillys modsvar til Novos Wegovy-pille godkendt i EU",
-     "link": "https://www.dr.dk/nyheder/penge/eli-lillys-modsvar-til-novos-wegovy-pille-godkendt-i-eu",
-     "published": "2026-12-16T06:43+00:00"
-    },
-    {
-     "title": "Gert tabte 300.000 kroner: Nu ændrer EU reglerne for banksvindel",
-     "link": "https://www.dr.dk/nyheder/penge/gert-tabte-300-000-kroner-nu-aendrer-eu-reglerne-banksvindel",
-     "published": "2026-12-15T13:06+00:00"
-    },
-    {
-     "title": "Dansk økonomi buldrer frem: Men væksten bliver halveret næste år",
-     "link": "https://www.dr.dk/nyheder/penge/dansk-oekonomi-buldrer-frem-men-vaeksten-bliver-halveret-naeste-aar",
-     "published": "2026-12-15T11:06+00:00"
-    },
-    {
-     "title": "Ombudsmand slår alarm om 'sort boks' bag nye ejendomsvurderinger: 'Særdeles uheldigt og bekymrende'",
-     "link": "https://www.dr.dk/nyheder/penge/ombudsmand-slaar-alarm-om-sort-boks-bag-nye-ejendomsvurderinger-saerdeles-uheldigt-og-bekymrende",
-     "published": "2026-12-15T09:52+00:00"
-    },
-    {
-     "title": "Utilfredse elkunder strømmer til gruppe-søgsmål mod tidligere direktør",
-     "link": "https://www.dr.dk/nyheder/indland/utilfredse-elkunder-stroemmer-til-gruppe-soegsmaal-mod-tidligere-direktoer",
-     "published": "2026-12-14T15:10+00:00"
-    },
-    {
-     "title": "Danmark slår tilbage mod stort advokatfirma i millionstrid",
-     "link": "https://www.dr.dk/nyheder/penge/danmark-slaar-tilbage-mod-stort-advokatfirma-i-millionstrid",
-     "published": "2026-12-14T12:00+00:00"
-    },
-    {
-     "title": "Omstridt elselskab får forbud mod at få nye kunder",
-     "link": "https://www.dr.dk/nyheder/penge/omstridt-elselskab-faar-forbud-mod-faa-nye-kunder",
-     "published": "2026-12-14T11:12+00:00"
-    },
-    {
-     "title": "Fyringer og lukninger rammer europæisk bilindustri: Er det game over for europæiske biler?",
-     "link": "https://www.dr.dk/nyheder/penge/fyringer-og-lukninger-rammer-europaeisk-bilindustri-er-det-game-over-europaeiske-biler",
-     "published": "2026-12-12T20:45+00:00"
-    },
-    {
-     "title": "På et hemmeligt krisemøde aftalte de en plan: Anklage mod topadvokater trækker tråde til sag om milliardbedrageri i Danmark",
-     "link": "https://www.dr.dk/nyheder/penge/paa-et-hemmeligt-krisemoede-aftalte-de-en-plan-anklage-mod-topadvokater-traekker-traade-til-sag-om",
-     "published": "2026-12-12T15:20+00:00"
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "Ekstra Bladet",
@@ -622,14 +166,19 @@
    "status": "ok",
    "items": [
     {
-     "title": "Argentinsk ekspræsident får lempet vilkårene for sin husarrest",
-     "link": "https://www.bt.dk/udland/argentinsk-ekspraesident-faar-lempet-vilkaarene-for-sin-husarrest?referrer=RSS",
-     "published": "2026-12-17T23:07+00:00"
+     "title": "Rapport: Bondi-angreb skyldtes ikke efterretningssvigt",
+     "link": "https://www.bt.dk/udland/rapport-bondi-angreb-skyldtes-ikke-efterretningssvigt?referrer=RSS",
+     "published": "2026-12-18T01:24+00:00"
     },
     {
      "title": "Novos næste vægttabshåb får grønt lys i USA",
      "link": "https://www.bt.dk/erhverv/novos-naeste-vaegttabshaab-faar-groent-lys-i-usa?referrer=RSS",
-     "published": "2026-12-17T23:01+00:00"
+     "published": "2026-12-17T23:50+00:00"
+    },
+    {
+     "title": "Argentinsk ekspræsident får lempet vilkårene for sin husarrest",
+     "link": "https://www.bt.dk/udland/argentinsk-ekspraesident-faar-lempet-vilkaarene-for-sin-husarrest?referrer=RSS",
+     "published": "2026-12-17T23:26+00:00"
     },
     {
      "title": "Russisk afhopper: Her er Putins næste desperate træk",
@@ -665,11 +214,6 @@
      "title": "B.T.s Mellemøst-korrespondent: Israels nye leder i et politisk minefelt",
      "link": "https://www.bt.dk/udland/bts-mellemoest-korrespondent-israels-nye-leder-i-et-politisk-minefelt?referrer=RSS",
      "published": "2026-12-17T21:34+00:00"
-    },
-    {
-     "title": "Joachim B. Olsen skærer igennem efter vildt Løkke-interview: Han har mindreværdskomplekser",
-     "link": "https://www.bt.dk/politik/joachim-b-olsen-skaerer-igennem-efter-vildt-loekke-interview-han-har-mindrevaerdskomplekser?referrer=RSS",
-     "published": "2026-12-17T21:14+00:00"
     }
    ]
   },
@@ -680,23 +224,33 @@
    "status": "ok",
    "items": [
     {
+     "title": "Rapport: Bondi-angreb skyldtes ikke efterretningssvigt",
+     "link": "https://www.bt.dk/udland/rapport-bondi-angreb-skyldtes-ikke-efterretningssvigt?referrer=RSS",
+     "published": "2026-12-18T01:24+00:00"
+    },
+    {
+     "title": "FCK-anfører hylder præstation i Rumænien efter modgang",
+     "link": "https://www.bt.dk/fodbold/fck-anfoerer-hylder-praestation-i-rumaenien-efter-modgang?referrer=RSS",
+     "published": "2026-12-18T00:59+00:00"
+    },
+    {
+     "title": "Novos næste vægttabshåb får grønt lys i USA",
+     "link": "https://www.bt.dk/erhverv/novos-naeste-vaegttabshaab-faar-groent-lys-i-usa?referrer=RSS",
+     "published": "2026-12-17T23:50+00:00"
+    },
+    {
+     "title": "Argentinsk ekspræsident får lempet vilkårene for sin husarrest",
+     "link": "https://www.bt.dk/udland/argentinsk-ekspraesident-faar-lempet-vilkaarene-for-sin-husarrest?referrer=RSS",
+     "published": "2026-12-17T23:26+00:00"
+    },
+    {
      "title": "Everton lever op til favoritværdighed i kvartfinale",
      "link": "https://www.bt.dk/fodbold/everton-lever-op-til-favoritvaerdighed-i-kvartfinale?referrer=RSS",
      "published": "2026-12-17T23:07+00:00"
     },
     {
-     "title": "Argentinsk ekspræsident får lempet vilkårene for sin husarrest",
-     "link": "https://www.bt.dk/udland/argentinsk-ekspraesident-faar-lempet-vilkaarene-for-sin-husarrest?referrer=RSS",
-     "published": "2026-12-17T23:07+00:00"
-    },
-    {
      "title": "18. december: Kan du svare rigtigt på dagens spørgsmål?",
      "link": "https://www.bt.dk/film-tv-og-streaming/18-december-kan-du-svare-rigtigt-paa-dagens-spoergsmaal?referrer=RSS",
-     "published": "2026-12-17T23:01+00:00"
-    },
-    {
-     "title": "Novos næste vægttabshåb får grønt lys i USA",
-     "link": "https://www.bt.dk/erhverv/novos-naeste-vaegttabshaab-faar-groent-lys-i-usa?referrer=RSS",
      "published": "2026-12-17T23:01+00:00"
     },
     {
@@ -718,16 +272,6 @@
      "title": "Russisk afhopper: Her er Putins næste desperate træk",
      "link": "https://www.bt.dk/udland/russisk-afhopper-her-er-putins-naeste-desperate-traek?referrer=RSS",
      "published": "2026-12-17T22:51+00:00"
-    },
-    {
-     "title": "Danmark topper koefficientrangliste for sæsonen",
-     "link": "https://www.bt.dk/fodbold/danmark-topper-koefficientrangliste-for-saesonen?referrer=RSS",
-     "published": "2026-12-17T22:50+00:00"
-    },
-    {
-     "title": "Norsk specialenhed henlægger sager om Marius Borg Høiby",
-     "link": "https://www.bt.dk/udland/norsk-specialenhed-henlaegger-sager-om-marius-borg-hoeiby?referrer=RSS",
-     "published": "2026-12-17T22:50+00:00"
     }
    ]
   }
