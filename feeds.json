@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T23:29+00:00",
+ "generated": "2026-12-20T02:09+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -622,9 +622,19 @@
    "status": "ok",
    "items": [
     {
+     "title": "Vance mødt med buhråb under tale til konservativt arrangement",
+     "link": "https://www.bt.dk/udland/vance-moedt-med-buhraab-under-tale-til-konservativt-arrangement?referrer=RSS",
+     "published": "2026-12-20T00:38+00:00"
+    },
+    {
      "title": "Melania Trump angriber republikaner efter Epstein-beskyldninger",
      "link": "https://www.bt.dk/udland/melania-trump-angriber-republikaner-efter-epstein-beskyldninger?referrer=RSS",
-     "published": "2026-12-19T23:11+00:00"
+     "published": "2026-12-19T23:35+00:00"
+    },
+    {
+     "title": "Netanyahu blæser til kamp mod Eisenkots nye regering",
+     "link": "https://www.bt.dk/udland/netanyahu-blaeser-til-kamp-mod-eisenkots-nye-regering?referrer=RSS",
+     "published": "2026-12-19T23:32+00:00"
     },
     {
      "title": "Melania Trump langer ud efter tv-vært efter Epstein-beskyldninger",
@@ -640,11 +650,6 @@
      "title": "Kærshovedgård har brugt 12 millioner på lægehjælp og medicin",
      "link": "https://www.bt.dk/krimi/kaershovedgaard-har-brugt-12-millioner-paa-laegehjaelp-og-medicin?referrer=RSS",
      "published": "2026-12-19T21:52+00:00"
-    },
-    {
-     "title": "Netanyahu blæser til kamp mod Eisenkots nye regering",
-     "link": "https://www.bt.dk/udland/netanyahu-blaeser-til-kamp-mod-eisenkots-nye-regering?referrer=RSS",
-     "published": "2026-12-19T21:43+00:00"
     },
     {
      "title": "Fransk valg-gyser: Le Pen fører - men en borgerlig joker kan vælte hende",
@@ -665,11 +670,6 @@
      "title": "Løkke fordømmer formodet russisk angreb i rumænsk farvand",
      "link": "https://www.bt.dk/udland/loekke-fordoemmer-formodet-russisk-angreb-i-rumaensk-farvand?referrer=RSS",
      "published": "2026-12-19T20:39+00:00"
-    },
-    {
-     "title": "Google-ingeniør siger op – og kommer med advarsel",
-     "link": "https://www.bt.dk/erhverv/google-ingenioer-siger-op--og-kommer-med-advarsel?referrer=RSS",
-     "published": "2026-12-19T20:22+00:00"
     }
    ]
   },
@@ -680,9 +680,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Michael Jordan-samlekort solgt for 39 millioner kroner",
+     "link": "https://www.bt.dk/oevrig-sport/michael-jordan-samlekort-solgt-for-39-millioner-kroner?referrer=RSS",
+     "published": "2026-12-20T01:30+00:00"
+    },
+    {
+     "title": "Vance mødt med buhråb under tale til konservativt arrangement",
+     "link": "https://www.bt.dk/udland/vance-moedt-med-buhraab-under-tale-til-konservativt-arrangement?referrer=RSS",
+     "published": "2026-12-20T00:38+00:00"
+    },
+    {
      "title": "Melania Trump angriber republikaner efter Epstein-beskyldninger",
      "link": "https://www.bt.dk/udland/melania-trump-angriber-republikaner-efter-epstein-beskyldninger?referrer=RSS",
-     "published": "2026-12-19T23:11+00:00"
+     "published": "2026-12-19T23:35+00:00"
+    },
+    {
+     "title": "Netanyahu blæser til kamp mod Eisenkots nye regering",
+     "link": "https://www.bt.dk/udland/netanyahu-blaeser-til-kamp-mod-eisenkots-nye-regering?referrer=RSS",
+     "published": "2026-12-19T23:32+00:00"
     },
     {
      "title": "20. december: Kan du svare rigtigt på dagens spørgsmål?",
@@ -713,21 +728,6 @@
      "title": "DMI ser ingen ko på isen: Du kommer hjem til jul, men....",
      "link": "https://www.bt.dk/vejret/dmi-ser-ingen-ko-paa-isen-du-kommer-hjem-til-jul-men?referrer=RSS",
      "published": "2026-12-19T21:59+00:00"
-    },
-    {
-     "title": "Kærshovedgård har brugt 12 millioner på lægehjælp og medicin",
-     "link": "https://www.bt.dk/krimi/kaershovedgaard-har-brugt-12-millioner-paa-laegehjaelp-og-medicin?referrer=RSS",
-     "published": "2026-12-19T21:52+00:00"
-    },
-    {
-     "title": "Netanyahu blæser til kamp mod Eisenkots nye regering",
-     "link": "https://www.bt.dk/udland/netanyahu-blaeser-til-kamp-mod-eisenkots-nye-regering?referrer=RSS",
-     "published": "2026-12-19T21:43+00:00"
-    },
-    {
-     "title": "Fransk valg-gyser: Le Pen fører - men en borgerlig joker kan vælte hende",
-     "link": "https://www.bt.dk/udland/fransk-valg-gyser-le-pen-foerer-men-en-borgerlig-joker-kan-vaelte-hende?referrer=RSS",
-     "published": "2026-12-19T21:39+00:00"
     }
    ]
   }
