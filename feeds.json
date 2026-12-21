@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T21:48+00:00",
+ "generated": "2026-12-21T00:50+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -174,6 +174,11 @@
    "status": "ok",
    "items": [
     {
+     "title": "Grønlands kvinder slår USA og kvalificerer sig til VM i håndbold",
+     "link": "https://www.dr.dk/nyheder/indland/groenland/groenlands-kvinder-slaar-usa-og-kvalificerer-sig-til-vm-i-haandbold",
+     "published": "2026-12-20T22:14+00:00"
+    },
+    {
      "title": "Har folk tillid til myndighederne i en krisesituation?",
      "link": "https://www.dr.dk/nyheder/indland/reels/har-folk-tillid-til-myndighederne-i-en-krisesituation",
      "published": "2026-12-20T21:10+00:00"
@@ -242,11 +247,6 @@
      "title": "Feber, snot og hoste: Flere ramt af influenza og ny coronavariant",
      "link": "https://www.dr.dk/nyheder/indland/feber-snot-og-hoste-flere-ramt-af-influenza-og-ny-coronavariant",
      "published": "2026-12-20T10:26+00:00"
-    },
-    {
-     "title": "Tidligere DR-journalist Bent Stuckert er død",
-     "link": "https://www.dr.dk/nyheder/indland/tidligere-dr-journalist-bent-stuckert-er-doed",
-     "published": "2026-12-20T09:06+00:00"
     }
    ]
   },
@@ -256,6 +256,11 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
    "status": "ok",
    "items": [
+    {
+     "title": "Politi advarer beboere: Isbjørne er blevet set nær islandsk landsby",
+     "link": "https://www.dr.dk/nyheder/udland/politi-advarer-beboere-isbjoerne-er-blevet-set-naer-islandsk-landsby",
+     "published": "2026-12-21T00:32+00:00"
+    },
     {
      "title": "Svenske apoteker melder udsolgt af coronatest",
      "link": "https://www.dr.dk/nyheder/udland/svenske-apoteker-melder-udsolgt-af-coronatest",
@@ -325,11 +330,6 @@
      "title": "Specialagent Donald Trump: Præsidenten har fået FBI-skilt",
      "link": "https://www.dr.dk/nyheder/udland/stjerner-og-striber/reels/specialagent-donald-trump-praesidenten-har-faaet-fbi-skilt",
      "published": "2026-12-19T19:15+00:00"
-    },
-    {
-     "title": "662 anholdt efter dagens protester i Frankrig",
-     "link": "https://www.dr.dk/nyheder/udland/370-anholdt-efter-protester-i-frankrig-44-af-dem-i-paris",
-     "published": "2026-12-19T18:16+00:00"
     }
    ]
   },
@@ -506,6 +506,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Færøsk fragtskib i flammer",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/faeroesk-fragtskib-i-flammer/11390832",
+     "published": "2026-12-20T22:20+00:00"
+    },
+    {
+     "title": "Chok i Madrid: \nKommer IKKE til at ske",
+     "link": "https://ekstrabladet.dk/sport/mourinho-lukker-doeren-for-transfersulten-brasilianer/11389568",
+     "published": "2026-12-20T22:11+00:00"
+    },
+    {
      "title": "Højlund-scoring på gammel hjemmebane var ikke nok for Napoli",
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/italienskfodbold/hoejlund-scoring-paa-gammel-hjemmebane-var-ikke-nok-for-napoli/11390820",
      "published": "2026-12-20T21:45+00:00"
@@ -532,7 +542,7 @@
     },
     {
      "title": "Politiet efterlyser Thomas",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/politiet-efterlyser-thomas/11390785",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/politiet-efterlyste-thomas/11390785",
      "published": "2026-12-20T20:31+00:00"
     },
     {
@@ -544,16 +554,6 @@
      "title": "Frank peger på 'bekymrende mønster'",
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/frank-peger-paa-bekymrende-moenster/11390618",
      "published": "2026-12-20T20:27+00:00"
-    },
-    {
-     "title": "Jul som nummer sjok: United skriver historie",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/jul-som-nummer-sjok-united-skriver-historie/11390707",
-     "published": "2026-12-20T20:27+00:00"
-    },
-    {
-     "title": "Bazar meldt til politiet",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/bazar-meldt-til-politiet/11390769",
-     "published": "2026-12-20T20:07+00:00"
     }
    ]
   },
@@ -563,6 +563,11 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Færøsk fragtskib i flammer",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/faeroesk-fragtskib-i-flammer/11390832",
+     "published": "2026-12-20T22:20+00:00"
+    },
     {
      "title": "Stod bag \ndating-fælde:\nKnaldet",
      "link": "https://ekstrabladet.dk/nyheder/Udland/stod-bag-dating-faelde-ukrainsk-svindelnetvaerk-knaldet/11388082",
@@ -575,7 +580,7 @@
     },
     {
      "title": "Politiet efterlyser Thomas",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/politiet-efterlyser-thomas/11390785",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/politiet-efterlyste-thomas/11390785",
      "published": "2026-12-20T20:31+00:00"
     },
     {
@@ -607,11 +612,6 @@
      "title": "Rejsekort beklager:\nPenge på vej",
      "link": "https://ekstrabladet.dk/nyheder/samfund/rejsekort-beklager-nu-er-pengene-paa-vej/11389056",
      "published": "2026-12-20T18:49+00:00"
-    },
-    {
-     "title": "Personpåkørsel: Mand afgået ved døden",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/personpaakoersel-mand-afgaaet-ved-doeden/11390711",
-     "published": "2026-12-20T18:37+00:00"
     }
    ]
   },
@@ -622,6 +622,41 @@
    "status": "ok",
    "items": [
     {
+     "title": "Otte personer dræbt af skud fra bevæbnede mænd i Colombia",
+     "link": "https://www.bt.dk/udland/otte-personer-draebt-af-skud-fra-bevaebnede-maend-i-colombia?referrer=RSS",
+     "published": "2026-12-21T00:40+00:00"
+    },
+    {
+     "title": "Politi advarer beboere: Isbjørne er blevet set nær islandsk landsby",
+     "link": "https://www.bt.dk/udland/politi-advarer-beboere-isbjoerne-er-blevet-set-naer-islandsk-landsby?referrer=RSS",
+     "published": "2026-12-21T00:30+00:00"
+    },
+    {
+     "title": "Avengers-film slår rekord for billetsalg i USA og Canada",
+     "link": "https://www.bt.dk/udland/avengers-film-slaar-rekord-for-billetsalg-i-usa-og-canada?referrer=RSS",
+     "published": "2026-12-20T23:35+00:00"
+    },
+    {
+     "title": "Brand i helt nyt fragtskib ved havnen i Tórshavn",
+     "link": "https://www.bt.dk/samfund/brand-i-helt-nyt-fragtskib-ved-havnen-i-torshavn?referrer=RSS",
+     "published": "2026-12-20T22:46+00:00"
+    },
+    {
+     "title": "Se vild video: USA med dødeligt angreb",
+     "link": "https://www.bt.dk/udland/se-vild-videousa-med-doedeligt-angreb?referrer=RSS",
+     "published": "2026-12-20T22:35+00:00"
+    },
+    {
+     "title": "Magtkamp i Trumps rækker: 'Vil helt sikkert ikke stille op'",
+     "link": "https://www.bt.dk/udland/magtkamp-i-trumps-raekker-vil-helt-sikkert-ikke-stille-op?referrer=RSS",
+     "published": "2026-12-20T22:25+00:00"
+    },
+    {
+     "title": "Politi efterlyser mand fra Aabenraa",
+     "link": "https://www.bt.dk/krimi/politi-efterlyser-mand-fra-aabenraa?referrer=RSS",
+     "published": "2026-12-20T22:07+00:00"
+    },
+    {
      "title": "Ny regel forbyder sex mellem USA's senatorer og Senatets ansatte",
      "link": "https://www.bt.dk/udland/ny-regel-forbyder-sex-mellem-usas-senatorer-og-senatets-ansatte?referrer=RSS",
      "published": "2026-12-20T21:31+00:00"
@@ -635,41 +670,6 @@
      "title": "Ny Megafon-måling chokerer: 'Hun har lavet en Pia Olsen Dyhr'",
      "link": "https://www.bt.dk/politik/ny-megafon-maaling-chokerer-hun-har-lavet-en-pia-olsen-dyhr?referrer=RSS",
      "published": "2026-12-20T20:58+00:00"
-    },
-    {
-     "title": "Se viralt øjeblik: Sagde Vance virkelig det?",
-     "link": "https://www.bt.dk/udland/se-viralt-oejeblik-sagde-vance-virkelig-det?referrer=RSS",
-     "published": "2026-12-20T20:52+00:00"
-    },
-    {
-     "title": "Bazar i København er politianmeldt på grund af salg af farlig kommen",
-     "link": "https://www.bt.dk/samfund/bazar-i-koebenhavn-er-politianmeldt-paa-grund-af-salg-af-farlig-kommen?referrer=RSS",
-     "published": "2026-12-20T20:45+00:00"
-    },
-    {
-     "title": "Mand er afgået ved døden efter påkørsel af tog i Odense",
-     "link": "https://www.bt.dk/krimi/mand-er-afgaaet-ved-doeden-efter-paakoersel-af-tog-i-odense?referrer=RSS",
-     "published": "2026-12-20T20:32+00:00"
-    },
-    {
-     "title": "Politi efterlyser Thomas",
-     "link": "https://www.bt.dk/krimi/politi-efterlyser-thomas?referrer=RSS",
-     "published": "2026-12-20T20:24+00:00"
-    },
-    {
-     "title": "Nordvest Bazar får sur smiley – politianmeldes for kommen-salg",
-     "link": "https://www.bt.dk/samfund/nordvest-bazar-faar-sur-smiley--politianmeldes-for-kommen-salg?referrer=RSS",
-     "published": "2026-12-20T19:58+00:00"
-    },
-    {
-     "title": "IKEA ramt af cyberangreb – kundedata kan være lækket",
-     "link": "https://www.bt.dk/erhverv/ikea-ramt-af-cyberangreb-kundedata-kan-vaere-laekket?referrer=RSS",
-     "published": "2026-12-20T19:18+00:00"
-    },
-    {
-     "title": "Novo får kritik for kampagne om tjek af fædre i fodboldklubber",
-     "link": "https://www.bt.dk/samfund/novo-faar-kritik-for-kampagne-om-tjek-af-faedre-i-fodboldklubber?referrer=RSS",
-     "published": "2026-12-20T19:16+00:00"
     }
    ]
   },
@@ -680,54 +680,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Napoli smider føringer efter tidligt Højlund-mål",
-     "link": "https://www.bt.dk/fodbold/napoli-smider-foeringer-efter-tidligt-hoejlund-maal?referrer=RSS",
-     "published": "2026-12-20T21:43+00:00"
+     "title": "Otte personer dræbt af skud fra bevæbnede mænd i Colombia",
+     "link": "https://www.bt.dk/udland/otte-personer-draebt-af-skud-fra-bevaebnede-maend-i-colombia?referrer=RSS",
+     "published": "2026-12-21T00:40+00:00"
     },
     {
-     "title": "Ny regel forbyder sex mellem USA's senatorer og Senatets ansatte",
-     "link": "https://www.bt.dk/udland/ny-regel-forbyder-sex-mellem-usas-senatorer-og-senatets-ansatte?referrer=RSS",
-     "published": "2026-12-20T21:31+00:00"
+     "title": "Politi advarer beboere: Isbjørne er blevet set nær islandsk landsby",
+     "link": "https://www.bt.dk/udland/politi-advarer-beboere-isbjoerne-er-blevet-set-naer-islandsk-landsby?referrer=RSS",
+     "published": "2026-12-21T00:30+00:00"
     },
     {
-     "title": "Efter skyderi: Kendt DJ giver livstegn fra hospitalssengen",
-     "link": "https://www.bt.dk/kendte/efter-skyderi-kendt-dj-giver-livstegn-fra-hospitalssengen?referrer=RSS",
-     "published": "2026-12-20T21:26+00:00"
+     "title": "Avengers-film slår rekord for billetsalg i USA og Canada",
+     "link": "https://www.bt.dk/udland/avengers-film-slaar-rekord-for-billetsalg-i-usa-og-canada?referrer=RSS",
+     "published": "2026-12-20T23:35+00:00"
     },
     {
-     "title": "Seksuelle forhold med ansatte forbydes i Senatet",
-     "link": "https://www.bt.dk/udland/seksuelle-forhold-med-ansatte-forbydes-i-senatet?referrer=RSS",
-     "published": "2026-12-20T21:14+00:00"
+     "title": "21. december: Kan du svare rigtigt på dagens spørgsmål?",
+     "link": "https://www.bt.dk/film-tv-og-streaming/21-december-kan-du-svare-rigtigt-paa-dagens-spoergsmaal?referrer=RSS",
+     "published": "2026-12-20T23:01+00:00"
     },
     {
-     "title": "Ung svømmer sætter individuel dansk rekord for 30. gang",
-     "link": "https://www.bt.dk/oevrig-sport/ung-svoemmer-saetter-individuel-dansk-rekord-for-30-gang?referrer=RSS",
-     "published": "2026-12-20T21:09+00:00"
+     "title": "Brand i helt nyt fragtskib ved havnen i Tórshavn",
+     "link": "https://www.bt.dk/samfund/brand-i-helt-nyt-fragtskib-ved-havnen-i-torshavn?referrer=RSS",
+     "published": "2026-12-20T22:46+00:00"
     },
     {
-     "title": "Ny Megafon-måling chokerer: 'Hun har lavet en Pia Olsen Dyhr'",
-     "link": "https://www.bt.dk/politik/ny-megafon-maaling-chokerer-hun-har-lavet-en-pia-olsen-dyhr?referrer=RSS",
-     "published": "2026-12-20T20:58+00:00"
+     "title": "Se vild video: USA med dødeligt angreb",
+     "link": "https://www.bt.dk/udland/se-vild-videousa-med-doedeligt-angreb?referrer=RSS",
+     "published": "2026-12-20T22:35+00:00"
     },
     {
-     "title": "Se viralt øjeblik: Sagde Vance virkelig det?",
-     "link": "https://www.bt.dk/udland/se-viralt-oejeblik-sagde-vance-virkelig-det?referrer=RSS",
-     "published": "2026-12-20T20:52+00:00"
+     "title": "Magtkamp i Trumps rækker: 'Vil helt sikkert ikke stille op'",
+     "link": "https://www.bt.dk/udland/magtkamp-i-trumps-raekker-vil-helt-sikkert-ikke-stille-op?referrer=RSS",
+     "published": "2026-12-20T22:25+00:00"
     },
     {
-     "title": "Disse fødevarer er steget mest i pris: Op til 60 procent dyrere end for fem år siden",
-     "link": "https://www.bt.dk/dagligvarer/disse-foedevarer-er-steget-mest-i-pris-op-til-60-procent-dyrere-end-for-fem-aar-siden?referrer=RSS",
-     "published": "2026-12-20T20:46+00:00"
+     "title": "Chefsygeplejerske med opfordring til syge: Overvej mundbind",
+     "link": "https://www.bt.dk/sundhed/chefsygeplejerske-med-opfordring-til-syge-overvej-mundbind?referrer=RSS",
+     "published": "2026-12-20T22:22+00:00"
     },
     {
-     "title": "Bazar i København er politianmeldt på grund af salg af farlig kommen",
-     "link": "https://www.bt.dk/samfund/bazar-i-koebenhavn-er-politianmeldt-paa-grund-af-salg-af-farlig-kommen?referrer=RSS",
-     "published": "2026-12-20T20:45+00:00"
+     "title": "Politi efterlyser mand fra Aabenraa",
+     "link": "https://www.bt.dk/krimi/politi-efterlyser-mand-fra-aabenraa?referrer=RSS",
+     "published": "2026-12-20T22:07+00:00"
     },
     {
-     "title": "Mand er afgået ved døden efter påkørsel af tog i Odense",
-     "link": "https://www.bt.dk/krimi/mand-er-afgaaet-ved-doeden-efter-paakoersel-af-tog-i-odense?referrer=RSS",
-     "published": "2026-12-20T20:32+00:00"
+     "title": "To Mbappé-kasser grundlægger sikker Real-sejr",
+     "link": "https://www.bt.dk/fodbold/to-mbappe-kasser-grundlaegger-sikker-real-sejr?referrer=RSS",
+     "published": "2026-12-20T21:56+00:00"
     }
    ]
   }
