@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T22:59+00:00",
+ "generated": "2026-12-22T03:41+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -7,6 +7,11 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
+     "link": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
+     "published": "2026-12-22T00:43+00:00"
+    },
     {
      "title": "FN peger på ny midlertidig generalsekretær",
      "link": "https://www.dr.dk/nyheder/seneste/fn-udpeger-ny-midlertidig-generalsekretaer",
@@ -76,11 +81,6 @@
      "title": "Politi: Personpåkørsel på banegård skyldtes ulykke",
      "link": "https://www.dr.dk/nyheder/seneste/politi-personpaakoersel-paa-banegaard-skyldtes-ulykke",
      "published": "2026-12-21T05:56+00:00"
-    },
-    {
-     "title": "Region Østdanmark får to akutnumre",
-     "link": "https://www.dr.dk/nyheder/seneste/region-oestdanmark-faar-akutnumre",
-     "published": "2026-12-21T05:17+00:00"
     }
    ]
   },
@@ -91,6 +91,11 @@
    "status": "ok",
    "items": [
     {
+     "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
+     "link": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
+     "published": "2026-12-22T00:43+00:00"
+    },
+    {
      "title": "FN peger på ny midlertidig generalsekretær",
      "link": "https://www.dr.dk/nyheder/seneste/fn-udpeger-ny-midlertidig-generalsekretaer",
      "published": "2026-12-21T21:29+00:00"
@@ -159,11 +164,6 @@
      "title": "Politi: Personpåkørsel på banegård skyldtes ulykke",
      "link": "https://www.dr.dk/nyheder/seneste/politi-personpaakoersel-paa-banegaard-skyldtes-ulykke",
      "published": "2026-12-21T05:56+00:00"
-    },
-    {
-     "title": "Region Østdanmark får to akutnumre",
-     "link": "https://www.dr.dk/nyheder/seneste/region-oestdanmark-faar-akutnumre",
-     "published": "2026-12-21T05:17+00:00"
     }
    ]
   },
@@ -257,6 +257,11 @@
    "status": "ok",
    "items": [
     {
+     "title": "11 afstemninger og stadig ingen ny FN-chef. Hvad splitter stormagterne?",
+     "link": "https://www.dr.dk/nyheder/udland/11-afstemninger-og-stadig-ingen-ny-fn-chef-hvad-splitter-stormagterne",
+     "published": "2026-12-22T03:30+00:00"
+    },
+    {
      "title": "Serbisk politi anholder tidligere premierminister og otte andre i korruptionssag",
      "link": "https://www.dr.dk/nyheder/udland/serbisk-politi-anholder-tidligere-premierminister-og-otte-andre-i-korruptionssag",
      "published": "2026-12-21T21:22+00:00"
@@ -325,11 +330,6 @@
      "title": "Myndigheder skyder og dræber to isbjørne i Island",
      "link": "https://www.dr.dk/nyheder/udland/politi-advarer-beboere-isbjoerne-er-blevet-set-naer-islandsk-landsby",
      "published": "2026-12-21T00:32+00:00"
-    },
-    {
-     "title": "Svenske apoteker melder udsolgt af coronatest",
-     "link": "https://www.dr.dk/nyheder/udland/svenske-apoteker-melder-udsolgt-af-coronatest",
-     "published": "2026-12-20T18:37+00:00"
     }
    ]
   },
@@ -622,6 +622,26 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nordkoreas leder vil styrke landets arsenal af atomvåben",
+     "link": "https://www.bt.dk/udland/nordkoreas-leder-vil-styrke-landets-arsenal-af-atomvaaben?referrer=RSS",
+     "published": "2026-12-22T02:17+00:00"
+    },
+    {
+     "title": "Australiere advares om risiko for ny bølge af cyberangreb",
+     "link": "https://www.bt.dk/udland/australiere-advares-om-risiko-for-ny-boelge-af-cyberangreb?referrer=RSS",
+     "published": "2026-12-22T01:13+00:00"
+    },
+    {
+     "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
+     "link": "https://www.bt.dk/udland/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait?referrer=RSS",
+     "published": "2026-12-22T00:40+00:00"
+    },
+    {
+     "title": "Kongressen strammer eksportkontrol med mikrochips efter Nvidia-skandale",
+     "link": "https://www.bt.dk/udland/kongressen-strammer-eksportkontrol-med-mikrochips-efter-nvidia-skandale?referrer=RSS",
+     "published": "2026-12-21T23:32+00:00"
+    },
+    {
      "title": "Massivt kaos i USA: Tusinder uden strøm",
      "link": "https://www.bt.dk/udland/massivt-kaos-i-usa-tusinder-uden-stroem?referrer=RSS",
      "published": "2026-12-21T22:38+00:00"
@@ -650,26 +670,6 @@
      "title": "Dramatisk øjeblik: Lille pige reddet",
      "link": "https://www.bt.dk/udland/dramatisk-oejeblik-lille-pige-reddet?referrer=RSS",
      "published": "2026-12-21T21:29+00:00"
-    },
-    {
-     "title": "Utroligt: Her finder de ham",
-     "link": "https://www.bt.dk/udland/utroligt-her-finder-de-ham?referrer=RSS",
-     "published": "2026-12-21T21:15+00:00"
-    },
-    {
-     "title": "Voldsom weekend: Kraftfuld snestorm ramte skiferiedestination",
-     "link": "https://www.bt.dk/vejret/voldsom-weekend-kraftfuld-snestorm-ramte-skiferiedestination?referrer=RSS",
-     "published": "2026-12-21T21:10+00:00"
-    },
-    {
-     "title": "Konkurs hos franchisetager vil koste selskab bag Svane Køkkenet millioner",
-     "link": "https://www.bt.dk/erhverv/konkurs-hos-franchisetager-vil-koste-selskab-bag-svane-koekkenet-millioner?referrer=RSS",
-     "published": "2026-12-21T20:55+00:00"
-    },
-    {
-     "title": "OpenAI lukker projekt omgående: Agerede på egen hånd",
-     "link": "https://www.bt.dk/erhverv/openai-lukker-projekt-omgaaende-agerede-paa-egen-haand?referrer=RSS",
-     "published": "2026-12-21T20:49+00:00"
     }
    ]
   },
@@ -679,6 +679,41 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Nike afbryder samarbejde med NBA-stjerne efter knap 20 år",
+     "link": "https://www.bt.dk/oevrig-sport/nike-afbryder-samarbejde-med-nba-stjerne-efter-knap-20-aar?referrer=RSS",
+     "published": "2026-12-22T03:26+00:00"
+    },
+    {
+     "title": "Nordkoreas leder vil styrke landets arsenal af atomvåben",
+     "link": "https://www.bt.dk/udland/nordkoreas-leder-vil-styrke-landets-arsenal-af-atomvaaben?referrer=RSS",
+     "published": "2026-12-22T02:17+00:00"
+    },
+    {
+     "title": "Neymar forlænger kontrakt med sin barndomsklub",
+     "link": "https://www.bt.dk/fodbold/neymar-forlaenger-kontrakt-med-sin-barndomsklub?referrer=RSS",
+     "published": "2026-12-22T01:33+00:00"
+    },
+    {
+     "title": "Australiere advares om risiko for ny bølge af cyberangreb",
+     "link": "https://www.bt.dk/udland/australiere-advares-om-risiko-for-ny-boelge-af-cyberangreb?referrer=RSS",
+     "published": "2026-12-22T01:13+00:00"
+    },
+    {
+     "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
+     "link": "https://www.bt.dk/udland/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait?referrer=RSS",
+     "published": "2026-12-22T00:40+00:00"
+    },
+    {
+     "title": "Kongressen strammer eksportkontrol med mikrochips efter Nvidia-skandale",
+     "link": "https://www.bt.dk/udland/kongressen-strammer-eksportkontrol-med-mikrochips-efter-nvidia-skandale?referrer=RSS",
+     "published": "2026-12-21T23:32+00:00"
+    },
+    {
+     "title": "22. december: Kan du svare rigtigt på dagens spørgsmål?",
+     "link": "https://www.bt.dk/film-tv-og-streaming/22-december-kan-du-svare-rigtigt-paa-dagens-spoergsmaal?referrer=RSS",
+     "published": "2026-12-21T23:02+00:00"
+    },
     {
      "title": "Farvel til megastjerne: Nike bryder med Kevin Durant",
      "link": "https://www.bt.dk/oevrig-sport/farvel-til-megastjerne-nike-bryder-med-kevin-durant?referrer=RSS",
@@ -693,41 +728,6 @@
      "title": "Richard Portnow er død",
      "link": "https://www.bt.dk/int-kendte/richard-portnow-er-doed?referrer=RSS",
      "published": "2026-12-21T22:30+00:00"
-    },
-    {
-     "title": "16-årige Tobias er forsvundet: 'Vi er bekymrede for ham'",
-     "link": "https://www.bt.dk/krimi/16-aarige-tobias-er-forsvundet-vi-er-bekymrede-for-ham?referrer=RSS",
-     "published": "2026-12-21T22:28+00:00"
-    },
-    {
-     "title": "Angreb efter angreb: Nu slår prominente navne alarm – 'den seneste eskalering er en trussel'",
-     "link": "https://www.bt.dk/udland/angreb-efter-angreb-nu-slaar-prominente-navne-alarm--den-seneste-eskalering-er-en-trussel?referrer=RSS",
-     "published": "2026-12-21T22:17+00:00"
-    },
-    {
-     "title": "'Katastrofe' på svensk tv: Lagt ned af sygdom",
-     "link": "https://www.bt.dk/udland/katastrofe-paa-svensk-tv-lagt-ned-af-sygdom?referrer=RSS",
-     "published": "2026-12-21T22:10+00:00"
-    },
-    {
-     "title": "Aston Villa straffer hullede Chelsea i stort VAR-drama",
-     "link": "https://www.bt.dk/fodbold/aston-villa-straffer-hullede-chelsea-i-stort-var-drama?referrer=RSS",
-     "published": "2026-12-21T22:05+00:00"
-    },
-    {
-     "title": "Eksperter advarer mod populær julegave: Kan være værdiløs",
-     "link": "https://www.bt.dk/privatoekonomi/eksperter-advarer-mod-populaer-julegave-kan-vaere-vaerdiloes?referrer=RSS",
-     "published": "2026-12-21T22:03+00:00"
-    },
-    {
-     "title": "FN-diplomat fra Guyana kan afløse Guterres midlertidigt",
-     "link": "https://www.bt.dk/udland/fn-diplomat-fra-guyana-kan-afloese-guterres-midlertidigt?referrer=RSS",
-     "published": "2026-12-21T21:59+00:00"
-    },
-    {
-     "title": "Helle Thorning-Schmidt festede med kong Charles: 'Vi havde det hyggeligt'",
-     "link": "https://www.bt.dk/danske-kendte/helle-thorning-schmidt-festede-med-kong-charles-vi-havde-det-hyggeligt?referrer=RSS",
-     "published": "2026-12-21T21:43+00:00"
     }
    ]
   }
