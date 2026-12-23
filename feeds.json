@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T22:35+00:00",
+ "generated": "2026-12-23T02:54+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -7,6 +7,16 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "35 minearbejdere er fanget i oversvømmet guldmine i Bolivia",
+     "link": "https://www.dr.dk/nyheder/seneste/35-minearbejdere-er-fanget-i-oversvoemmet-guldmine-i-bolivia",
+     "published": "2026-12-23T00:48+00:00"
+    },
+    {
+     "title": "Russiske missilangreb rammer boliger i Kyiv og dræber mindst én",
+     "link": "https://www.dr.dk/nyheder/seneste/russiske-missilangreb-rammer-boliger-i-kyiv-og-draeber-mindst-en",
+     "published": "2026-12-22T22:54+00:00"
+    },
     {
      "title": "Over 50 personer tiltalt for drab efter eksplosion i Beirut i 2020",
      "link": "https://www.dr.dk/nyheder/seneste/over-50-personer-tiltalt-drab-efter-eksplosion-i-beirut-i-2020",
@@ -71,16 +81,6 @@
      "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
      "link": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
      "published": "2026-12-22T00:43+00:00"
-    },
-    {
-     "title": "FN peger på ny midlertidig generalsekretær",
-     "link": "https://www.dr.dk/nyheder/seneste/fn-udpeger-ny-midlertidig-generalsekretaer",
-     "published": "2026-12-21T21:29+00:00"
-    },
-    {
-     "title": "Preben Elkjær stopper på Viaplay efter 29 år",
-     "link": "https://www.dr.dk/nyheder/seneste/preben-elkjaer-stopper-paa-viaplay-efter-29-aar",
-     "published": "2026-12-21T13:23+00:00"
     }
    ]
   },
@@ -91,6 +91,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "35 minearbejdere er fanget i oversvømmet guldmine i Bolivia",
+     "link": "https://www.dr.dk/nyheder/seneste/35-minearbejdere-er-fanget-i-oversvoemmet-guldmine-i-bolivia",
+     "published": "2026-12-23T00:48+00:00"
+    },
+    {
+     "title": "Russiske missilangreb rammer boliger i Kyiv og dræber mindst én",
+     "link": "https://www.dr.dk/nyheder/seneste/russiske-missilangreb-rammer-boliger-i-kyiv-og-draeber-mindst-en",
+     "published": "2026-12-22T22:54+00:00"
+    },
+    {
      "title": "Over 50 personer tiltalt for drab efter eksplosion i Beirut i 2020",
      "link": "https://www.dr.dk/nyheder/seneste/over-50-personer-tiltalt-drab-efter-eksplosion-i-beirut-i-2020",
      "published": "2026-12-22T20:48+00:00"
@@ -154,16 +164,6 @@
      "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
      "link": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
      "published": "2026-12-22T00:43+00:00"
-    },
-    {
-     "title": "FN peger på ny midlertidig generalsekretær",
-     "link": "https://www.dr.dk/nyheder/seneste/fn-udpeger-ny-midlertidig-generalsekretaer",
-     "published": "2026-12-21T21:29+00:00"
-    },
-    {
-     "title": "Preben Elkjær stopper på Viaplay efter 29 år",
-     "link": "https://www.dr.dk/nyheder/seneste/preben-elkjaer-stopper-paa-viaplay-efter-29-aar",
-     "published": "2026-12-21T13:23+00:00"
     }
    ]
   },
@@ -257,6 +257,21 @@
    "status": "ok",
    "items": [
     {
+     "title": "Hollywoodlegenden Clint Eastwood er død",
+     "link": "https://www.dr.dk/nyheder/udland/hollywoodlegenden-clint-eastwood-er-doed",
+     "published": "2026-12-23T02:07+00:00"
+    },
+    {
+     "title": "Clint Eastwood er død. Han blev 96 år",
+     "link": "https://www.dr.dk/nyheder/udland/clint-eastwood-er-doed-96-aar-gammel",
+     "published": "2026-12-23T01:43+00:00"
+    },
+    {
+     "title": "Trump efter møde med Israels nye premierminister: Ingen umiddelbare planer om Iran",
+     "link": "https://www.dr.dk/nyheder/udland/trump-efter-moede-med-israels-nye-premierminister-ingen-umiddelbare-planer-om-iran",
+     "published": "2026-12-23T00:23+00:00"
+    },
+    {
      "title": "SpaceX opnår historisk landing som led i ambition om genanvendelighed",
      "link": "https://www.dr.dk/nyheder/udland/spacex-opnaar-historisk-landing-som-led-i-ambition-om-genanvendelighed",
      "published": "2026-12-22T20:33+00:00"
@@ -315,21 +330,6 @@
      "title": "Isbjørnedrab sætter gang i debat i Island",
      "link": "https://www.dr.dk/nyheder/udland/reels/isbjoernedrab-saetter-gang-i-debat-i-island",
      "published": "2026-12-22T14:30+00:00"
-    },
-    {
-     "title": "Zelenskyj vil flytte Ukraines ambassadør i Danmark til London",
-     "link": "https://www.dr.dk/nyheder/udland/live-krigen-i-ukraine?focusId=13089667#liveblog-embed",
-     "published": "2026-12-22T13:05+00:00"
-    },
-    {
-     "title": "Efter et 'problematisk forhold'. Nu skal Trump stå ansigt til ansigt med Israels nye leder",
-     "link": "https://www.dr.dk/nyheder/udland/efter-et-problematisk-forhold-nu-skal-trump-staa-ansigt-til-ansigt-israels-nye-leder",
-     "published": "2026-12-22T12:15+00:00"
-    },
-    {
-     "title": "Yderligere fire er døde efter kraftig eksplosion i Serbien",
-     "link": "https://www.dr.dk/nyheder/udland/live-kraftig-eksplosion-naer-beograd?focusId=13089485#liveblog-embed",
-     "published": "2026-12-22T12:11+00:00"
     }
    ]
   },
@@ -622,54 +622,54 @@
    "status": "ok",
    "items": [
     {
+     "title": "Filmlegenden Clint Eastwood er død - 96 år",
+     "link": "https://www.bt.dk/udland/filmlegenden-clint-eastwood-er-doed-96-aar?referrer=RSS",
+     "published": "2026-12-23T02:45+00:00"
+    },
+    {
+     "title": "Ikea beklager datalæk i mail til danske kunder",
+     "link": "https://www.bt.dk/erhverv/ikea-beklager-datalaek-i-mail-til-danske-kunder?referrer=RSS",
+     "published": "2026-12-23T01:36+00:00"
+    },
+    {
+     "title": "Flávio Bolsonaro er mål for ransagninger i hvidvaskningssag",
+     "link": "https://www.bt.dk/udland/flavio-bolsonaro-er-maal-for-ransagninger-i-hvidvaskningssag?referrer=RSS",
+     "published": "2026-12-23T01:11+00:00"
+    },
+    {
+     "title": "35 minearbejdere er fanget i oversvømmet guldmine i Bolivia",
+     "link": "https://www.bt.dk/udland/35-minearbejdere-er-fanget-i-oversvoemmet-guldmine-i-bolivia?referrer=RSS",
+     "published": "2026-12-23T00:25+00:00"
+    },
+    {
+     "title": "Trump efter Israel-møde: Der er ingen konkrete planer om Iran",
+     "link": "https://www.bt.dk/udland/trump-efter-israel-moede-der-er-ingen-konkrete-planer-om-iran?referrer=RSS",
+     "published": "2026-12-23T00:25+00:00"
+    },
+    {
+     "title": "Trump er skeptisk over for lovforslag om kontrol af mikrochips",
+     "link": "https://www.bt.dk/udland/trump-er-skeptisk-over-for-lovforslag-om-kontrol-af-mikrochips?referrer=RSS",
+     "published": "2026-12-22T23:41+00:00"
+    },
+    {
+     "title": "Medie: Droner lader til at have antændt eksplosioner i Serbien",
+     "link": "https://www.bt.dk/udland/medie-droner-lader-til-at-have-antaendt-eksplosioner-i-serbien?referrer=RSS",
+     "published": "2026-12-22T22:46+00:00"
+    },
+    {
+     "title": "DMI med kedelige nyheder for lillejuleaften",
+     "link": "https://www.bt.dk/vejret/dmi-med-kedelige-nyheder-for-lillejuleaften?referrer=RSS",
+     "published": "2026-12-22T22:37+00:00"
+    },
+    {
      "title": "Fra årsskiftet bliver det igen dyrere at køre lastbil",
      "link": "https://www.bt.dk/trafik/fra-aarsskiftet-bliver-det-igen-dyrere-at-koere-lastbil?referrer=RSS",
      "published": "2026-12-22T22:29+00:00"
     },
     {
-     "title": "Medie: Droner lader til at have antændt eksplosioner i Serbien",
-     "link": "https://www.bt.dk/udland/medie-droner-lader-til-at-have-antaendt-eksplosioner-i-serbien?referrer=RSS",
-     "published": "2026-12-22T22:28+00:00"
-    },
-    {
      "title": "Personlige oplysninger om 35.000 franske journalister lækket",
      "link": "https://www.bt.dk/udland/personlige-oplysninger-om-35000-franske-journalister-laekket?referrer=RSS",
      "published": "2026-12-22T22:17+00:00"
-    },
-    {
-     "title": "EU slår alarm over amerikansk lov: Frygter kolossale tab",
-     "link": "https://www.bt.dk/udland/eu-slaar-alarm-over-amerikansk-lov-frygter-kolossale-tab?referrer=RSS",
-     "published": "2026-12-22T21:52+00:00"
-    },
-    {
-     "title": "Politiet til stede: Efterforsker hændelse",
-     "link": "https://www.bt.dk/krimi/politiet-til-stede-efterforsker-haendelse-1?referrer=RSS",
-     "published": "2026-12-22T21:41+00:00"
-    },
-    {
-     "title": "35.000 journalister ramt af cyberangreb",
-     "link": "https://www.bt.dk/udland/35000-journalister-ramt-afcyberangreb?referrer=RSS",
-     "published": "2026-12-22T21:11+00:00"
-    },
-    {
-     "title": "SpaceX opnår historisk landing som led i ambition om genanvendelighed",
-     "link": "https://www.bt.dk/udland/spacex-opnaar-historisk-landing-som-led-i-ambition-om-genanvendelighed?referrer=RSS",
-     "published": "2026-12-22T21:07+00:00"
-    },
-    {
-     "title": "Trump møder Israels nye leder: 'Han kender sin plads'",
-     "link": "https://www.bt.dk/udland/trump-moeder-israels-nye-leder-han-kender-sin-plads?referrer=RSS",
-     "published": "2026-12-22T20:50+00:00"
-    },
-    {
-     "title": "Sofie har fået sprængt sin postkasse itu: Hørte et kraftigt brag",
-     "link": "https://www.bt.dk/krimi/sofie-har-faaet-spraengt-sin-postkasse-itu-hoerte-et-kraftigt-brag?referrer=RSS",
-     "published": "2026-12-22T20:32+00:00"
-    },
-    {
-     "title": "Mere end 100 lygtepæle i træ fjernes i Dragør efter uheld",
-     "link": "https://www.bt.dk/samfund/mere-end-100-lygtepaele-i-trae-fjernes-i-dragoer-efter-uheld?referrer=RSS",
-     "published": "2026-12-22T20:27+00:00"
     }
    ]
   },
@@ -680,54 +680,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Fra årsskiftet bliver det igen dyrere at køre lastbil",
-     "link": "https://www.bt.dk/trafik/fra-aarsskiftet-bliver-det-igen-dyrere-at-koere-lastbil?referrer=RSS",
-     "published": "2026-12-22T22:29+00:00"
+     "title": "Filmlegenden Clint Eastwood er død - 96 år",
+     "link": "https://www.bt.dk/udland/filmlegenden-clint-eastwood-er-doed-96-aar?referrer=RSS",
+     "published": "2026-12-23T02:45+00:00"
+    },
+    {
+     "title": "Ikea beklager datalæk i mail til danske kunder",
+     "link": "https://www.bt.dk/erhverv/ikea-beklager-datalaek-i-mail-til-danske-kunder?referrer=RSS",
+     "published": "2026-12-23T01:36+00:00"
+    },
+    {
+     "title": "Flávio Bolsonaro er mål for ransagninger i hvidvaskningssag",
+     "link": "https://www.bt.dk/udland/flavio-bolsonaro-er-maal-for-ransagninger-i-hvidvaskningssag?referrer=RSS",
+     "published": "2026-12-23T01:11+00:00"
+    },
+    {
+     "title": "35 minearbejdere er fanget i oversvømmet guldmine i Bolivia",
+     "link": "https://www.bt.dk/udland/35-minearbejdere-er-fanget-i-oversvoemmet-guldmine-i-bolivia?referrer=RSS",
+     "published": "2026-12-23T00:25+00:00"
+    },
+    {
+     "title": "Trump efter Israel-møde: Der er ingen konkrete planer om Iran",
+     "link": "https://www.bt.dk/udland/trump-efter-israel-moede-der-er-ingen-konkrete-planer-om-iran?referrer=RSS",
+     "published": "2026-12-23T00:25+00:00"
+    },
+    {
+     "title": "Trump er skeptisk over for lovforslag om kontrol af mikrochips",
+     "link": "https://www.bt.dk/udland/trump-er-skeptisk-over-for-lovforslag-om-kontrol-af-mikrochips?referrer=RSS",
+     "published": "2026-12-22T23:41+00:00"
+    },
+    {
+     "title": "NBA udvider med nyt hold i Las Vegas i 2029",
+     "link": "https://www.bt.dk/oevrig-sport/nba-udvider-med-nyt-hold-i-las-vegas-i-2029?referrer=RSS",
+     "published": "2026-12-22T23:22+00:00"
+    },
+    {
+     "title": "23. december: Kan du svare rigtigt på dagens spørgsmål?",
+     "link": "https://www.bt.dk/film-tv-og-streaming/23-december-kan-du-svare-rigtigt-paa-dagens-spoergsmaal?referrer=RSS",
+     "published": "2026-12-22T23:04+00:00"
     },
     {
      "title": "Medie: Droner lader til at have antændt eksplosioner i Serbien",
      "link": "https://www.bt.dk/udland/medie-droner-lader-til-at-have-antaendt-eksplosioner-i-serbien?referrer=RSS",
-     "published": "2026-12-22T22:28+00:00"
+     "published": "2026-12-22T22:46+00:00"
     },
     {
-     "title": "Efter 35 år: DR laver kæmpe ændring",
-     "link": "https://www.bt.dk/film-tv-og-streaming/efter-35-aar-dr-laver-kaempe-aendring?referrer=RSS",
-     "published": "2026-12-22T22:21+00:00"
-    },
-    {
-     "title": "Personlige oplysninger om 35.000 franske journalister lækket",
-     "link": "https://www.bt.dk/udland/personlige-oplysninger-om-35000-franske-journalister-laekket?referrer=RSS",
-     "published": "2026-12-22T22:17+00:00"
-    },
-    {
-     "title": "Suveræn Isaksen stjæler showet i Lazios Super Cup-triumf",
-     "link": "https://www.bt.dk/fodbold/suveraen-isaksen-stjaeler-showet-i-lazios-super-cup-triumf?referrer=RSS",
-     "published": "2026-12-22T22:07+00:00"
-    },
-    {
-     "title": "EU slår alarm over amerikansk lov: Frygter kolossale tab",
-     "link": "https://www.bt.dk/udland/eu-slaar-alarm-over-amerikansk-lov-frygter-kolossale-tab?referrer=RSS",
-     "published": "2026-12-22T21:52+00:00"
-    },
-    {
-     "title": "Politiet til stede: Efterforsker hændelse",
-     "link": "https://www.bt.dk/krimi/politiet-til-stede-efterforsker-haendelse-1?referrer=RSS",
-     "published": "2026-12-22T21:41+00:00"
-    },
-    {
-     "title": "Mæslingeudbrud spreder sig: 73 personer sat i karantæne",
-     "link": "https://www.bt.dk/sundhed/maeslingeudbrud-spreder-sig73-personer-sat-i-karantaene?referrer=RSS",
-     "published": "2026-12-22T21:40+00:00"
-    },
-    {
-     "title": "35.000 journalister ramt af cyberangreb",
-     "link": "https://www.bt.dk/udland/35000-journalister-ramt-afcyberangreb?referrer=RSS",
-     "published": "2026-12-22T21:11+00:00"
-    },
-    {
-     "title": "SpaceX opnår historisk landing som led i ambition om genanvendelighed",
-     "link": "https://www.bt.dk/udland/spacex-opnaar-historisk-landing-som-led-i-ambition-om-genanvendelighed?referrer=RSS",
-     "published": "2026-12-22T21:07+00:00"
+     "title": "DMI med kedelige nyheder for lillejuleaften",
+     "link": "https://www.bt.dk/vejret/dmi-med-kedelige-nyheder-for-lillejuleaften?referrer=RSS",
+     "published": "2026-12-22T22:37+00:00"
     }
    ]
   }
