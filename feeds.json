@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:41+00:00",
+ "generated": "2026-12-24T01:53+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -7,6 +7,11 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "USA og Kina forlænger handelsvåbenhvile",
+     "link": "https://www.dr.dk/nyheder/seneste/usa-og-kina-forlaenger-handelsvaabenhvile",
+     "published": "2026-12-23T23:45+00:00"
+    },
     {
      "title": "FN's Generalforsamling udpeger midlertidig afløser for Guterres",
      "link": "https://www.dr.dk/nyheder/seneste/fn-s-generalforsamling-udpeger-midlertidig-afloeser-guterres",
@@ -76,11 +81,6 @@
      "title": "Kenya er erklæret fri for ebola",
      "link": "https://www.dr.dk/nyheder/seneste/kenya-er-erklaeret-fri-ebola",
      "published": "2026-12-23T07:25+00:00"
-    },
-    {
-     "title": "35 minearbejdere er fanget i oversvømmet guldmine i Bolivia",
-     "link": "https://www.dr.dk/nyheder/seneste/35-minearbejdere-er-fanget-i-oversvoemmet-guldmine-i-bolivia",
-     "published": "2026-12-23T00:48+00:00"
     }
    ]
   },
@@ -91,6 +91,11 @@
    "status": "ok",
    "items": [
     {
+     "title": "USA og Kina forlænger handelsvåbenhvile",
+     "link": "https://www.dr.dk/nyheder/seneste/usa-og-kina-forlaenger-handelsvaabenhvile",
+     "published": "2026-12-23T23:45+00:00"
+    },
+    {
      "title": "FN's Generalforsamling udpeger midlertidig afløser for Guterres",
      "link": "https://www.dr.dk/nyheder/seneste/fn-s-generalforsamling-udpeger-midlertidig-afloeser-guterres",
      "published": "2026-12-23T20:50+00:00"
@@ -159,11 +164,6 @@
      "title": "Kenya er erklæret fri for ebola",
      "link": "https://www.dr.dk/nyheder/seneste/kenya-er-erklaeret-fri-ebola",
      "published": "2026-12-23T07:25+00:00"
-    },
-    {
-     "title": "35 minearbejdere er fanget i oversvømmet guldmine i Bolivia",
-     "link": "https://www.dr.dk/nyheder/seneste/35-minearbejdere-er-fanget-i-oversvoemmet-guldmine-i-bolivia",
-     "published": "2026-12-23T00:48+00:00"
     }
    ]
   },
@@ -506,6 +506,36 @@
    "status": "ok",
    "items": [
     {
+     "title": "'Russerne ved, \nat vi er \nstærkere'",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/nato-chef-maner-til-ro-russerne-ved-at-vi-er-staerkere/11393316",
+     "published": "2026-12-23T22:38+00:00"
+    },
+    {
+     "title": "Timberlakes kone taler ud om utroskabsrygter",
+     "link": "https://ekstrabladet.dk/underholdning/udlandkendte/jessica-biel-taler-ud-om-utroskabsrygter/11393392",
+     "published": "2026-12-23T22:38+00:00"
+    },
+    {
+     "title": "Indrømmer: Var vildt påvirket",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/mortensen-blev-kaldt-judas-paavirkede-mig-helt-vildt/11393718",
+     "published": "2026-12-23T22:27+00:00"
+    },
+    {
+     "title": "Ekspert maner til ro: \nJulemaden er til \nat betale",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/ekspert-maner-til-ro-julemaden-er-til-at-betale/11393732",
+     "published": "2026-12-23T22:08+00:00"
+    },
+    {
+     "title": "Bilist susede \nforbi fotofælde uden \nhænderne på rattet",
+     "link": "https://ekstrabladet.dk/krimi/bilist-susede-forbi-fotofaelde-uden-haenderne-paa-rattet/11393695",
+     "published": "2026-12-23T22:01+00:00"
+    },
+    {
+     "title": "Imponerende triumf",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/skisport/fransk-skiloeber-tager-slalomsejr-i-traditionsrig-dyst/11393752",
+     "published": "2026-12-23T21:50+00:00"
+    },
+    {
      "title": "Billedet afslører det hele: Superstjerne skal være far",
      "link": "https://ekstrabladet.dk/sport/anden_sport/ishockey/billedet-afsloerer-det-hele-superstjerne-skal-vaere-far/11393002",
      "published": "2026-12-23T21:24+00:00"
@@ -524,36 +554,6 @@
      "title": "Årets nytårstorsk: Signes glashus",
      "link": "https://ekstrabladet.dk/nyheder/samfund/aarets-nytaarstorsk-signes-glashus/11392778",
      "published": "2026-12-23T20:33+00:00"
-    },
-    {
-     "title": "Tryllede i juletriumf",
-     "link": "https://ekstrabladet.dk/sport/haandbold/emil-jakobsen-tryllede-i-juletriumf/11393725",
-     "published": "2026-12-23T20:30+00:00"
-    },
-    {
-     "title": "Stiv svensker \namok på SAS-fly",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/stiv-svensker-amok-paa-sas-fly/11393707",
-     "published": "2026-12-23T20:20+00:00"
-    },
-    {
-     "title": "Dansk direktør anklages for bestikkelse",
-     "link": "https://ekstrabladet.dk/underholdning/kultur/dansk-museumsdirektoer-i-sverige-faar-haard-kritik-anklages-for-bestikkelse/11393368",
-     "published": "2026-12-23T20:15+00:00"
-    },
-    {
-     "title": "Færdselsulykke i Odense: 87-årig svært tilskadekommen",
-     "link": "https://ekstrabladet.dk/krimi/faerdselsulykke-i-odense-87-aarig-svaert-tilskadekommen/11393716",
-     "published": "2026-12-23T20:10+00:00"
-    },
-    {
-     "title": "Endnu en europæisk sejr",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/bakken-bears-holder-jul-med-endnu-en-europaeisk-sejr/11393706",
-     "published": "2026-12-23T19:58+00:00"
-    },
-    {
-     "title": "Spår branchedød:\n'AI slår dem ihjel'",
-     "link": "https://ekstrabladet.dk/penge/ekspert-spaar-branchedoed-ai-slaar-dem-ihjel/11392231",
-     "published": "2026-12-23T19:57+00:00"
     }
    ]
   },
@@ -563,6 +563,16 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "'Russerne ved, \nat vi er \nstærkere'",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/nato-chef-maner-til-ro-russerne-ved-at-vi-er-staerkere/11393316",
+     "published": "2026-12-23T22:38+00:00"
+    },
+    {
+     "title": "Ekspert maner til ro: \nJulemaden er til \nat betale",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/ekspert-maner-til-ro-julemaden-er-til-at-betale/11393732",
+     "published": "2026-12-23T22:08+00:00"
+    },
     {
      "title": "Våbenhvile mellem Ukraine og Rusland trådt i kraft",
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/vaabenhvile-mellem-ukraine-og-rusland-traadt-i-kraft/11393735",
@@ -602,16 +612,6 @@
      "title": "Røde Kors' hovedkvarter ramt i angreb",
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/roede-kors-hovedkvarter-ramt-i-angreb/11393630",
      "published": "2026-12-23T17:57+00:00"
-    },
-    {
-     "title": "Peger fingre: Røvrendt af De Radikale",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/peger-fingre-roevrendt-af-de-radikale/11392488",
-     "published": "2026-12-23T17:16+00:00"
-    },
-    {
-     "title": "Drop den til næste år",
-     "link": "https://ekstrabladet.dk/nyheder/lederen/drop-den-til-naeste-aar/11391010",
-     "published": "2026-12-23T17:00+00:00"
     }
    ]
   },
@@ -622,6 +622,46 @@
    "status": "ok",
    "items": [
     {
+     "title": "Rio de Janeiro vil lade turister betale for rene strande",
+     "link": "https://www.bt.dk/udland/rio-de-janeiro-vil-lade-turister-betale-for-rene-strande?referrer=RSS",
+     "published": "2026-12-24T01:15+00:00"
+    },
+    {
+     "title": "Trump forventer overholdelse af våbenhvile mellem Ukraine og Rusland",
+     "link": "https://www.bt.dk/udland/trump-forventer-overholdelse-af-vaabenhvile-mellem-ukraine-og-rusland?referrer=RSS",
+     "published": "2026-12-24T00:46+00:00"
+    },
+    {
+     "title": "Trump melder om forlængelse af handelsvåbenhvile med Kina",
+     "link": "https://www.bt.dk/udland/trump-melder-om-forlaengelse-af-handelsvaabenhvile-med-kina?referrer=RSS",
+     "published": "2026-12-24T00:20+00:00"
+    },
+    {
+     "title": "Sådan bliver vejret juleaften",
+     "link": "https://www.bt.dk/vejret/saadan-bliver-vejret-juleaften?referrer=RSS",
+     "published": "2026-12-23T22:49+00:00"
+    },
+    {
+     "title": "Farlig fejl i millioner af bærbare computere: Kan bryde i brand",
+     "link": "https://www.bt.dk/samfund/farlig-fejl-i-millioner-af-baerbare-computere-kan-bryde-i-brand?referrer=RSS",
+     "published": "2026-12-23T22:37+00:00"
+    },
+    {
+     "title": "DMI knuser drøm om hvid jul: Sådan så det ud sidst hele Danmark var dækket af sne juleaften",
+     "link": "https://www.bt.dk/vejret/dmi-knuser-droem-om-hvid-jul-saadan-saa-det-ud-sidst-hele-danmark-var-daekket-af-sne-juleaften?referrer=RSS",
+     "published": "2026-12-23T22:17+00:00"
+    },
+    {
+     "title": "25 bilister kørte for stærkt – en person uden hænderne på rattet",
+     "link": "https://www.bt.dk/krimi/25-bilister-koerte-for-staerkt--en-person-uden-haenderne-paa-rattet?referrer=RSS",
+     "published": "2026-12-23T22:04+00:00"
+    },
+    {
+     "title": "Elon Musk bekræfter: Begrænsede Ukraines brug af Starlink",
+     "link": "https://www.bt.dk/udland/elon-musk-bekraefter-begraensede-ukraines-brug-af-starlink?referrer=RSS",
+     "published": "2026-12-23T21:53+00:00"
+    },
+    {
      "title": "Mens verden holder jul, kan de blive hængt",
      "link": "https://www.bt.dk/samfund/mens-verden-holder-jul-kan-de-blive-haengt?referrer=RSS",
      "published": "2026-12-23T21:40+00:00"
@@ -630,46 +670,6 @@
      "title": "Julen begynder med våbenhvile i Ukraine og Rusland",
      "link": "https://www.bt.dk/udland/julen-begynder-med-vaabenhvile-i-ukraine-og-rusland-1?referrer=RSS",
      "published": "2026-12-23T21:27+00:00"
-    },
-    {
-     "title": "Julen begynder med våbenhvile i Ukraine og Rusland",
-     "link": "https://www.bt.dk/udland/julen-begynder-med-vaabenhvile-i-ukraine-og-rusland?referrer=RSS",
-     "published": "2026-12-23T21:01+00:00"
-    },
-    {
-     "title": "870.000 skattekroner på kunst: »Demokratiet er sat ud af kraft«",
-     "link": "https://www.bt.dk/samfund/870000-skattekroner-paa-kunst-demokratiet-er-sat-ud-af-kraft?referrer=RSS",
-     "published": "2026-12-23T20:30+00:00"
-    },
-    {
-     "title": "Norsk statsborger idømt fire års fængsel i Rusland",
-     "link": "https://www.bt.dk/udland/norsk-statsborger-idoemt-fire-aars-faengsel-i-rusland?referrer=RSS",
-     "published": "2026-12-23T20:27+00:00"
-    },
-    {
-     "title": "Ældre herre er alvorligt tilskadekommen efter påkørsel i Odense",
-     "link": "https://www.bt.dk/krimi/aeldre-herre-er-alvorligt-tilskadekommen-efter-paakoersel-i-odense?referrer=RSS",
-     "published": "2026-12-23T20:27+00:00"
-    },
-    {
-     "title": "Alvorligt færdselsuheld: Fodgænger involveret",
-     "link": "https://www.bt.dk/krimi/alvorligt-faerdselsuheld-fodgaenger-involveret?referrer=RSS",
-     "published": "2026-12-23T20:12+00:00"
-    },
-    {
-     "title": "Norwegian-fly evakueret kort inden afgang",
-     "link": "https://www.bt.dk/udland/norwegian-fly-evakueret-kort-inden-afgang?referrer=RSS",
-     "published": "2026-12-23T19:53+00:00"
-    },
-    {
-     "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
-     "link": "https://www.bt.dk/udland/tidligere-centralbankchef-skal-forsoege-at-danne-regering-i-serbien?referrer=RSS",
-     "published": "2026-12-23T19:39+00:00"
-    },
-    {
-     "title": "Pludselig ændring: Mette-Marit kommer alligevel ikke til julegudstjeneste",
-     "link": "https://www.bt.dk/udland/pludselig-aendring-mette-marit-kommer-alligevel-ikke-til-julegudstjeneste?referrer=RSS",
-     "published": "2026-12-23T19:29+00:00"
     }
    ]
   },
@@ -680,54 +680,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Mens verden holder jul, kan de blive hængt",
-     "link": "https://www.bt.dk/samfund/mens-verden-holder-jul-kan-de-blive-haengt?referrer=RSS",
-     "published": "2026-12-23T21:40+00:00"
+     "title": "Rio de Janeiro vil lade turister betale for rene strande",
+     "link": "https://www.bt.dk/udland/rio-de-janeiro-vil-lade-turister-betale-for-rene-strande?referrer=RSS",
+     "published": "2026-12-24T01:15+00:00"
     },
     {
-     "title": "Josephine af Rosenborg har købt sommerhus på Lolland: 'Vi må passe på lokalmiljøet'",
-     "link": "https://www.bt.dk/danske-kendte/josephine-af-rosenborg-har-koebt-sommerhus-paa-lolland-vi-maa-passe-paa-lokalmiljoeet?referrer=RSS",
-     "published": "2026-12-23T21:32+00:00"
+     "title": "Trump forventer overholdelse af våbenhvile mellem Ukraine og Rusland",
+     "link": "https://www.bt.dk/udland/trump-forventer-overholdelse-af-vaabenhvile-mellem-ukraine-og-rusland?referrer=RSS",
+     "published": "2026-12-24T00:46+00:00"
     },
     {
-     "title": "Julen begynder med våbenhvile i Ukraine og Rusland",
-     "link": "https://www.bt.dk/udland/julen-begynder-med-vaabenhvile-i-ukraine-og-rusland-1?referrer=RSS",
-     "published": "2026-12-23T21:27+00:00"
+     "title": "Trump melder om forlængelse af handelsvåbenhvile med Kina",
+     "link": "https://www.bt.dk/udland/trump-melder-om-forlaengelse-af-handelsvaabenhvile-med-kina?referrer=RSS",
+     "published": "2026-12-24T00:20+00:00"
     },
     {
-     "title": "Nyt afbud fra den norske kongefamilie: Vil bruge tid med manden i stedet",
-     "link": "https://www.bt.dk/royale/nyt-afbud-fra-den-norske-kongefamilie-vil-bruge-tid-med-manden-i-stedet?referrer=RSS",
-     "published": "2026-12-23T21:16+00:00"
+     "title": "24. december: Kan du svare rigtigt på dagens spørgsmål?",
+     "link": "https://www.bt.dk/film-tv-og-streaming/24-december-kan-du-svare-rigtigt-paa-dagens-spoergsmaal?referrer=RSS",
+     "published": "2026-12-23T23:03+00:00"
     },
     {
-     "title": "Julen begynder med våbenhvile i Ukraine og Rusland",
-     "link": "https://www.bt.dk/udland/julen-begynder-med-vaabenhvile-i-ukraine-og-rusland?referrer=RSS",
-     "published": "2026-12-23T21:01+00:00"
+     "title": "Sådan bliver vejret juleaften",
+     "link": "https://www.bt.dk/vejret/saadan-bliver-vejret-juleaften?referrer=RSS",
+     "published": "2026-12-23T22:49+00:00"
     },
     {
-     "title": "Dansk landsholdsspiller deler lykkelig nyhed: Det skete i Norge",
-     "link": "https://www.bt.dk/fodbold/dansk-landsholdsspiller-deler-lykkelig-nyhed-det-skete-i-norge?referrer=RSS",
-     "published": "2026-12-23T20:57+00:00"
+     "title": "Farlig fejl i millioner af bærbare computere: Kan bryde i brand",
+     "link": "https://www.bt.dk/samfund/farlig-fejl-i-millioner-af-baerbare-computere-kan-bryde-i-brand?referrer=RSS",
+     "published": "2026-12-23T22:37+00:00"
     },
     {
-     "title": "Lillejuleaften vurderes smitten fortsat at være høj",
-     "link": "https://www.bt.dk/sundhed/lillejuleaften-vurderes-smitten-fortsat-at-vaere-hoej?referrer=RSS",
-     "published": "2026-12-23T20:53+00:00"
+     "title": "Kongehusekspert roser kronprins Christians vilde udvikling: 'Man kan faktisk mærke ham'",
+     "link": "https://www.bt.dk/royale/kongehusekspert-roser-kronprins-christians-vilde-udvikling-man-kan-faktisk-maerke-ham?referrer=RSS",
+     "published": "2026-12-23T22:29+00:00"
     },
     {
-     "title": "870.000 skattekroner på kunst: »Demokratiet er sat ud af kraft«",
-     "link": "https://www.bt.dk/samfund/870000-skattekroner-paa-kunst-demokratiet-er-sat-ud-af-kraft?referrer=RSS",
-     "published": "2026-12-23T20:30+00:00"
+     "title": "DMI knuser drøm om hvid jul: Sådan så det ud sidst hele Danmark var dækket af sne juleaften",
+     "link": "https://www.bt.dk/vejret/dmi-knuser-droem-om-hvid-jul-saadan-saa-det-ud-sidst-hele-danmark-var-daekket-af-sne-juleaften?referrer=RSS",
+     "published": "2026-12-23T22:17+00:00"
     },
     {
-     "title": "Norsk statsborger idømt fire års fængsel i Rusland",
-     "link": "https://www.bt.dk/udland/norsk-statsborger-idoemt-fire-aars-faengsel-i-rusland?referrer=RSS",
-     "published": "2026-12-23T20:27+00:00"
+     "title": "25 bilister kørte for stærkt – en person uden hænderne på rattet",
+     "link": "https://www.bt.dk/krimi/25-bilister-koerte-for-staerkt--en-person-uden-haenderne-paa-rattet?referrer=RSS",
+     "published": "2026-12-23T22:04+00:00"
     },
     {
-     "title": "Ældre herre er alvorligt tilskadekommen efter påkørsel i Odense",
-     "link": "https://www.bt.dk/krimi/aeldre-herre-er-alvorligt-tilskadekommen-efter-paakoersel-i-odense?referrer=RSS",
-     "published": "2026-12-23T20:27+00:00"
+     "title": "LinkedIn har tekniske problemer",
+     "link": "https://www.bt.dk/tech/linkedin-har-tekniske-problemer?referrer=RSS",
+     "published": "2026-12-23T21:59+00:00"
     }
    ]
   }
