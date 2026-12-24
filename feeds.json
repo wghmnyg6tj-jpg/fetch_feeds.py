@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T15:25+00:00",
+ "generated": "2026-12-24T20:45+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -7,6 +7,16 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Politiet efterlyser 83-årig kvinde i Sorø",
+     "link": "https://www.dr.dk/nyheder/seneste/politiet-efterlyser-83-aarig-kvinde-i-soroe",
+     "published": "2026-12-24T17:50+00:00"
+    },
+    {
+     "title": "Norsk politi stopper 'julenisse' i kørestol på E6",
+     "link": "https://www.dr.dk/nyheder/seneste/norsk-politi-stopper-julenisse-i-koerestol-paa-e6",
+     "published": "2026-12-24T17:36+00:00"
+    },
     {
      "title": "Macron giver Irans præsident røffel over køle- og frysediske",
      "link": "https://www.dr.dk/nyheder/seneste/macron-giver-irans-praesident-roeffel-over-koele-og-frysediske",
@@ -71,16 +81,6 @@
      "title": "Frankrig rykker præsidentvalg for at undgå 1. maj-uro",
      "link": "https://www.dr.dk/nyheder/seneste/frankrig-rykker-praesidentvalg-undgaa-1-maj-uro",
      "published": "2026-12-23T16:53+00:00"
-    },
-    {
-     "title": "Unge mænd stoppet med 73 kilo nytårskrudt i bilen",
-     "link": "https://www.dr.dk/nyheder/seneste/unge-maend-stoppet-med-73-kilo-nytaarskrudt-i-bilen",
-     "published": "2026-12-23T15:28+00:00"
-    },
-    {
-     "title": "Offentligt toilet sprængt i småstykker",
-     "link": "https://www.dr.dk/nyheder/seneste/offentligt-toilet-spraengt-i-smaastykker",
-     "published": "2026-12-23T15:21+00:00"
     }
    ]
   },
@@ -91,6 +91,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politiet efterlyser 83-årig kvinde i Sorø",
+     "link": "https://www.dr.dk/nyheder/seneste/politiet-efterlyser-83-aarig-kvinde-i-soroe",
+     "published": "2026-12-24T17:50+00:00"
+    },
+    {
+     "title": "Norsk politi stopper 'julenisse' i kørestol på E6",
+     "link": "https://www.dr.dk/nyheder/seneste/norsk-politi-stopper-julenisse-i-koerestol-paa-e6",
+     "published": "2026-12-24T17:36+00:00"
+    },
+    {
      "title": "Macron giver Irans præsident røffel over køle- og frysediske",
      "link": "https://www.dr.dk/nyheder/seneste/macron-giver-irans-praesident-roeffel-over-koele-og-frysediske",
      "published": "2026-12-24T15:07+00:00"
@@ -154,16 +164,6 @@
      "title": "Frankrig rykker præsidentvalg for at undgå 1. maj-uro",
      "link": "https://www.dr.dk/nyheder/seneste/frankrig-rykker-praesidentvalg-undgaa-1-maj-uro",
      "published": "2026-12-23T16:53+00:00"
-    },
-    {
-     "title": "Unge mænd stoppet med 73 kilo nytårskrudt i bilen",
-     "link": "https://www.dr.dk/nyheder/seneste/unge-maend-stoppet-med-73-kilo-nytaarskrudt-i-bilen",
-     "published": "2026-12-23T15:28+00:00"
-    },
-    {
-     "title": "Offentligt toilet sprængt i småstykker",
-     "link": "https://www.dr.dk/nyheder/seneste/offentligt-toilet-spraengt-i-smaastykker",
-     "published": "2026-12-23T15:21+00:00"
     }
    ]
   },
@@ -173,6 +173,16 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
    "status": "ok",
    "items": [
+    {
+     "title": "Se billederne: Julemanden er ankommet til Grønland",
+     "link": "https://www.dr.dk/nyheder/indland/reels/se-billederne-julemanden-er-ankommet-til-groenland",
+     "published": "2026-12-24T15:53+00:00"
+    },
+    {
+     "title": "Se billederne: Dronning Margrethe med til julegudstjeneste",
+     "link": "https://www.dr.dk/nyheder/indland/se-billederne-dronning-margrethe-med-til-julegudstjeneste",
+     "published": "2026-12-24T15:32+00:00"
+    },
     {
      "title": "Partier i skarp kritik af borgmester - syv børn er startet i ufærdig børnehave",
      "link": "https://www.dr.dk/nyheder/indland/partier-i-skarp-kritik-af-borgmester-syv-boern-er-startet-i-ufaerdig-boernehave",
@@ -237,16 +247,6 @@
      "title": "Debat i studiet: Julemænd rygende uenige",
      "link": "https://www.dr.dk/nyheder/indland/reels/debat-i-studiet-julemaend-rygende-uenige",
      "published": "2026-12-23T17:42+00:00"
-    },
-    {
-     "title": "Efter flere års nedgang stiger antallet af indbrud igen",
-     "link": "https://www.dr.dk/nyheder/indland/efter-flere-aars-nedgang-stiger-antallet-af-indbrud-igen",
-     "published": "2026-12-23T17:31+00:00"
-    },
-    {
-     "title": "De bor oven på en gammel losseplads - nu vil de have tre millioner af kommunen",
-     "link": "https://www.dr.dk/nyheder/indland/de-bor-oven-paa-en-gammel-losseplads-nu-vil-de-have-tre-millioner-af-kommunen",
-     "published": "2026-12-23T17:22+00:00"
     }
    ]
   },
@@ -256,6 +256,26 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
    "status": "ok",
    "items": [
+    {
+     "title": "Trump vil underskrive chiplov trods frygt for handelskrig",
+     "link": "https://www.dr.dk/nyheder/udland/trump-vil-underskrive-chiplov-trods-frygt-handelskrig",
+     "published": "2026-12-24T18:43+00:00"
+    },
+    {
+     "title": "Kom med til juleoptog i Nazaret",
+     "link": "https://www.dr.dk/nyheder/udland/reels/kom-med-til-juleoptog-i-nazaret",
+     "published": "2026-12-24T17:51+00:00"
+    },
+    {
+     "title": "Der sker noget uhyggeligt i ukrainsk storby: 'Alarmerende eskalering' af angreb",
+     "link": "https://www.dr.dk/nyheder/udland/der-sker-noget-uhyggeligt-i-ukrainsk-storby-alarmerende-eskalering-af-angreb",
+     "published": "2026-12-24T16:34+00:00"
+    },
+    {
+     "title": "I Kharkiv-regionen blev gaverne delt anderledes ud",
+     "link": "https://www.dr.dk/nyheder/udland/reels/i-kharkiv-regionen-blev-gaverne-delt-anderledes-ud",
+     "published": "2026-12-24T16:16+00:00"
+    },
     {
      "title": "Jensen Huang havde affære med chefen - nu rejser Singapore sag mod Megaspeed",
      "link": "https://www.dr.dk/nyheder/udland/jensen-huang-havde-affaere-med-chefen-nu-rejser-singapore-sag-mod-megaspeed",
@@ -310,26 +330,6 @@
      "title": "Iran, Hamas og Hizbollah var på dagsordenen, da Trump tog imod Israels nye leder for første gang",
      "link": "https://www.dr.dk/nyheder/udland/iran-hamas-og-hizbollah-var-paa-dagsordenen-da-trump-tog-imod-israels-nye-leder-foerste-gang",
      "published": "2026-12-23T03:31+00:00"
-    },
-    {
-     "title": "Hollywoodlegenden Clint Eastwood er død",
-     "link": "https://www.dr.dk/nyheder/udland/hollywoodlegenden-clint-eastwood-er-doed",
-     "published": "2026-12-23T02:07+00:00"
-    },
-    {
-     "title": "Clint Eastwood er død. Han blev 96 år",
-     "link": "https://www.dr.dk/nyheder/udland/clint-eastwood-er-doed-96-aar-gammel",
-     "published": "2026-12-23T01:43+00:00"
-    },
-    {
-     "title": "Trump efter møde med Israels nye premierminister: Ingen umiddelbare planer om Iran",
-     "link": "https://www.dr.dk/nyheder/udland/trump-efter-moede-med-israels-nye-premierminister-ingen-umiddelbare-planer-om-iran",
-     "published": "2026-12-23T00:23+00:00"
-    },
-    {
-     "title": "SpaceX opnår historisk landing som led i ambition om genanvendelighed",
-     "link": "https://www.dr.dk/nyheder/udland/spacex-opnaar-historisk-landing-som-led-i-ambition-om-genanvendelighed",
-     "published": "2026-12-22T20:33+00:00"
     }
    ]
   },
@@ -339,6 +339,11 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/politik",
    "status": "ok",
    "items": [
+    {
+     "title": "Dansk minister til britisk avis: Økonomien bliver ikke bremset af grøn omstilling",
+     "link": "https://www.dr.dk/nyheder/politik/dansk-minister-til-britisk-avis-oekonomien-bliver-ikke-bremset-af-groen-omstilling",
+     "published": "2026-12-24T18:35+00:00"
+    },
     {
      "title": "Her er de sprængfarlige politiske emner, du (med fordel) kan undgå rundt om julebordet",
      "link": "https://www.dr.dk/nyheder/politik/her-er-de-spraengfarlige-politiske-emner-du-med-fordel-kan-undgaa-rundt-om-julebordet",
@@ -408,11 +413,6 @@
      "title": "Kontroversiel lov om ny medieombudsmand endeligt vedtaget",
      "link": "https://www.dr.dk/nyheder/politik/kontroversiel-lov-om-ny-medieombudsmand-endeligt-vedtaget",
      "published": "2026-12-17T12:04+00:00"
-    },
-    {
-     "title": "Hvad er der sat penge af til i 2027? Spørg Jens Ringberg",
-     "link": "https://www.dr.dk/nyheder/politik/hvad-betyder-finansloven-dig",
-     "published": "2026-12-17T10:25+00:00"
     }
    ]
   },
@@ -506,54 +506,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Dronning Margrethe er med familien på tur",
-     "link": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/dronning-margrethe-er-med-familien-paa-tur/11394046",
-     "published": "2026-12-24T15:13+00:00"
+     "title": "Vi gider ikke Pernille",
+     "link": "https://ekstrabladet.dk/nyheder/lederen/vi-gider-ikke-pernille/11393969",
+     "published": "2026-12-24T20:00+00:00"
     },
     {
-     "title": "Krise i USA: Syv klubber forsvinder",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/krise-i-usa-syv-klubber-forsvinder/11394036",
-     "published": "2026-12-24T15:01+00:00"
+     "title": "Ramt på juleaften: Helt uden strøm",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/ramt-paa-juleaften-helt-uden-stroem/11394060",
+     "published": "2026-12-24T19:49+00:00"
     },
     {
-     "title": "Lusket AI-plan: \nVi sælge eksklusiv adgang \ntil hemmelige modeller",
-     "link": "https://ekstrabladet.dk/forbrug/Teknologi/ai-giganter-vil-saelge-eksklusiv-adgang-til-hemmelige-modeller/11391892",
-     "published": "2026-12-24T14:59+00:00"
+     "title": "Cecilie har ingen forventninger: - Sygt meget konkurrence",
+     "link": "https://ekstrabladet.dk/sport/fodbold/cecilie-har-ingen-forventninger-sygt-meget-konkurrence/11393956",
+     "published": "2026-12-24T19:36+00:00"
     },
     {
-     "title": "Overvågningskameraer \nmisbrugt: \nNu slettes sporene",
-     "link": "https://ekstrabladet.dk/forbrug/Teknologi/betjente-stalkede-ekskaerester-nu-sletter-de-sporene/11391318",
-     "published": "2026-12-24T14:58+00:00"
+     "title": "Millionær-Mariah: Scorer guld på ikonisk julehit",
+     "link": "https://ekstrabladet.dk/underholdning/udlandkendte/millionaer-mariah-scorer-guld-paa-ikonisk-julehit/11393877",
+     "published": "2026-12-24T19:36+00:00"
     },
     {
-     "title": "Uheld på motorvej skaber kø: Politi og redning er ankommet",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-paa-motorvej-skaber-koe-politi-og-redning-er-ankommet/11394040",
-     "published": "2026-12-24T14:34+00:00"
+     "title": "Dyr utroskab:\nTechmilliardær skylder\neks-konen fem mia.",
+     "link": "https://ekstrabladet.dk/penge/dyr-utroskab-techmilliardaer-faar-skilsmisseregning-paa-fem-milliarder/11393825",
+     "published": "2026-12-24T18:56+00:00"
     },
     {
-     "title": "Bekræftet: Spurs sælger Richarlison",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/bekraeftet-spurs-saelger-richarlison/11394002",
-     "published": "2026-12-24T14:25+00:00"
+     "title": "529 millioner simuleringer lyver ikke: Stjernen er opspind",
+     "link": "https://ekstrabladet.dk/nyheder/videnskab/stjernen-over-betlehem-er-opspind/11393444",
+     "published": "2026-12-24T18:55+00:00"
     },
     {
-     "title": "Måtte sidde på skødet af Blachman",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/maatte-tage-babyen-med-paa-job-sad-paa-skoedet-af-blachman/11392504",
-     "published": "2026-12-24T14:19+00:00"
+     "title": "Trump: Kommer ikke til at gøre det",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/trump-kommer-ikke-til-at-goere-det/11394058",
+     "published": "2026-12-24T18:11+00:00"
     },
     {
-     "title": "Politiet undersøger mistænkeligt forhold",
-     "link": "https://ekstrabladet.dk/krimi/politiet-undersoeger-mistaenkeligt-forhold/11394031",
-     "published": "2026-12-24T14:16+00:00"
+     "title": "Frygter gældskrise:\nFrankrig truer\nEuropas økonomi",
+     "link": "https://ekstrabladet.dk/penge/frygter-gaeldskrise-frankrig-truer-europas-oekonomi/11393947",
+     "published": "2026-12-24T18:08+00:00"
     },
     {
-     "title": "Vingegaard skal finde sit gamle Tour-våben frem",
-     "link": "https://ekstrabladet.dk/sport/cykling/vingegaard-skal-finde-sit-gamle-tour-vaaben-frem/11392376",
-     "published": "2026-12-24T13:52+00:00"
+     "title": "Nye tal: \nStålmilliardær\nforgyldt",
+     "link": "https://ekstrabladet.dk/penge/staalmilliardaer-forgyldt-209-millioner-bedre-end-ventet/11393489",
+     "published": "2026-12-24T17:22+00:00"
     },
     {
-     "title": "Vej fuldstændig spærret efter færdselsuheld",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/vej-fuldstaendig-spaerret-efter-faerdselsuheld/11394023",
-     "published": "2026-12-24T13:47+00:00"
+     "title": "Brutal læsning: Ikke sket i 90 år",
+     "link": "https://ekstrabladet.dk/sport/fodbold/ikke-sket-i-90-aar-brutal-laesning-for-manchester-united/11393819",
+     "published": "2026-12-24T17:22+00:00"
     }
    ]
   },
@@ -563,6 +563,36 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Vi gider ikke Pernille",
+     "link": "https://ekstrabladet.dk/nyheder/lederen/vi-gider-ikke-pernille/11393969",
+     "published": "2026-12-24T20:00+00:00"
+    },
+    {
+     "title": "Ramt på juleaften: Helt uden strøm",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/ramt-paa-juleaften-helt-uden-stroem/11394060",
+     "published": "2026-12-24T19:49+00:00"
+    },
+    {
+     "title": "529 millioner simuleringer lyver ikke: Stjernen er opspind",
+     "link": "https://ekstrabladet.dk/nyheder/videnskab/stjernen-over-betlehem-er-opspind/11393444",
+     "published": "2026-12-24T18:55+00:00"
+    },
+    {
+     "title": "Trump: Kommer ikke til at gøre det",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/trump-kommer-ikke-til-at-goere-det/11394058",
+     "published": "2026-12-24T18:11+00:00"
+    },
+    {
+     "title": "Efter uroligheder: Nu melder Putin ud",
+     "link": "https://ekstrabladet.dk/nyheder/efter-uroligheder-nu-melder-putin-ud/11394052",
+     "published": "2026-12-24T16:57+00:00"
+    },
+    {
+     "title": "Chok i juleferien: - Vi forsøger at undgå krig",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/chok-i-juleferien-vi-forsoeger-at-undgaa-krig/11394051",
+     "published": "2026-12-24T16:33+00:00"
+    },
     {
      "title": "Dronning Margrethe er med familien på tur",
      "link": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/dronning-margrethe-er-med-familien-paa-tur/11394046",
@@ -582,36 +612,6 @@
      "title": "Ukraine får 251 døde tilbage fra Rusland",
      "link": "https://ekstrabladet.dk/nyheder/ukraine-faar-251-doede-tilbage-fra-rusland/11394004",
      "published": "2026-12-24T13:00+00:00"
-    },
-    {
-     "title": "Singapore rejser sigtelse mod selskab bag Nvidia-skandale",
-     "link": "https://ekstrabladet.dk/nyheder/singapore-rejser-sigtelse-mod-selskab-bag-nvidia-skandale/11393963",
-     "published": "2026-12-24T12:16+00:00"
-    },
-    {
-     "title": "Problemer med Spotify i flere lande",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/problemer-med-spotify-i-flere-lande/11393992",
-     "published": "2026-12-24T12:16+00:00"
-    },
-    {
-     "title": "Årets nytårstorsk: Kokain-helten",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/aarets-nytaarstorsk-kokain-helten/11392784",
-     "published": "2026-12-24T11:31+00:00"
-    },
-    {
-     "title": "Zelenskyj fyrede ham: \nNu kan jerngeneralen \ntage hans job",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/zelenskyj-fyrede-ham-nu-kan-jerngeneralen-tage-hans-job/11391957",
-     "published": "2026-12-24T11:18+00:00"
-    },
-    {
-     "title": "DSB i problemer: Forsinkelser og aflysninger fortsætter",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/dsb-i-problemer-forsinkelser-og-aflysninger-fortsaetter/11393932",
-     "published": "2026-12-24T11:08+00:00"
-    },
-    {
-     "title": "Strømafbrydelser flere steder i hovedstadsområdet",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/stroemafbrydelser-flere-steder-i-hovedstadsomraadet/11393885",
-     "published": "2026-12-24T09:18+00:00"
     }
    ]
   },
@@ -622,54 +622,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Dronning Margrethe er taget med familien til gudstjeneste i Aarhus",
-     "link": "https://www.bt.dk/samfund/dronning-margrethe-er-taget-med-familien-til-gudstjeneste-i-aarhus?referrer=RSS",
-     "published": "2026-12-24T15:21+00:00"
+     "title": "Domstol forbyder: Trump-ministers julehilsen stoppet",
+     "link": "https://www.bt.dk/udland/domstol-forbyder-trump-ministers-julehilsen-stoppet?referrer=RSS",
+     "published": "2026-12-24T20:32+00:00"
     },
     {
-     "title": "Her skriver Trump under: 'Det er stort'",
-     "link": "https://www.bt.dk/udland/her-skriver-trump-under-det-er-stort?referrer=RSS",
-     "published": "2026-12-24T15:14+00:00"
+     "title": "Løsgænger med kryptisk melding: Nyt parti på vej?",
+     "link": "https://www.bt.dk/politik/loesgaenger-med-kryptisk-melding-nyt-parti-paa-vej?referrer=RSS",
+     "published": "2026-12-24T20:25+00:00"
     },
     {
-     "title": "Politi undersøgte anmeldelse om overfald i det vestlige Aarhus",
-     "link": "https://www.bt.dk/krimi/politi-undersoegte-anmeldelse-om-overfald-i-det-vestlige-aarhus?referrer=RSS",
-     "published": "2026-12-24T15:01+00:00"
+     "title": "Strømsvigt rammer Østerbro i København juleaften",
+     "link": "https://www.bt.dk/samfund/stroemsvigt-rammer-oesterbro-i-koebenhavn-juleaften?referrer=RSS",
+     "published": "2026-12-24T20:01+00:00"
     },
     {
-     "title": "Susan Astani om livet med Parkinson-ramt Christian Kjær: 'Vi har taget snakken'",
-     "link": "https://www.bt.dk/samfund/susan-astani-om-livet-med-parkinson-ramt-christian-kjaer-vi-har-taget-snakken?referrer=RSS",
-     "published": "2026-12-24T14:59+00:00"
+     "title": "Midt i juleaften: Strømmen røget",
+     "link": "https://www.bt.dk/samfund/midt-i-juleaften-stroemmen-roeget?referrer=RSS",
+     "published": "2026-12-24T19:50+00:00"
     },
     {
-     "title": "To spædbørn kastet ud af lejlighed: Den ene er død",
-     "link": "https://www.bt.dk/udland/to-spaedboern-kastet-ud-af-lejlighed-den-ene-er-doed?referrer=RSS",
-     "published": "2026-12-24T14:51+00:00"
+     "title": "Sne og storm rammer juletrafikken i USA",
+     "link": "https://www.bt.dk/udland/sne-og-storm-rammer-juletrafikken-i-usa?referrer=RSS",
+     "published": "2026-12-24T19:25+00:00"
     },
     {
-     "title": "Betlehem fejrer jul efter år præget af vold",
-     "link": "https://www.bt.dk/udland/betlehem-fejrer-jul-efter-aar-praeget-af-vold?referrer=RSS",
-     "published": "2026-12-24T14:34+00:00"
+     "title": "Grå juledag: Mildt og diset vejr",
+     "link": "https://www.bt.dk/samfund/graa-juledag-mildt-og-diset-vejr?referrer=RSS",
+     "published": "2026-12-24T19:14+00:00"
     },
     {
-     "title": "Går konkurs: Sender tanker til de ansatte",
-     "link": "https://www.bt.dk/samfund/gaar-konkurs-sender-tanker-til-de-ansatte?referrer=RSS",
-     "published": "2026-12-24T14:32+00:00"
+     "title": "Trump vil underskrive chiplov trods frygt for handelskrig",
+     "link": "https://www.bt.dk/udland/trump-vil-underskrive-chiplov-trods-frygt-for-handelskrig?referrer=RSS",
+     "published": "2026-12-24T18:43+00:00"
     },
     {
-     "title": "Forsøgt overfaldet og forfulgt: Politi melder ud",
-     "link": "https://www.bt.dk/samfund/forsoegt-overfaldet-og-forfulgt-politi-melder-ud?referrer=RSS",
-     "published": "2026-12-24T14:17+00:00"
+     "title": "Vildt vejr kan påvirke 121 millioner rejsende",
+     "link": "https://www.bt.dk/udland/vildt-vejr-kan-paavirke-121-millioner-rejsende?referrer=RSS",
+     "published": "2026-12-24T17:13+00:00"
     },
     {
-     "title": "Melder ud: Strømmen er gået flere steder",
-     "link": "https://www.bt.dk/samfund/melder-ud-stroemmen-er-gaaet-flere-steder?referrer=RSS",
-     "published": "2026-12-24T13:54+00:00"
+     "title": "Rusland og Ukraine melder om mere ro på fronten trods beskyldninger",
+     "link": "https://www.bt.dk/udland/rusland-og-ukraine-melder-om-mere-ro-paa-fronten-trods-beskyldninger?referrer=RSS",
+     "published": "2026-12-24T16:49+00:00"
     },
     {
-     "title": "Strømafbrydelser rammer midt i juleforberedelserne",
-     "link": "https://www.bt.dk/samfund/stroemafbrydelser-rammer-midt-i-juleforberedelserne?referrer=RSS",
-     "published": "2026-12-24T13:50+00:00"
+     "title": "Politiet efterlyser: 83-årig forsvundet",
+     "link": "https://www.bt.dk/samfund/politiet-efterlyser-83-aarig-forsvundet?referrer=RSS",
+     "published": "2026-12-24T16:48+00:00"
     }
    ]
   },
@@ -680,54 +680,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Dronning Margrethe er taget med familien til gudstjeneste i Aarhus",
-     "link": "https://www.bt.dk/samfund/dronning-margrethe-er-taget-med-familien-til-gudstjeneste-i-aarhus?referrer=RSS",
-     "published": "2026-12-24T15:21+00:00"
+     "title": "Domstol forbyder: Trump-ministers julehilsen stoppet",
+     "link": "https://www.bt.dk/udland/domstol-forbyder-trump-ministers-julehilsen-stoppet?referrer=RSS",
+     "published": "2026-12-24T20:32+00:00"
     },
     {
-     "title": "Her skriver Trump under: 'Det er stort'",
-     "link": "https://www.bt.dk/udland/her-skriver-trump-under-det-er-stort?referrer=RSS",
-     "published": "2026-12-24T15:14+00:00"
+     "title": "Løsgænger med kryptisk melding: Nyt parti på vej?",
+     "link": "https://www.bt.dk/politik/loesgaenger-med-kryptisk-melding-nyt-parti-paa-vej?referrer=RSS",
+     "published": "2026-12-24T20:25+00:00"
     },
     {
-     "title": "Politi undersøgte anmeldelse om overfald i det vestlige Aarhus",
-     "link": "https://www.bt.dk/krimi/politi-undersoegte-anmeldelse-om-overfald-i-det-vestlige-aarhus?referrer=RSS",
-     "published": "2026-12-24T15:01+00:00"
+     "title": "Benjamin Koppel deler familiens særlige juletradition: 'Vi ved alle sammen, at min er bedst'",
+     "link": "https://www.bt.dk/danske-kendte/benjamin-koppel-deler-familiens-saerlige-juletradition-vi-ved-alle-sammen-at-min-er-bedst?referrer=RSS",
+     "published": "2026-12-24T20:09+00:00"
     },
     {
-     "title": "Susan Astani om livet med Parkinson-ramt Christian Kjær: 'Vi har taget snakken'",
-     "link": "https://www.bt.dk/samfund/susan-astani-om-livet-med-parkinson-ramt-christian-kjaer-vi-har-taget-snakken?referrer=RSS",
-     "published": "2026-12-24T14:59+00:00"
+     "title": "Strømsvigt rammer Østerbro i København juleaften",
+     "link": "https://www.bt.dk/samfund/stroemsvigt-rammer-oesterbro-i-koebenhavn-juleaften?referrer=RSS",
+     "published": "2026-12-24T20:01+00:00"
     },
     {
-     "title": "To spædbørn kastet ud af lejlighed: Den ene er død",
-     "link": "https://www.bt.dk/udland/to-spaedboern-kastet-ud-af-lejlighed-den-ene-er-doed?referrer=RSS",
-     "published": "2026-12-24T14:51+00:00"
+     "title": "Midt i juleaften: Strømmen røget",
+     "link": "https://www.bt.dk/samfund/midt-i-juleaften-stroemmen-roeget?referrer=RSS",
+     "published": "2026-12-24T19:50+00:00"
     },
     {
-     "title": "Betlehem fejrer jul efter år præget af vold",
-     "link": "https://www.bt.dk/udland/betlehem-fejrer-jul-efter-aar-praeget-af-vold?referrer=RSS",
-     "published": "2026-12-24T14:34+00:00"
+     "title": "Efter familieforøgelse: Dansk komiker har fået nyt syn på livet",
+     "link": "https://www.bt.dk/danske-kendte/efter-familieforoegelse-dansk-komiker-har-faaet-nyt-syn-paa-livet?referrer=RSS",
+     "published": "2026-12-24T19:46+00:00"
     },
     {
-     "title": "Går konkurs: Sender tanker til de ansatte",
-     "link": "https://www.bt.dk/samfund/gaar-konkurs-sender-tanker-til-de-ansatte?referrer=RSS",
-     "published": "2026-12-24T14:32+00:00"
+     "title": "Sne og storm rammer juletrafikken i USA",
+     "link": "https://www.bt.dk/udland/sne-og-storm-rammer-juletrafikken-i-usa?referrer=RSS",
+     "published": "2026-12-24T19:25+00:00"
     },
     {
-     "title": "Forsøgt overfaldet og forfulgt: Politi melder ud",
-     "link": "https://www.bt.dk/samfund/forsoegt-overfaldet-og-forfulgt-politi-melder-ud?referrer=RSS",
-     "published": "2026-12-24T14:17+00:00"
+     "title": "Grå juledag: Mildt og diset vejr",
+     "link": "https://www.bt.dk/samfund/graa-juledag-mildt-og-diset-vejr?referrer=RSS",
+     "published": "2026-12-24T19:14+00:00"
     },
     {
-     "title": "B.T. fælder hård dom over TV2s julekalender: 'Filmet børneteater'",
-     "link": "https://www.bt.dk/anmeldelser/bt-faelder-haard-dom-over-tv2s-julekalender-filmet-boerneteater?referrer=RSS",
-     "published": "2026-12-24T14:15+00:00"
+     "title": "Trump vil underskrive chiplov trods frygt for handelskrig",
+     "link": "https://www.bt.dk/udland/trump-vil-underskrive-chiplov-trods-frygt-for-handelskrig?referrer=RSS",
+     "published": "2026-12-24T18:43+00:00"
     },
     {
-     "title": "Melder ud: Strømmen er gået flere steder",
-     "link": "https://www.bt.dk/samfund/melder-ud-stroemmen-er-gaaet-flere-steder?referrer=RSS",
-     "published": "2026-12-24T13:54+00:00"
+     "title": "Andreas Bo boykottede julen i flere år: Nu har han sluttet fred med højtiden",
+     "link": "https://www.bt.dk/danske-kendte/andreas-bo-boykottede-julen-i-flere-aar-nu-har-han-sluttet-fred-med-hoejtiden?referrer=RSS",
+     "published": "2026-12-24T18:18+00:00"
     }
    ]
   }
