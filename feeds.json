@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T20:45+00:00",
+ "generated": "2026-12-25T00:49+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -257,6 +257,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Pave Leo opfordrer til sammenhold i en kompliceret verden",
+     "link": "https://www.dr.dk/nyheder/udland/pave-leo-opfordrer-til-sammenhold-i-en-kompliceret-verden",
+     "published": "2026-12-24T23:51+00:00"
+    },
+    {
+     "title": "Dommer ramt af Trumps sanktioner: Nu kan hun hverken bruge kreditkort eller Google Maps",
+     "link": "https://www.dr.dk/nyheder/udland/dommer-ramt-af-trumps-sanktioner-nu-kan-hun-hverken-bruge-kreditkort-eller-google-maps",
+     "published": "2026-12-24T21:12+00:00"
+    },
+    {
      "title": "Trump vil underskrive chiplov trods frygt for handelskrig",
      "link": "https://www.dr.dk/nyheder/udland/trump-vil-underskrive-chiplov-trods-frygt-handelskrig",
      "published": "2026-12-24T18:43+00:00"
@@ -320,16 +330,6 @@
      "title": "LIVE Finlands præsident efter nedskydning af objekt: 'Jeg er i kontakt med vores allierede'",
      "link": "https://www.dr.dk/nyheder/udland/live-finlands-praesident-efter-nedskydning-af-objekt-jeg-er-i-kontakt-med-vores-allierede",
      "published": "2026-12-23T13:57+00:00"
-    },
-    {
-     "title": "Finsk luftvåben har skudt formodet drone ned",
-     "link": "https://www.dr.dk/nyheder/udland/finsk-luftvaaben-har-skudt-mod-ubemandet-luftfartoej",
-     "published": "2026-12-23T11:36+00:00"
-    },
-    {
-     "title": "Iran, Hamas og Hizbollah var på dagsordenen, da Trump tog imod Israels nye leder for første gang",
-     "link": "https://www.dr.dk/nyheder/udland/iran-hamas-og-hizbollah-var-paa-dagsordenen-da-trump-tog-imod-israels-nye-leder-foerste-gang",
-     "published": "2026-12-23T03:31+00:00"
     }
    ]
   },
@@ -506,6 +506,26 @@
    "status": "ok",
    "items": [
     {
+     "title": "Det gjorde de bare ikke!",
+     "link": "https://ekstrabladet.dk/sport/cykling/hjerteskaerende-julekup-stjal-hendes-livsvaerk/11393747",
+     "published": "2026-12-24T22:05+00:00"
+    },
+    {
+     "title": "Hustru afslører trist nyt \nom Bruce Willis",
+     "link": "https://ekstrabladet.dk/underholdning/udlandkendte/trist-nyt-om-syg-bruce-willis-kan-ikke-laengere-sige-ikonisk-saetning/11393939",
+     "published": "2026-12-24T21:24+00:00"
+    },
+    {
+     "title": "Vilde priser:\nMistænker Pokémon-fup",
+     "link": "https://ekstrabladet.dk/penge/vanvittige-prisstigninger-mistaenker-fup-paa-pokemon-markedet/11393814",
+     "published": "2026-12-24T20:58+00:00"
+    },
+    {
+     "title": "115 mennesker er omkommet efter kraftig regn i DR Congo",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/115-mennesker-er-omkommet-efter-kraftig-regn-i-dr-congo/11394061",
+     "published": "2026-12-24T20:56+00:00"
+    },
+    {
      "title": "Vi gider ikke Pernille",
      "link": "https://ekstrabladet.dk/nyheder/lederen/vi-gider-ikke-pernille/11393969",
      "published": "2026-12-24T20:00+00:00"
@@ -534,26 +554,6 @@
      "title": "529 millioner simuleringer lyver ikke: Stjernen er opspind",
      "link": "https://ekstrabladet.dk/nyheder/videnskab/stjernen-over-betlehem-er-opspind/11393444",
      "published": "2026-12-24T18:55+00:00"
-    },
-    {
-     "title": "Trump: Kommer ikke til at gøre det",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/trump-kommer-ikke-til-at-goere-det/11394058",
-     "published": "2026-12-24T18:11+00:00"
-    },
-    {
-     "title": "Frygter gældskrise:\nFrankrig truer\nEuropas økonomi",
-     "link": "https://ekstrabladet.dk/penge/frygter-gaeldskrise-frankrig-truer-europas-oekonomi/11393947",
-     "published": "2026-12-24T18:08+00:00"
-    },
-    {
-     "title": "Nye tal: \nStålmilliardær\nforgyldt",
-     "link": "https://ekstrabladet.dk/penge/staalmilliardaer-forgyldt-209-millioner-bedre-end-ventet/11393489",
-     "published": "2026-12-24T17:22+00:00"
-    },
-    {
-     "title": "Brutal læsning: Ikke sket i 90 år",
-     "link": "https://ekstrabladet.dk/sport/fodbold/ikke-sket-i-90-aar-brutal-laesning-for-manchester-united/11393819",
-     "published": "2026-12-24T17:22+00:00"
     }
    ]
   },
@@ -563,6 +563,11 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "115 mennesker er omkommet efter kraftig regn i DR Congo",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/115-mennesker-er-omkommet-efter-kraftig-regn-i-dr-congo/11394061",
+     "published": "2026-12-24T20:56+00:00"
+    },
     {
      "title": "Vi gider ikke Pernille",
      "link": "https://ekstrabladet.dk/nyheder/lederen/vi-gider-ikke-pernille/11393969",
@@ -607,11 +612,6 @@
      "title": "Vej fuldstændig spærret efter færdselsuheld",
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/vej-fuldstaendig-spaerret-efter-faerdselsuheld/11394023",
      "published": "2026-12-24T13:47+00:00"
-    },
-    {
-     "title": "Ukraine får 251 døde tilbage fra Rusland",
-     "link": "https://ekstrabladet.dk/nyheder/ukraine-faar-251-doede-tilbage-fra-rusland/11394004",
-     "published": "2026-12-24T13:00+00:00"
     }
    ]
   },
@@ -622,54 +622,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Domstol forbyder: Trump-ministers julehilsen stoppet",
-     "link": "https://www.bt.dk/udland/domstol-forbyder-trump-ministers-julehilsen-stoppet?referrer=RSS",
-     "published": "2026-12-24T20:32+00:00"
+     "title": "Trump vil afklare mulig militæraktion i Cuba inden for få uger",
+     "link": "https://www.bt.dk/udland/trump-vil-afklare-mulig-militaeraktion-i-cuba-inden-for-faa-uger?referrer=RSS",
+     "published": "2026-12-25T00:47+00:00"
     },
     {
-     "title": "Løsgænger med kryptisk melding: Nyt parti på vej?",
-     "link": "https://www.bt.dk/politik/loesgaenger-med-kryptisk-melding-nyt-parti-paa-vej?referrer=RSS",
-     "published": "2026-12-24T20:25+00:00"
+     "title": "Fire anholdt efter flaskeoverfald ved tankstation i Horsens",
+     "link": "https://www.bt.dk/krimi/fire-anholdt-efter-flaskeoverfald-ved-tankstation-i-horsens?referrer=RSS",
+     "published": "2026-12-25T00:26+00:00"
     },
     {
-     "title": "Strømsvigt rammer Østerbro i København juleaften",
-     "link": "https://www.bt.dk/samfund/stroemsvigt-rammer-oesterbro-i-koebenhavn-juleaften?referrer=RSS",
-     "published": "2026-12-24T20:01+00:00"
+     "title": "Tech-leder efterlyser AI-myndighed til at beskytte mennesket",
+     "link": "https://www.bt.dk/udland/tech-leder-efterlyser-ai-myndighed-til-at-beskytte-mennesket?referrer=RSS",
+     "published": "2026-12-24T23:28+00:00"
     },
     {
-     "title": "Midt i juleaften: Strømmen røget",
-     "link": "https://www.bt.dk/samfund/midt-i-juleaften-stroemmen-roeget?referrer=RSS",
-     "published": "2026-12-24T19:50+00:00"
+     "title": "Pave Leo opfordrer til sammenhold i en kompliceret verden",
+     "link": "https://www.bt.dk/udland/pave-leo-opfordrer-til-sammenhold-i-en-kompliceret-verden?referrer=RSS",
+     "published": "2026-12-24T23:25+00:00"
     },
     {
-     "title": "Sne og storm rammer juletrafikken i USA",
-     "link": "https://www.bt.dk/udland/sne-og-storm-rammer-juletrafikken-i-usa?referrer=RSS",
-     "published": "2026-12-24T19:25+00:00"
+     "title": "Strømsvigt ramte Østerbro i København i flere timer juleaften",
+     "link": "https://www.bt.dk/samfund/stroemsvigt-ramte-oesterbro-i-koebenhavn-i-flere-timer-juleaften?referrer=RSS",
+     "published": "2026-12-24T22:03+00:00"
     },
     {
-     "title": "Grå juledag: Mildt og diset vejr",
-     "link": "https://www.bt.dk/samfund/graa-juledag-mildt-og-diset-vejr?referrer=RSS",
-     "published": "2026-12-24T19:14+00:00"
+     "title": "Tiltale: Lokkede piger til sex med puffbarer og penge",
+     "link": "https://www.bt.dk/samfund/tiltale-lokkede-piger-til-sex-med-puffbarer-og-penge?referrer=RSS",
+     "published": "2026-12-24T22:01+00:00"
     },
     {
-     "title": "Trump vil underskrive chiplov trods frygt for handelskrig",
-     "link": "https://www.bt.dk/udland/trump-vil-underskrive-chiplov-trods-frygt-for-handelskrig?referrer=RSS",
-     "published": "2026-12-24T18:43+00:00"
+     "title": "Vanvittig aktion: Reddet fra druknedøden",
+     "link": "https://www.bt.dk/udland/vanvittig-aktion-reddet-fra-druknedoeden?referrer=RSS",
+     "published": "2026-12-24T21:52+00:00"
     },
     {
-     "title": "Vildt vejr kan påvirke 121 millioner rejsende",
-     "link": "https://www.bt.dk/udland/vildt-vejr-kan-paavirke-121-millioner-rejsende?referrer=RSS",
-     "published": "2026-12-24T17:13+00:00"
+     "title": "Går viralt: Vance vrøvler",
+     "link": "https://www.bt.dk/politik/gaar-viralt-vance-vroevler?referrer=RSS",
+     "published": "2026-12-24T21:43+00:00"
     },
     {
-     "title": "Rusland og Ukraine melder om mere ro på fronten trods beskyldninger",
-     "link": "https://www.bt.dk/udland/rusland-og-ukraine-melder-om-mere-ro-paa-fronten-trods-beskyldninger?referrer=RSS",
-     "published": "2026-12-24T16:49+00:00"
+     "title": "Europa er på grænsen til krig med Rusland – men ingen vil indrømme det",
+     "link": "https://www.bt.dk/udland/europa-er-paa-graensen-til-krig-med-rusland--men-ingen-vil-indroemme-det?referrer=RSS",
+     "published": "2026-12-24T21:37+00:00"
     },
     {
-     "title": "Politiet efterlyser: 83-årig forsvundet",
-     "link": "https://www.bt.dk/samfund/politiet-efterlyser-83-aarig-forsvundet?referrer=RSS",
-     "published": "2026-12-24T16:48+00:00"
+     "title": "115 mennesker er omkommet efter kraftig regn i DR Congo",
+     "link": "https://www.bt.dk/udland/115-mennesker-er-omkommet-efter-kraftig-regn-i-dr-congo?referrer=RSS",
+     "published": "2026-12-24T21:33+00:00"
     }
    ]
   },
@@ -680,54 +680,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Domstol forbyder: Trump-ministers julehilsen stoppet",
-     "link": "https://www.bt.dk/udland/domstol-forbyder-trump-ministers-julehilsen-stoppet?referrer=RSS",
-     "published": "2026-12-24T20:32+00:00"
+     "title": "Trump vil afklare mulig militæraktion i Cuba inden for få uger",
+     "link": "https://www.bt.dk/udland/trump-vil-afklare-mulig-militaeraktion-i-cuba-inden-for-faa-uger?referrer=RSS",
+     "published": "2026-12-25T00:47+00:00"
     },
     {
-     "title": "Løsgænger med kryptisk melding: Nyt parti på vej?",
-     "link": "https://www.bt.dk/politik/loesgaenger-med-kryptisk-melding-nyt-parti-paa-vej?referrer=RSS",
-     "published": "2026-12-24T20:25+00:00"
+     "title": "Fire anholdt efter flaskeoverfald ved tankstation i Horsens",
+     "link": "https://www.bt.dk/krimi/fire-anholdt-efter-flaskeoverfald-ved-tankstation-i-horsens?referrer=RSS",
+     "published": "2026-12-25T00:26+00:00"
     },
     {
-     "title": "Benjamin Koppel deler familiens særlige juletradition: 'Vi ved alle sammen, at min er bedst'",
-     "link": "https://www.bt.dk/danske-kendte/benjamin-koppel-deler-familiens-saerlige-juletradition-vi-ved-alle-sammen-at-min-er-bedst?referrer=RSS",
-     "published": "2026-12-24T20:09+00:00"
+     "title": "Tech-leder efterlyser AI-myndighed til at beskytte mennesket",
+     "link": "https://www.bt.dk/udland/tech-leder-efterlyser-ai-myndighed-til-at-beskytte-mennesket?referrer=RSS",
+     "published": "2026-12-24T23:28+00:00"
     },
     {
-     "title": "Strømsvigt rammer Østerbro i København juleaften",
-     "link": "https://www.bt.dk/samfund/stroemsvigt-rammer-oesterbro-i-koebenhavn-juleaften?referrer=RSS",
-     "published": "2026-12-24T20:01+00:00"
+     "title": "Pave Leo opfordrer til sammenhold i en kompliceret verden",
+     "link": "https://www.bt.dk/udland/pave-leo-opfordrer-til-sammenhold-i-en-kompliceret-verden?referrer=RSS",
+     "published": "2026-12-24T23:25+00:00"
     },
     {
-     "title": "Midt i juleaften: Strømmen røget",
-     "link": "https://www.bt.dk/samfund/midt-i-juleaften-stroemmen-roeget?referrer=RSS",
-     "published": "2026-12-24T19:50+00:00"
+     "title": "Peter Mygind med vigtig opfordring: Husk at sige det, mens du kan",
+     "link": "https://www.bt.dk/danske-kendte/peter-mygind-med-vigtig-opfordring-husk-at-sige-det-mens-du-kan?referrer=RSS",
+     "published": "2026-12-24T22:35+00:00"
     },
     {
-     "title": "Efter familieforøgelse: Dansk komiker har fået nyt syn på livet",
-     "link": "https://www.bt.dk/danske-kendte/efter-familieforoegelse-dansk-komiker-har-faaet-nyt-syn-paa-livet?referrer=RSS",
-     "published": "2026-12-24T19:46+00:00"
+     "title": "Ét øjeblik definerede kronprins Christians år: 'Det var så vigtigt og skelsættende'",
+     "link": "https://www.bt.dk/royale/et-oejeblik-definerede-kronprins-christians-aar-det-var-saa-vigtigt-og-skelsaettende?referrer=RSS",
+     "published": "2026-12-24T22:27+00:00"
     },
     {
-     "title": "Sne og storm rammer juletrafikken i USA",
-     "link": "https://www.bt.dk/udland/sne-og-storm-rammer-juletrafikken-i-usa?referrer=RSS",
-     "published": "2026-12-24T19:25+00:00"
+     "title": "Strømsvigt ramte Østerbro i København i flere timer juleaften",
+     "link": "https://www.bt.dk/samfund/stroemsvigt-ramte-oesterbro-i-koebenhavn-i-flere-timer-juleaften?referrer=RSS",
+     "published": "2026-12-24T22:03+00:00"
     },
     {
-     "title": "Grå juledag: Mildt og diset vejr",
-     "link": "https://www.bt.dk/samfund/graa-juledag-mildt-og-diset-vejr?referrer=RSS",
-     "published": "2026-12-24T19:14+00:00"
+     "title": "Tiltale: Lokkede piger til sex med puffbarer og penge",
+     "link": "https://www.bt.dk/samfund/tiltale-lokkede-piger-til-sex-med-puffbarer-og-penge?referrer=RSS",
+     "published": "2026-12-24T22:01+00:00"
     },
     {
-     "title": "Trump vil underskrive chiplov trods frygt for handelskrig",
-     "link": "https://www.bt.dk/udland/trump-vil-underskrive-chiplov-trods-frygt-for-handelskrig?referrer=RSS",
-     "published": "2026-12-24T18:43+00:00"
+     "title": "Vanvittig aktion: Reddet fra druknedøden",
+     "link": "https://www.bt.dk/udland/vanvittig-aktion-reddet-fra-druknedoeden?referrer=RSS",
+     "published": "2026-12-24T21:52+00:00"
     },
     {
-     "title": "Andreas Bo boykottede julen i flere år: Nu har han sluttet fred med højtiden",
-     "link": "https://www.bt.dk/danske-kendte/andreas-bo-boykottede-julen-i-flere-aar-nu-har-han-sluttet-fred-med-hoejtiden?referrer=RSS",
-     "published": "2026-12-24T18:18+00:00"
+     "title": "Går viralt: Vance vrøvler",
+     "link": "https://www.bt.dk/politik/gaar-viralt-vance-vroevler?referrer=RSS",
+     "published": "2026-12-24T21:43+00:00"
     }
    ]
   }
