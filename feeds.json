@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:36+00:00",
+ "generated": "2026-12-26T16:38+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -7,6 +7,26 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "20 meldes dræbt i ny kaotisk maduddeling i Nigeria",
+     "link": "https://www.dr.dk/nyheder/seneste/20-meldes-draebt-i-ny-kaotisk-maduddeling-i-nigeria",
+     "published": "2026-12-26T14:35+00:00"
+    },
+    {
+     "title": "Mand i kritisk tilstand efter skyderi i tysk kurbad",
+     "link": "https://www.dr.dk/nyheder/seneste/mand-i-kritisk-tilstand-efter-skyderi-i-tysk-kurbad",
+     "published": "2026-12-26T12:54+00:00"
+    },
+    {
+     "title": "Boko Haram har dræbt 56 soldater i Tchad",
+     "link": "https://www.dr.dk/nyheder/seneste/boko-haram-har-draebt-56-soldater-i-tchad",
+     "published": "2026-12-26T12:43+00:00"
+    },
+    {
+     "title": "Over 7.000 er døde af ebola i DR Congo",
+     "link": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
+     "published": "2026-12-26T12:12+00:00"
+    },
     {
      "title": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
      "link": "https://www.dr.dk/nyheder/seneste/udbrud-af-fugleinfluenza-kvart-million-kyllinger-skal-aflives-i-tyskland",
@@ -61,26 +81,6 @@
      "title": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
      "link": "https://www.dr.dk/nyheder/seneste/soestrene-grene-er-blevet-hacket",
      "published": "2026-12-25T11:11+00:00"
-    },
-    {
-     "title": "Færre skyderier i Sverige",
-     "link": "https://www.dr.dk/nyheder/seneste/faerre-skyderier-i-sverige",
-     "published": "2026-12-25T10:17+00:00"
-    },
-    {
-     "title": "Ild i juletræ: Beboere i Hobro evakueres",
-     "link": "https://www.dr.dk/nyheder/seneste/ild-i-juletrae-beboere-i-hobro-evakueres",
-     "published": "2026-12-25T09:03+00:00"
-    },
-    {
-     "title": "Mand kørt ihjel ved Ranum - bilist er anholdt",
-     "link": "https://www.dr.dk/nyheder/seneste/mand-koert-ihjel-ved-ranum-bilist-er-anholdt",
-     "published": "2026-12-25T08:58+00:00"
-    },
-    {
-     "title": "Sydkorea undersøger muligt datalæk",
-     "link": "https://www.dr.dk/nyheder/seneste/sydkorea-undersoeger-muligt-datalaek",
-     "published": "2026-12-25T07:13+00:00"
     }
    ]
   },
@@ -91,6 +91,26 @@
    "status": "ok",
    "items": [
     {
+     "title": "20 meldes dræbt i ny kaotisk maduddeling i Nigeria",
+     "link": "https://www.dr.dk/nyheder/seneste/20-meldes-draebt-i-ny-kaotisk-maduddeling-i-nigeria",
+     "published": "2026-12-26T14:35+00:00"
+    },
+    {
+     "title": "Mand i kritisk tilstand efter skyderi i tysk kurbad",
+     "link": "https://www.dr.dk/nyheder/seneste/mand-i-kritisk-tilstand-efter-skyderi-i-tysk-kurbad",
+     "published": "2026-12-26T12:54+00:00"
+    },
+    {
+     "title": "Boko Haram har dræbt 56 soldater i Tchad",
+     "link": "https://www.dr.dk/nyheder/seneste/boko-haram-har-draebt-56-soldater-i-tchad",
+     "published": "2026-12-26T12:43+00:00"
+    },
+    {
+     "title": "Over 7.000 er døde af ebola i DR Congo",
+     "link": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
+     "published": "2026-12-26T12:12+00:00"
+    },
+    {
      "title": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
      "link": "https://www.dr.dk/nyheder/seneste/udbrud-af-fugleinfluenza-kvart-million-kyllinger-skal-aflives-i-tyskland",
      "published": "2026-12-25T20:31+00:00"
@@ -144,26 +164,6 @@
      "title": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
      "link": "https://www.dr.dk/nyheder/seneste/soestrene-grene-er-blevet-hacket",
      "published": "2026-12-25T11:11+00:00"
-    },
-    {
-     "title": "Færre skyderier i Sverige",
-     "link": "https://www.dr.dk/nyheder/seneste/faerre-skyderier-i-sverige",
-     "published": "2026-12-25T10:17+00:00"
-    },
-    {
-     "title": "Ild i juletræ: Beboere i Hobro evakueres",
-     "link": "https://www.dr.dk/nyheder/seneste/ild-i-juletrae-beboere-i-hobro-evakueres",
-     "published": "2026-12-25T09:03+00:00"
-    },
-    {
-     "title": "Mand kørt ihjel ved Ranum - bilist er anholdt",
-     "link": "https://www.dr.dk/nyheder/seneste/mand-koert-ihjel-ved-ranum-bilist-er-anholdt",
-     "published": "2026-12-25T08:58+00:00"
-    },
-    {
-     "title": "Sydkorea undersøger muligt datalæk",
-     "link": "https://www.dr.dk/nyheder/seneste/sydkorea-undersoeger-muligt-datalaek",
-     "published": "2026-12-25T07:13+00:00"
     }
    ]
   },
@@ -173,6 +173,41 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
    "status": "ok",
    "items": [
+    {
+     "title": "Elprisen ryger under nul: Her er strømmen billigst",
+     "link": "https://www.dr.dk/nyheder/indland/elprisen-ryger-under-nul-her-er-stroemmen-billigst",
+     "published": "2026-12-26T14:21+00:00"
+    },
+    {
+     "title": "Politi: 17-årig kørte omkring 100 kilometer i timen, da han bragede ind i hus på villavej",
+     "link": "https://www.dr.dk/nyheder/indland/politi-17-aarig-koerte-omkring-100-kilometer-i-timen-da-han-bragede-ind-i-hus-paa-villavej",
+     "published": "2026-12-26T14:04+00:00"
+    },
+    {
+     "title": "200 babydyner forsvundet fra sygehus - nu slår personalet alarm",
+     "link": "https://www.dr.dk/nyheder/indland/200-babydyner-forsvundet-fra-sygehus-nu-slaar-personalet-alarm",
+     "published": "2026-12-26T13:15+00:00"
+    },
+    {
+     "title": "Tesla bragede ind i hus: 'Det er skræmmende'",
+     "link": "https://www.dr.dk/nyheder/indland/reels/tesla-bragede-ind-i-hus-det-er-skraemmende",
+     "published": "2026-12-26T13:01+00:00"
+    },
+    {
+     "title": "Kørelærer kan ikke længere se forældrene i øjnene: Forslag vil sende 17-årige alene ud på nattekørsel",
+     "link": "https://www.dr.dk/nyheder/indland/koerelaerer-kan-ikke-laengere-se-foraeldrene-i-oejnene-forslag-vil-sende-17-aarige-alene-ud-paa",
+     "published": "2026-12-26T11:53+00:00"
+    },
+    {
+     "title": "Nikoline har autisme og øver sig i *Virtuel Reality*",
+     "link": "https://www.dr.dk/nyheder/indland/reels/nikoline-har-autisme-og-oever-sig-i-virtuel-reality",
+     "published": "2026-12-26T11:38+00:00"
+    },
+    {
+     "title": "Uheld skaber kø i rejsetrafikken - følg med her",
+     "link": "https://www.dr.dk/trafik",
+     "published": "2026-12-26T10:46+00:00"
+    },
     {
      "title": "To unge bragede ind i hus i Sabro",
      "link": "https://www.dr.dk/nyheder/indland/unge-bragede-ind-i-hus-i-sabro",
@@ -212,41 +247,6 @@
      "title": "Sort Tesla torpederer parcelhus: 17-årig anholdt og skal i grundlovsforhør",
      "link": "https://www.dr.dk/nyheder/indland/sort-tesla-torpederer-parcelhus-17-aarig-anholdt-og-skal-i-grundlovsforhoer",
      "published": "2026-12-26T07:47+00:00"
-    },
-    {
-     "title": "Patienter venter månedsvis på afgørende hjælp, mens overlæge advarer om risiko for amputationer",
-     "link": "https://www.dr.dk/nyheder/indland/patienter-venter-maanedsvis-paa-afgoerende-hjaelp-mens-overlaege-advarer-om-risiko-amputationer",
-     "published": "2026-12-26T07:47+00:00"
-    },
-    {
-     "title": "Der er 'stort set ingen dokumenterede terapiformer' til personer med autisme. Dansk studie har måske en løsning",
-     "link": "https://www.dr.dk/nyheder/indland/der-er-stort-set-ingen-dokumenterede-terapiformer-til-personer-med-autisme-dansk-studie-har-maaske",
-     "published": "2026-12-26T06:28+00:00"
-    },
-    {
-     "title": "Syv teenagere kvæstet efter at have påkørt et hus i Næstved",
-     "link": "https://www.dr.dk/nyheder/indland/syv-personer-kvaestet-efter-paakoersel-af-hus-i-naestved",
-     "published": "2026-12-26T04:28+00:00"
-    },
-    {
-     "title": "Stor risiko for kø i dag: Disse tidsrum bør du undgå",
-     "link": "https://www.dr.dk/nyheder/indland/stor-risiko-koe-i-dag-disse-tidsrum-du-boer-undgaa",
-     "published": "2026-12-26T04:07+00:00"
-    },
-    {
-     "title": "Skal dit barn i byen i aften? I julen er der færre til at passe på de fulde unge",
-     "link": "https://www.dr.dk/nyheder/indland/skal-dit-barn-i-byen-i-aften-i-julen-er-der-faerre-til-passe-paa-de-fulde-unge",
-     "published": "2026-12-25T16:20+00:00"
-    },
-    {
-     "title": "Minister: Danmark ville også kunne skyde et russisk missil ned",
-     "link": "https://www.dr.dk/nyheder/indland/minister-danmark-ville-ogsaa-kunne-skyde-et-russisk-missil-ned",
-     "published": "2026-12-25T15:34+00:00"
-    },
-    {
-     "title": "Hus i landsby var proppet med tyvekoster",
-     "link": "https://www.dr.dk/nyheder/indland/hus-i-landsby-var-proppet-med-tyvekoster",
-     "published": "2026-12-25T14:55+00:00"
     }
    ]
   },
@@ -256,6 +256,16 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
    "status": "ok",
    "items": [
+    {
+     "title": "Dybt inde i en polsk skov får ukrainere specialtræning",
+     "link": "https://www.dr.dk/nyheder/udland/reels/dybt-inde-i-en-polsk-skov-faar-ukrainere-specialtraening",
+     "published": "2026-12-26T12:23+00:00"
+    },
+    {
+     "title": "Kim Jong-un viser sit seneste prestigeprojekt frem",
+     "link": "https://www.dr.dk/nyheder/udland/kim-jong-un-og-datter-indvier-nyt-skisportssted",
+     "published": "2026-12-26T11:01+00:00"
+    },
     {
      "title": "Forsvarsminister vil skrue op for dansk træningsbidrag i hemmelig lejr tæt på Ukraine",
      "link": "https://www.dr.dk/nyheder/indland/forsvarsminister-vil-skrue-op-dansk-traeningsbidrag-i-hemmelig-lejr-taet-paa-ukraine",
@@ -320,16 +330,6 @@
      "title": "DR-journalist om kaos i Israel: 'Voldsomme demonstrationer'",
      "link": "https://www.dr.dk/nyheder/udland/reels/dr-journalist-om-kaos-i-israel-voldsomme-demonstrationer",
      "published": "2026-12-25T05:50+00:00"
-    },
-    {
-     "title": "Trump vil afklare mulig militæraktion i Cuba inden for få uger",
-     "link": "https://www.dr.dk/nyheder/udland/trump-vil-afklare-mulig-militaeraktion-i-cuba-inden-faa-uger",
-     "published": "2026-12-25T03:45+00:00"
-    },
-    {
-     "title": "Pave Leo opfordrer til sammenhold i en kompliceret verden",
-     "link": "https://www.dr.dk/nyheder/udland/pave-leo-opfordrer-til-sammenhold-i-en-kompliceret-verden",
-     "published": "2026-12-24T23:51+00:00"
     }
    ]
   },
@@ -339,6 +339,11 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/politik",
    "status": "ok",
    "items": [
+    {
+     "title": "Ny enhed af grønlandske 'rangers' skal styrke Forsvaret",
+     "link": "https://www.dr.dk/nyheder/politik/ny-enhed-af-groenlandske-rangers-skal-styrke-forsvaret",
+     "published": "2026-12-26T15:09+00:00"
+    },
     {
      "title": "Kulturminister om ny medieombudsmand: Det var ikke min ide",
      "link": "https://www.dr.dk/nyheder/politik/kulturminister-om-ny-medieombudsmand-det-var-ikke-min-ide",
@@ -408,11 +413,6 @@
      "title": "Jacob Mchangama: Ny lov bryder med demokratiske principper",
      "link": "https://www.dr.dk/nyheder/indland/reels/jacob-mchangama-ny-lov-bryder-med-demokratiske-principper",
      "published": "2026-12-17T18:03+00:00"
-    },
-    {
-     "title": "Regeringen vil løfte Beredskabsstyrelsen med millionbeløb",
-     "link": "https://www.dr.dk/nyheder/politik/regeringen-vil-loefte-beredskabsstyrelsen-med-millionbeloeb",
-     "published": "2026-12-17T15:29+00:00"
     }
    ]
   },
@@ -506,54 +506,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Nøglesejr i nat",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/nfl/seattle-seahawks-tager-noeglesejr-i-slutspilsjagt/11394616",
-     "published": "2026-12-26T10:14+00:00"
+     "title": "Millionfest: 27 danskere blev millionærer første juledag",
+     "link": "https://ekstrabladet.dk/underholdning/livsstil/millionfest-27-danskere-blev-millionaerer-foerste-juledag/11394963",
+     "published": "2026-12-26T16:31+00:00"
     },
     {
-     "title": "Vanvidstackling: Indlagt på tredje døgn",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/ishockey/stadig-indlagt-efter-svinsk-ishockeytackling/11394679",
-     "published": "2026-12-26T10:13+00:00"
+     "title": "Åbner op om forfærdeligt mareridt: Fik to aborter",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/skandinavien/aabner-op-om-forfaerdeligt-mareridt-fik-to-aborter/11394472",
+     "published": "2026-12-26T16:21+00:00"
     },
     {
-     "title": "Vil have forbud mod Meta-briller",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/vil-have-forbud-mod-meta-briller/11394674",
-     "published": "2026-12-26T10:11+00:00"
+     "title": "Ild i rækkehus: Beredskab kommer med opfordring",
+     "link": "https://ekstrabladet.dk/krimi/ild-i-raekkehus-beredskab-kommer-med-opfordring/11394968",
+     "published": "2026-12-26T16:09+00:00"
     },
     {
-     "title": "Medie: Pige lå i \nbagagerum under \nskrækulykke",
-     "link": "https://ekstrabladet.dk/krimi/medie-ung-kvinde-laa-i-bagagerum-under-skraekulykke/11394670",
-     "published": "2026-12-26T10:09+00:00"
+     "title": "16-årig pige dømt: Stak lussinger på stor dansk festival",
+     "link": "https://ekstrabladet.dk/krimi/16-aarig-pige-doemt-stak-lussinger-paa-stor-dansk-festival/11394745",
+     "published": "2026-12-26T16:01+00:00"
     },
     {
-     "title": "Årets nytårstorsk: Føj da også",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/aarets-nytaarstorsk-foej-da-ogsaa/11392802",
-     "published": "2026-12-26T09:53+00:00"
+     "title": "Kvinder dræbt i missilangreb mod Saudi-Arabien",
+     "link": "https://ekstrabladet.dk/nyheder/kvinder-draebt-i-missilangreb-mod-saudi-arabien/11394906",
+     "published": "2026-12-26T15:55+00:00"
     },
     {
-     "title": "Smadrede Tesla ind i hus: Her er sigtelserne mod 17-årig",
-     "link": "https://ekstrabladet.dk/krimi/smadrede-tesla-ind-i-hus-her-er-sigtelserne-mod-17-aarig/11394663",
-     "published": "2026-12-26T09:49+00:00"
+     "title": "Folk mast ihjel under maduddeling i Nigeria for anden dag i træk",
+     "link": "https://ekstrabladet.dk/nyheder/folk-mast-ihjel-under-maduddeling-i-nigeria-for-anden-dag-i-traek/11394938",
+     "published": "2026-12-26T15:55+00:00"
     },
     {
-     "title": "Drømmer om Messi-rekord: - Ikke utænkeligt",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/spanskfodbold/raphinha-droemmer-om-messi-rekord-det-er-ikke-umuligt/11394420",
-     "published": "2026-12-26T09:47+00:00"
+     "title": "Brand i boligblok: Politi, brandvæsen og ambulance til stede",
+     "link": "https://ekstrabladet.dk/krimi/brand-i-boligblok-politi-brandvaesen-og-ambulance-til-stede/11394933",
+     "published": "2026-12-26T15:34+00:00"
     },
     {
-     "title": "Bil endte \npå taget i \nsolouheld",
-     "link": "https://ekstrabladet.dk/krimi/undersoeges-af-politiet-bil-endte-paa-taget-i-solouheld/11394656",
-     "published": "2026-12-26T09:42+00:00"
+     "title": "Hilda Heick frygter at dø før Keld Heick: - Min største bekymring",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/hilda-heick-frygter-at-doe-foer-keld-heick-min-stoerste-bekymring/11394412",
+     "published": "2026-12-26T15:21+00:00"
     },
     {
-     "title": "Indbrudstyve har travlt: 389 indbrud på otte dage",
-     "link": "https://ekstrabladet.dk/krimi/indbrudstyve-har-travlt-389-indbrud-paa-otte-dage/11394625",
-     "published": "2026-12-26T09:26+00:00"
+     "title": "Van der Poel vinder gyser",
+     "link": "https://ekstrabladet.dk/sport/cykling/stjerneduel-skuffede-ikke-van-der-poel-vinder-gyser/11394908",
+     "published": "2026-12-26T15:20+00:00"
     },
     {
-     "title": "Hundredevis \nramt af \nstrømafbrydelse",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/hundredevis-ramt-af-stroemafbrydelse/11394649",
-     "published": "2026-12-26T09:19+00:00"
+     "title": "Lige nu: Brand på skole",
+     "link": "https://ekstrabladet.dk/krimi/brand-paa-skole-i-skoedstrup/11394899",
+     "published": "2026-12-26T15:12+00:00"
     }
    ]
   },
@@ -564,6 +564,46 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kvinder dræbt i missilangreb mod Saudi-Arabien",
+     "link": "https://ekstrabladet.dk/nyheder/kvinder-draebt-i-missilangreb-mod-saudi-arabien/11394906",
+     "published": "2026-12-26T15:55+00:00"
+    },
+    {
+     "title": "Folk mast ihjel under maduddeling i Nigeria for anden dag i træk",
+     "link": "https://ekstrabladet.dk/nyheder/folk-mast-ihjel-under-maduddeling-i-nigeria-for-anden-dag-i-traek/11394938",
+     "published": "2026-12-26T15:55+00:00"
+    },
+    {
+     "title": "Forsvaret opretter ny 'rangers-enhed' i Grønland",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/forsvaret-opretter-ny-rangers-enhed-i-groenland/11394893",
+     "published": "2026-12-26T15:06+00:00"
+    },
+    {
+     "title": "Far og søn begravet i lavine: \nNu er der rød alarm",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/far-og-soen-begravet-i-lavine-nu-er-der-roed-alarm/11394731",
+     "published": "2026-12-26T14:36+00:00"
+    },
+    {
+     "title": "Skøreste juletræ",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/new-yorks-skoereste-juletrae/11394158",
+     "published": "2026-12-26T13:43+00:00"
+    },
+    {
+     "title": "Nye oplysninger: Russisk megafly i finsk luftrum i to minutter",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/nye-oplysninger-russisk-megafly-i-finsk-luftrum-i-to-minutter/11394730",
+     "published": "2026-12-26T11:43+00:00"
+    },
+    {
+     "title": "Flygter i badekåber \nefter formodet \nklanopgør",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/drama-i-luksus-spa-flygter-i-badekaaber-efter-formodet-klanopgoer/11394708",
+     "published": "2026-12-26T11:28+00:00"
+    },
+    {
+     "title": "DMI-vagthavende lover kig til solen i morgen",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/dmi-vagthavende-lover-solstrejf-i-morgen/11394701",
+     "published": "2026-12-26T11:00+00:00"
+    },
+    {
      "title": "Vil have forbud mod Meta-briller",
      "link": "https://ekstrabladet.dk/nyheder/samfund/vil-have-forbud-mod-meta-briller/11394674",
      "published": "2026-12-26T10:11+00:00"
@@ -572,41 +612,6 @@
      "title": "Årets nytårstorsk: Føj da også",
      "link": "https://ekstrabladet.dk/nyheder/samfund/aarets-nytaarstorsk-foej-da-ogsaa/11392802",
      "published": "2026-12-26T09:53+00:00"
-    },
-    {
-     "title": "Hundredevis \nramt af \nstrømafbrydelse",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/hundredevis-ramt-af-stroemafbrydelse/11394649",
-     "published": "2026-12-26T09:19+00:00"
-    },
-    {
-     "title": "Tchads hær melder om over 250 dræbte i kampe med Boko Haram",
-     "link": "https://ekstrabladet.dk/nyheder/tchads-haer-melder-om-over-250-draebte-i-kampe-med-boko-haram/11394568",
-     "published": "2026-12-26T07:50+00:00"
-    },
-    {
-     "title": "Kiev angrebet \nfem minutter efter \nudløb af våbenhvile",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/missilregn-over-kiev-fem-minutter-efter-udloeb-af-vaabenhvile/11394573",
-     "published": "2026-12-26T06:44+00:00"
-    },
-    {
-     "title": "Mange på vejene:\nStor risiko\nfor kø",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/mange-paa-vejene-stor-risiko-for-koe/11394563",
-     "published": "2026-12-26T05:55+00:00"
-    },
-    {
-     "title": "Kim Jong-un og datter indvier skisportssted i nordkoreanske bjerge",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/kim-jong-un-og-datter-indvier-skisportssted-i-nordkoreanske-bjerge/11394549",
-     "published": "2026-12-26T05:15+00:00"
-    },
-    {
-     "title": "14 mennesker dør i brand på brasiliansk plejehjem",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/14-mennesker-doer-i-brand-paa-brasiliansk-plejehjem/11394554",
-     "published": "2026-12-26T05:14+00:00"
-    },
-    {
-     "title": "Oversvømmelser i julen koster 17 mennesker livet i Ecuador",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/oversvoemmelser-i-julen-koster-17-mennesker-livet-i-ecuador/11394545",
-     "published": "2026-12-26T05:14+00:00"
     }
    ]
   },
@@ -617,54 +622,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Priserne stikker af på populær ferieø: Boliger koster millioner",
-     "link": "https://www.bt.dk/samfund/priserne-stikker-af-paa-populaer-ferieoe-boliger-koster-millioner?referrer=RSS",
-     "published": "2026-12-26T10:30+00:00"
+     "title": "Influencer fundet død juleaften",
+     "link": "https://www.bt.dk/krimi/influencer-fundet-doed-juleaften?referrer=RSS",
+     "published": "2026-12-26T16:32+00:00"
     },
     {
-     "title": "Forbrugerråd vil midlertidigt forbyde omstridte smartbriller",
-     "link": "https://www.bt.dk/samfund/forbrugerraad-vil-midlertidigt-forbyde-omstridte-smartbriller?referrer=RSS",
-     "published": "2026-12-26T10:22+00:00"
+     "title": "Folk mast ihjel under maduddeling i Nigeria for anden dag i træk",
+     "link": "https://www.bt.dk/udland/folk-mast-ihjel-under-maduddeling-i-nigeria-for-anden-dag-i-traek?referrer=RSS",
+     "published": "2026-12-26T16:23+00:00"
     },
     {
-     "title": "Vil forbyde 'krænker-brille' i Danmark",
-     "link": "https://www.bt.dk/samfund/vil-forbyde-kraenker-brille-i-danmark?referrer=RSS",
-     "published": "2026-12-26T10:11+00:00"
+     "title": "Stopper fuldstændig: Putin får ikke længere våben leveret",
+     "link": "https://www.bt.dk/udland/stopper-fuldstaendig-putin-faar-ikke-laengere-vaaben-leveret?referrer=RSS",
+     "published": "2026-12-26T16:15+00:00"
     },
     {
-     "title": "Dreng sigtes for vanvidskørsel efter påkørsel af hus",
-     "link": "https://www.bt.dk/krimi/dreng-sigtes-for-vanvidskoersel-efter-paakoersel-af-hus?referrer=RSS",
-     "published": "2026-12-26T10:07+00:00"
+     "title": "Lokale fiskere kan blive del af nyoprettet forsvarsenhed i Grønland",
+     "link": "https://www.bt.dk/politik/lokale-fiskere-kan-blive-del-af-nyoprettet-forsvarsenhed-i-groenland?referrer=RSS",
+     "published": "2026-12-26T15:48+00:00"
     },
     {
-     "title": "17-årig dreng skal muligvis varetægtsfængsles",
-     "link": "https://www.bt.dk/krimi/17-aarig-dreng-skal-muligvis-varetaegtsfaengsles?referrer=RSS",
-     "published": "2026-12-26T09:57+00:00"
+     "title": "Brand på skole: Undgå at opholde dig udendørs",
+     "link": "https://www.bt.dk/krimi/brand-paa-skole-undgaa-at-opholde-dig-udendoers?referrer=RSS",
+     "published": "2026-12-26T15:44+00:00"
     },
     {
-     "title": "Flere ramt af strømafbrydelser",
-     "link": "https://www.bt.dk/samfund/flere-ramt-af-stroemafbrydelser?referrer=RSS",
-     "published": "2026-12-26T09:33+00:00"
+     "title": "Trampet ihjel: 19 mennesker mast",
+     "link": "https://www.bt.dk/udland/trampet-ihjel-19-mennesker-mast?referrer=RSS",
+     "published": "2026-12-26T15:38+00:00"
     },
     {
-     "title": "To unge i bil ramlede ind i hus i Sabro",
-     "link": "https://www.bt.dk/krimi/to-unge-i-bil-ramlede-ind-i-hus-i-sabro?referrer=RSS",
-     "published": "2026-12-26T09:31+00:00"
+     "title": "Bygning i flammer",
+     "link": "https://www.bt.dk/krimi/bygning-i-flammer?referrer=RSS",
+     "published": "2026-12-26T15:37+00:00"
     },
     {
-     "title": "Kort efter våbenhviles afslutning: Så faldt bomberne igen",
-     "link": "https://www.bt.dk/udland/kort-efter-vaabenhviles-afslutning-saa-faldt-bomberne-igen?referrer=RSS",
-     "published": "2026-12-26T09:08+00:00"
+     "title": "Undersøgelse: Flertal mod fyrværkeri over hele landet",
+     "link": "https://www.bt.dk/samfund/undersoegelse-flertal-mod-fyrvaerkeri-over-hele-landet?referrer=RSS",
+     "published": "2026-12-26T15:21+00:00"
     },
     {
-     "title": "Indbrudstyve har travlt: 389 indbrud på otte dage",
-     "link": "https://www.bt.dk/krimi/indbrudstyve-har-travlt-389-indbrud-paa-otte-dage?referrer=RSS",
-     "published": "2026-12-26T09:04+00:00"
+     "title": "Referat fra Folketinget afslører: Zenia Stampe skriver usandt om lovbehandling",
+     "link": "https://www.bt.dk/politik/referat-fra-folketinget-afsloerer-zenia-stampe-skriver-usandt-om-lovbehandling?referrer=RSS",
+     "published": "2026-12-26T14:48+00:00"
     },
     {
-     "title": "En person er dræbt og 13 er såret i russiske missilangreb på Kyiv",
-     "link": "https://www.bt.dk/udland/en-person-er-draebt-og-13-er-saaret-i-russiske-missilangreb-paa-kyiv?referrer=RSS",
-     "published": "2026-12-26T08:55+00:00"
+     "title": "Sætter massivt ind: 15-årig pige er forsvundet",
+     "link": "https://www.bt.dk/udland/saetter-massivt-ind-15-aarig-pige-er-forsvundet?referrer=RSS",
+     "published": "2026-12-26T14:45+00:00"
     }
    ]
   },
@@ -675,54 +680,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Priserne stikker af på populær ferieø: Boliger koster millioner",
-     "link": "https://www.bt.dk/samfund/priserne-stikker-af-paa-populaer-ferieoe-boliger-koster-millioner?referrer=RSS",
-     "published": "2026-12-26T10:30+00:00"
+     "title": "Influencer fundet død juleaften",
+     "link": "https://www.bt.dk/krimi/influencer-fundet-doed-juleaften?referrer=RSS",
+     "published": "2026-12-26T16:32+00:00"
     },
     {
-     "title": "Ekspert i alkohol: Stil kun én type alkohol på julebordet",
-     "link": "https://www.bt.dk/sundhed/ekspert-i-alkohol-stil-kun-en-type-alkohol-paa-julebordet?referrer=RSS",
-     "published": "2026-12-26T10:24+00:00"
+     "title": "Folk mast ihjel under maduddeling i Nigeria for anden dag i træk",
+     "link": "https://www.bt.dk/udland/folk-mast-ihjel-under-maduddeling-i-nigeria-for-anden-dag-i-traek?referrer=RSS",
+     "published": "2026-12-26T16:23+00:00"
     },
     {
-     "title": "Forbrugerråd vil midlertidigt forbyde omstridte smartbriller",
-     "link": "https://www.bt.dk/samfund/forbrugerraad-vil-midlertidigt-forbyde-omstridte-smartbriller?referrer=RSS",
-     "published": "2026-12-26T10:22+00:00"
+     "title": "Stopper fuldstændig: Putin får ikke længere våben leveret",
+     "link": "https://www.bt.dk/udland/stopper-fuldstaendig-putin-faar-ikke-laengere-vaaben-leveret?referrer=RSS",
+     "published": "2026-12-26T16:15+00:00"
     },
     {
-     "title": "Slovakisk ishockeytackling sender nordmand på hospitalet",
-     "link": "https://www.bt.dk/oevrig-sport/slovakisk-ishockeytackling-sender-nordmand-paa-hospitalet?referrer=RSS",
-     "published": "2026-12-26T10:13+00:00"
+     "title": "Lise Baastrup i julefrustration: Raser mod Molslinjen",
+     "link": "https://www.bt.dk/danske-kendte/lise-baastrup-i-julefrustration-raser-mod-molslinjen?referrer=RSS",
+     "published": "2026-12-26T16:04+00:00"
     },
     {
-     "title": "Vil forbyde 'krænker-brille' i Danmark",
-     "link": "https://www.bt.dk/samfund/vil-forbyde-kraenker-brille-i-danmark?referrer=RSS",
-     "published": "2026-12-26T10:11+00:00"
+     "title": "Lokale fiskere kan blive del af nyoprettet forsvarsenhed i Grønland",
+     "link": "https://www.bt.dk/politik/lokale-fiskere-kan-blive-del-af-nyoprettet-forsvarsenhed-i-groenland?referrer=RSS",
+     "published": "2026-12-26T15:48+00:00"
     },
     {
-     "title": "Dreng sigtes for vanvidskørsel efter påkørsel af hus",
-     "link": "https://www.bt.dk/krimi/dreng-sigtes-for-vanvidskoersel-efter-paakoersel-af-hus?referrer=RSS",
-     "published": "2026-12-26T10:07+00:00"
+     "title": "Brand på skole: Undgå at opholde dig udendørs",
+     "link": "https://www.bt.dk/krimi/brand-paa-skole-undgaa-at-opholde-dig-udendoers?referrer=RSS",
+     "published": "2026-12-26T15:44+00:00"
     },
     {
-     "title": "17-årig dreng skal muligvis varetægtsfængsles",
-     "link": "https://www.bt.dk/krimi/17-aarig-dreng-skal-muligvis-varetaegtsfaengsles?referrer=RSS",
-     "published": "2026-12-26T09:57+00:00"
+     "title": "Trampet ihjel: 19 mennesker mast",
+     "link": "https://www.bt.dk/udland/trampet-ihjel-19-mennesker-mast?referrer=RSS",
+     "published": "2026-12-26T15:38+00:00"
     },
     {
-     "title": "Afslører Trumps krav i julehit: Det stod i kontrakten",
-     "link": "https://www.bt.dk/film-tv-og-streaming/afsloerer-trumps-krav-i-julehit-det-stod-i-kontrakten?referrer=RSS",
-     "published": "2026-12-26T09:48+00:00"
+     "title": "Bygning i flammer",
+     "link": "https://www.bt.dk/krimi/bygning-i-flammer?referrer=RSS",
+     "published": "2026-12-26T15:37+00:00"
     },
     {
-     "title": "Flere ramt af strømafbrydelser",
-     "link": "https://www.bt.dk/samfund/flere-ramt-af-stroemafbrydelser?referrer=RSS",
-     "published": "2026-12-26T09:33+00:00"
+     "title": "Presset van der Poel laver cross-hattrick trods styrt",
+     "link": "https://www.bt.dk/sport/presset-van-der-poel-laver-cross-hattrick-trods-styrt?referrer=RSS",
+     "published": "2026-12-26T15:27+00:00"
     },
     {
-     "title": "To unge i bil ramlede ind i hus i Sabro",
-     "link": "https://www.bt.dk/krimi/to-unge-i-bil-ramlede-ind-i-hus-i-sabro?referrer=RSS",
-     "published": "2026-12-26T09:31+00:00"
+     "title": "Undersøgelse: Flertal mod fyrværkeri over hele landet",
+     "link": "https://www.bt.dk/samfund/undersoegelse-flertal-mod-fyrvaerkeri-over-hele-landet?referrer=RSS",
+     "published": "2026-12-26T15:21+00:00"
     }
    ]
   }
