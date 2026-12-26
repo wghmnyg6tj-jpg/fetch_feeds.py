@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T20:26+00:00",
+ "generated": "2026-12-26T23:51+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -7,6 +7,16 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "City-træner vil 'hvile' Donarumma efter gentagne fejl",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105434#liveblog-embed",
+     "published": "2026-12-26T22:33+00:00"
+    },
+    {
+     "title": "Haaland scorer nok engang og sikrer vigtig City-sejr trods nyt stort målmandskoks",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105360#liveblog-embed",
+     "published": "2026-12-26T22:02+00:00"
+    },
     {
      "title": "Norsk efterretningschef: Vi vil sandsynligvis se et farligere Rusland næste år",
      "link": "https://www.dr.dk/nyheder/seneste/norsk-efterretningschef-vi-vil-sandsynligvis-se-et-farligere-rusland-naeste-aar",
@@ -71,16 +81,6 @@
      "title": "Teleselskab:  Vi ringer mindre til jul, men bruger meget mere data",
      "link": "https://www.dr.dk/nyheder/seneste/teleselskab-vi-ringer-mindre-til-jul-men-bruger-meget-mere-data",
      "published": "2026-12-25T16:17+00:00"
-    },
-    {
-     "title": "Bakkens tidligere Pjerrot gennem 20 år er død",
-     "link": "https://www.dr.dk/nyheder/seneste/bakkens-tidligere-pjerrot-gennem-20-aar-er-doed",
-     "published": "2026-12-25T15:26+00:00"
-    },
-    {
-     "title": "Anklagemyndigheden anker dom mod to chauffører",
-     "link": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-anker-dom-mod-chauffoerer",
-     "published": "2026-12-25T14:13+00:00"
     }
    ]
   },
@@ -91,6 +91,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "City-træner vil 'hvile' Donarumma efter gentagne fejl",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105434#liveblog-embed",
+     "published": "2026-12-26T22:33+00:00"
+    },
+    {
+     "title": "Haaland scorer nok engang og sikrer vigtig City-sejr trods nyt stort målmandskoks",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105360#liveblog-embed",
+     "published": "2026-12-26T22:02+00:00"
+    },
+    {
      "title": "Norsk efterretningschef: Vi vil sandsynligvis se et farligere Rusland næste år",
      "link": "https://www.dr.dk/nyheder/seneste/norsk-efterretningschef-vi-vil-sandsynligvis-se-et-farligere-rusland-naeste-aar",
      "published": "2026-12-26T18:59+00:00"
@@ -154,16 +164,6 @@
      "title": "Teleselskab:  Vi ringer mindre til jul, men bruger meget mere data",
      "link": "https://www.dr.dk/nyheder/seneste/teleselskab-vi-ringer-mindre-til-jul-men-bruger-meget-mere-data",
      "published": "2026-12-25T16:17+00:00"
-    },
-    {
-     "title": "Bakkens tidligere Pjerrot gennem 20 år er død",
-     "link": "https://www.dr.dk/nyheder/seneste/bakkens-tidligere-pjerrot-gennem-20-aar-er-doed",
-     "published": "2026-12-25T15:26+00:00"
-    },
-    {
-     "title": "Anklagemyndigheden anker dom mod to chauffører",
-     "link": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-anker-dom-mod-chauffoerer",
-     "published": "2026-12-25T14:13+00:00"
     }
    ]
   },
@@ -257,6 +257,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Hizbollahs militære stabschef meldes ramt i israelsk angreb",
+     "link": "https://www.dr.dk/nyheder/udland/hizbollahs-militaere-stabschef-meldes-draebt",
+     "published": "2026-12-26T21:08+00:00"
+    },
+    {
+     "title": "'Bye bye Arabs': Nye demonstrationer i Israel",
+     "link": "https://www.dr.dk/nyheder/udland/bye-bye-arabs-nye-demonstrationer-i-israel",
+     "published": "2026-12-26T20:41+00:00"
+    },
+    {
      "title": "Ekspert: Det amerikanske pres mod Cuba er lige nu det stærkeste, vi har set i årene med Trump som præsident",
      "link": "https://www.dr.dk/nyheder/udland/ekspert-det-amerikanske-pres-mod-cuba-er-lige-nu-det-staerkeste-vi-har-set-i-aarene-med-trump-som",
      "published": "2026-12-26T20:12+00:00"
@@ -320,16 +330,6 @@
      "title": "Dronning Sonja om kong Harald: 'Livsgnisten forsvandt'",
      "link": "https://www.dr.dk/nyheder/udland/dronning-sonja-om-kong-harald-livsgnisten-forsvandt",
      "published": "2026-12-25T14:19+00:00"
-    },
-    {
-     "title": "Ekspert: Finnerne viser, at de har styr på deres luftrum",
-     "link": "https://www.dr.dk/nyheder/udland/reels/ekspert-finnerne-viser-de-har-styr-paa-deres-luftrum",
-     "published": "2026-12-25T14:12+00:00"
-    },
-    {
-     "title": "Danske skoleelever klarer sig historisk dårligt i Pisa-undersøgelsen. Hvorfor ser det helt anderledes ud i Estland?",
-     "link": "https://www.dr.dk/nyheder/udland/danske-skoleelever-klarer-sig-historisk-daarligt-i-pisa-undersoegelsen-hvorfor-ser-det-helt",
-     "published": "2026-12-25T13:00+00:00"
     }
    ]
   },
@@ -506,54 +506,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Fyrværkerivanvid: Politiet sætter ekstra ind",
-     "link": "https://ekstrabladet.dk/krimi/fyrvaerkerivanvid-politiet-saetter-ekstra-ind/11395143",
-     "published": "2026-12-26T20:23+00:00"
+     "title": "Moyes langer ud efter egne fans",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/moyes-langer-ud-efter-egne-fans-rigtige-fans-buher-ikke/11395164",
+     "published": "2026-12-26T22:50+00:00"
     },
     {
-     "title": "Årets nytårstorsk: Riemers røvtur",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/aarets-nytaarstorsk-riemers-roevtur/11392803",
-     "published": "2026-12-26T19:56+00:00"
+     "title": "Epstein-sagen spidser til: Nye beskyldninger mod Trump-regering",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/epstein-sagen-spidser-til-nye-beskyldninger-mod-trump-regering/11395130",
+     "published": "2026-12-26T22:42+00:00"
     },
     {
-     "title": "Holger Rune har fået selskab: - Vi spiste middag sammen",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/tennis/holger-rune-har-faaet-selskab-af-clara-tauson-i-monaco-vi-spiste-middag-sammen/11381105",
-     "published": "2026-12-26T19:51+00:00"
+     "title": "Netflix-stjerne sat på \nslankekur som seksårig",
+     "link": "https://ekstrabladet.dk/underholdning/udlandkendte/netflix-stjerne-sat-paa-slankekur-som-seksaarig-jeg-var-usikker-paa-mig-selv/11394495",
+     "published": "2026-12-26T22:17+00:00"
     },
     {
-     "title": "Den danske modedesigner Stasia Hallas er død",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/den-danske-modedesigner-stasia-hallas-er-doed/11395090",
-     "published": "2026-12-26T19:28+00:00"
+     "title": "Haaland lynede i City-triumf mod Newcastle",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/haaland-lynede-i-city-triumf-mod-newcastle/11395205",
+     "published": "2026-12-26T22:05+00:00"
     },
     {
-     "title": "Polsk militær: Russisk drone har krænket vores luftrum",
-     "link": "https://ekstrabladet.dk/nyheder/polsk-militaer-russisk-drone-har-kraenket-vores-luftrum/11395107",
-     "published": "2026-12-26T19:28+00:00"
+     "title": "Biljagt på Vestegnen: Politiet efterlyser vidner",
+     "link": "https://ekstrabladet.dk/krimi/biljagt-paa-vestegnen-politiet-efterlyser-vidner/11395201",
+     "published": "2026-12-26T21:54+00:00"
     },
     {
-     "title": "Liverpool dummede sig i stort chancehav",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/liverpool-dummede-sig-i-stort-chancehav/11395106",
-     "published": "2026-12-26T19:25+00:00"
+     "title": "Lige nu: Brand i kolonihavehus",
+     "link": "https://ekstrabladet.dk/krimi/lige-nu-brand-i-kolonihavehus/11395188",
+     "published": "2026-12-26T21:35+00:00"
     },
     {
-     "title": "Forsvandt som 15-årig: Nu er 75-årig anholdt",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/forsvandt-som-15-aarig-nu-er-75-aarig-anholdt/11394913",
-     "published": "2026-12-26T19:13+00:00"
+     "title": "Israels militær: Hizbollah-militærchef er ramt i angreb tæt på Beirut",
+     "link": "https://ekstrabladet.dk/nyheder/israels-militaer-hizbollah-militaerchef-er-ramt-i-angreb-taet-paa-beirut/11395168",
+     "published": "2026-12-26T21:21+00:00"
     },
     {
-     "title": "Årets afbrænder?! Isak misser på det skammeligste",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/aarets-afbraender-isak-misser-paa-det-skammeligste/11395078",
-     "published": "2026-12-26T18:54+00:00"
+     "title": "Salahs julehilsen vækker harme: Nu reagerer Liverpool-ven",
+     "link": "https://ekstrabladet.dk/sport/fodbold/salahs-julehilsen-vaekker-harme-nu-reagerer-liverpool-ven/11394981",
+     "published": "2026-12-26T21:13+00:00"
     },
     {
-     "title": "Nye tal afslører: Mette-Marits sygemelding kostede dyrt",
-     "link": "https://ekstrabladet.dk/underholdning/kongelige/udenlandskekongelige/nye-tal-afsloerer-mette-marits-sygemelding-kostede-dyrt/11395059",
-     "published": "2026-12-26T18:45+00:00"
+     "title": "Juledrab rystede Sverige: Nu står Vilma Andersson til fængsel",
+     "link": "https://ekstrabladet.dk/krimi/juledrab-rystede-sverige-nu-staar-vilma-andersson-til-faengsel/11395153",
+     "published": "2026-12-26T21:11+00:00"
     },
     {
-     "title": "Minister lagt for had: Bliver kaldt Hitler og landsforræder",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/minister-lagt-for-had-bliver-kaldt-hitler-og-landsforraeder/11394880",
-     "published": "2026-12-26T18:40+00:00"
+     "title": "Red retsforbeholdet",
+     "link": "https://ekstrabladet.dk/nyheder/lederen/red-retsforbeholdet/11394759",
+     "published": "2026-12-26T21:00+00:00"
     }
    ]
   },
@@ -563,6 +563,21 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Epstein-sagen spidser til: Nye beskyldninger mod Trump-regering",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/epstein-sagen-spidser-til-nye-beskyldninger-mod-trump-regering/11395130",
+     "published": "2026-12-26T22:42+00:00"
+    },
+    {
+     "title": "Israels militær: Hizbollah-militærchef er ramt i angreb tæt på Beirut",
+     "link": "https://ekstrabladet.dk/nyheder/israels-militaer-hizbollah-militaerchef-er-ramt-i-angreb-taet-paa-beirut/11395168",
+     "published": "2026-12-26T21:21+00:00"
+    },
+    {
+     "title": "Red retsforbeholdet",
+     "link": "https://ekstrabladet.dk/nyheder/lederen/red-retsforbeholdet/11394759",
+     "published": "2026-12-26T21:00+00:00"
+    },
     {
      "title": "Årets nytårstorsk: Riemers røvtur",
      "link": "https://ekstrabladet.dk/nyheder/samfund/aarets-nytaarstorsk-riemers-roevtur/11392803",
@@ -597,21 +612,6 @@
      "title": "Lektor: Krænkelser af luftrum sker ikke ved en fejl",
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/lektor-kraenkelser-af-luftrum-sker-ikke-ved-en-fejl/11394983",
      "published": "2026-12-26T17:24+00:00"
-    },
-    {
-     "title": "Medie: Rusland og Finland mødes efter missilhændelse",
-     "link": "https://ekstrabladet.dk/nyheder/medie-rusland-og-finland-moedes-efter-missilhaendelse/11394982",
-     "published": "2026-12-26T16:39+00:00"
-    },
-    {
-     "title": "Kvinder dræbt i missilangreb mod Saudi-Arabien",
-     "link": "https://ekstrabladet.dk/nyheder/kvinder-draebt-i-missilangreb-mod-saudi-arabien/11394906",
-     "published": "2026-12-26T15:55+00:00"
-    },
-    {
-     "title": "Folk mast ihjel under maduddeling i Nigeria for anden dag i træk",
-     "link": "https://ekstrabladet.dk/nyheder/folk-mast-ihjel-under-maduddeling-i-nigeria-for-anden-dag-i-traek/11394938",
-     "published": "2026-12-26T15:55+00:00"
     }
    ]
   },
@@ -622,54 +622,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Politikredse får mange henvendelser om ulovlig affyring af fyrværkeri",
-     "link": "https://www.bt.dk/krimi/politikredse-faar-mange-henvendelser-om-ulovlig-affyring-af-fyrvaerkeri?referrer=RSS",
-     "published": "2026-12-26T20:19+00:00"
-    },
-    {
-     "title": "Zelenskyj advarer: Kæmpe angreb på vej – 'Informer alle dine venner'",
-     "link": "https://www.bt.dk/udland/zelenskyj-advarer-kaempe-angreb-paa-vej--informer-alle-dine-venner?referrer=RSS",
-     "published": "2026-12-26T20:07+00:00"
+     "title": "31 betjente meldes såret under demonstration i Tel Aviv",
+     "link": "https://www.bt.dk/udland/31-betjente-meldes-saaret-under-demonstration-i-tel-aviv?referrer=RSS",
+     "published": "2026-12-26T23:44+00:00"
     },
     {
      "title": "Polen: Russisk drone har krænket polsk luftrum tæt på Ukraine",
      "link": "https://www.bt.dk/udland/polen-russisk-drone-har-kraenket-polsk-luftrum-taet-paa-ukraine?referrer=RSS",
-     "published": "2026-12-26T20:04+00:00"
+     "published": "2026-12-26T23:03+00:00"
     },
     {
-     "title": "Snekaos: Umuligt at komme til skisportssteder",
-     "link": "https://www.bt.dk/udland/snekaos-umuligt-at-komme-til-skisportssteder?referrer=RSS",
-     "published": "2026-12-26T19:58+00:00"
+     "title": "B.T.s politiske redaktør fælder dom: Dét var årets bommert og genistreg",
+     "link": "https://www.bt.dk/politik/bts-politiske-redaktoer-faelder-dom-det-var-aarets-bommert-og-genistreg?referrer=RSS",
+     "published": "2026-12-26T22:55+00:00"
     },
     {
-     "title": "Lejlighed i røg",
-     "link": "https://www.bt.dk/krimi/lejlighed-i-roeg?referrer=RSS",
-     "published": "2026-12-26T19:33+00:00"
+     "title": "DMI melder ud: Sådan ser vejret ud nytårsaften – for nu",
+     "link": "https://www.bt.dk/vejret/dmi-melder-ud-saadan-ser-vejret-ud-nytaarsaften--for-nu?referrer=RSS",
+     "published": "2026-12-26T22:37+00:00"
     },
     {
-     "title": "Stampe rammer bunden: Værst af alle i ny måling",
-     "link": "https://www.bt.dk/politik/stampe-rammer-bunden-vaerst-af-alle-i-ny-maaling?referrer=RSS",
-     "published": "2026-12-26T19:16+00:00"
+     "title": "Priserne på dagligvarer er faldet de seneste seks måneder",
+     "link": "https://www.bt.dk/samfund/priserne-paa-dagligvarer-er-faldet-de-seneste-seks-maaneder?referrer=RSS",
+     "published": "2026-12-26T21:52+00:00"
     },
     {
-     "title": "Tyskland hjemsender syrisk mor og datter efter seks uger i lufthavn",
-     "link": "https://www.bt.dk/udland/tyskland-hjemsender-syrisk-mor-og-datter-efter-seks-uger-i-lufthavn?referrer=RSS",
-     "published": "2026-12-26T19:09+00:00"
+     "title": "Professor og førende ekspert: Europa går ind i en farlig vinter",
+     "link": "https://www.bt.dk/udland/professor-og-foerende-ekspert-europa-gaar-ind-i-en-farlig-vinter?referrer=RSS",
+     "published": "2026-12-26T21:42+00:00"
     },
     {
-     "title": "Diktatordatter folder sig ud: I læder og pels på pisten",
-     "link": "https://www.bt.dk/udland/diktatordatter-folder-sig-ud-i-laeder-og-pels-paa-pisten?referrer=RSS",
-     "published": "2026-12-26T19:02+00:00"
+     "title": "Israels militær: Hizbollah-militærchef er ramt i angreb tæt på Beirut",
+     "link": "https://www.bt.dk/udland/israels-militaer-hizbollah-militaerchef-er-ramt-i-angreb-taet-paa-beirut?referrer=RSS",
+     "published": "2026-12-26T21:34+00:00"
     },
     {
-     "title": "Clinton afslører: Glemte datter i Kreml",
-     "link": "https://www.bt.dk/udland/clinton-afsloerer-glemte-datter-i-kreml?referrer=RSS",
-     "published": "2026-12-26T18:45+00:00"
+     "title": "Nyt indbrud i Pokemon-butik",
+     "link": "https://www.bt.dk/krimi/nyt-indbrud-i-pokemon-butik?referrer=RSS",
+     "published": "2026-12-26T21:26+00:00"
     },
     {
-     "title": "Se videoen: Her redder de elefant fra druknedøden",
-     "link": "https://www.bt.dk/udland/se-videoen-her-redder-de-elefant-fra-druknedoeden?referrer=RSS",
-     "published": "2026-12-26T18:01+00:00"
+     "title": "Heroiske billeder går verden rundt: Redder par fra frossen sø",
+     "link": "https://www.bt.dk/udland/heroiske-billeder-gaar-verden-rundt-redder-par-fra-frossen-soe?referrer=RSS",
+     "published": "2026-12-26T20:57+00:00"
+    },
+    {
+     "title": "Israels militær angriber Hizbollah-militærchef tæt på Beirut",
+     "link": "https://www.bt.dk/udland/israels-militaer-angriber-hizbollah-militaerchef-taet-paa-beirut?referrer=RSS",
+     "published": "2026-12-26T20:42+00:00"
     }
    ]
   },
@@ -680,54 +680,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Politikredse får mange henvendelser om ulovlig affyring af fyrværkeri",
-     "link": "https://www.bt.dk/krimi/politikredse-faar-mange-henvendelser-om-ulovlig-affyring-af-fyrvaerkeri?referrer=RSS",
-     "published": "2026-12-26T20:19+00:00"
-    },
-    {
-     "title": "Zelenskyj advarer: Kæmpe angreb på vej – 'Informer alle dine venner'",
-     "link": "https://www.bt.dk/udland/zelenskyj-advarer-kaempe-angreb-paa-vej--informer-alle-dine-venner?referrer=RSS",
-     "published": "2026-12-26T20:07+00:00"
+     "title": "31 betjente meldes såret under demonstration i Tel Aviv",
+     "link": "https://www.bt.dk/udland/31-betjente-meldes-saaret-under-demonstration-i-tel-aviv?referrer=RSS",
+     "published": "2026-12-26T23:44+00:00"
     },
     {
      "title": "Polen: Russisk drone har krænket polsk luftrum tæt på Ukraine",
      "link": "https://www.bt.dk/udland/polen-russisk-drone-har-kraenket-polsk-luftrum-taet-paa-ukraine?referrer=RSS",
-     "published": "2026-12-26T20:04+00:00"
+     "published": "2026-12-26T23:03+00:00"
     },
     {
-     "title": "Christopher åbner op: Kæmpede for at få Medina renset fra sit navn",
-     "link": "https://www.bt.dk/danske-kendte/christopher-aabner-op-kaempede-for-at-faa-medina-renset-fra-sit-navn?referrer=RSS",
-     "published": "2026-12-26T20:03+00:00"
+     "title": "B.T.s politiske redaktør fælder dom: Dét var årets bommert og genistreg",
+     "link": "https://www.bt.dk/politik/bts-politiske-redaktoer-faelder-dom-det-var-aarets-bommert-og-genistreg?referrer=RSS",
+     "published": "2026-12-26T22:55+00:00"
     },
     {
-     "title": "Snekaos: Umuligt at komme til skisportssteder",
-     "link": "https://www.bt.dk/udland/snekaos-umuligt-at-komme-til-skisportssteder?referrer=RSS",
-     "published": "2026-12-26T19:58+00:00"
+     "title": "Nu er hun mor til tre",
+     "link": "https://www.bt.dk/int-kendte/nu-er-hun-mor-til-tre?referrer=RSS",
+     "published": "2026-12-26T22:42+00:00"
     },
     {
-     "title": "Dansk designer er død",
-     "link": "https://www.bt.dk/danske-kendte/dansk-designer-er-doed?referrer=RSS",
-     "published": "2026-12-26T19:44+00:00"
+     "title": "DMI melder ud: Sådan ser vejret ud nytårsaften – for nu",
+     "link": "https://www.bt.dk/vejret/dmi-melder-ud-saadan-ser-vejret-ud-nytaarsaften--for-nu?referrer=RSS",
+     "published": "2026-12-26T22:37+00:00"
     },
     {
-     "title": "Runes mor blev pludselig paf: 'Grusomt'",
-     "link": "https://www.bt.dk/tennis/runes-mor-blev-pludselig-paf-grusomt?referrer=RSS",
-     "published": "2026-12-26T19:39+00:00"
+     "title": "Kongehusekspert bemærker ny tendens i Kongehuset: 'Man inddrager Kongen i ting, man ikke har gjort tidligere'",
+     "link": "https://www.bt.dk/royale/kongehusekspert-bemaerker-ny-tendens-i-kongehuset-man-inddrager-kongen-i-ting-man-ikke-har-gjort-tidligere?referrer=RSS",
+     "published": "2026-12-26T22:33+00:00"
     },
     {
-     "title": "Lejlighed i røg",
-     "link": "https://www.bt.dk/krimi/lejlighed-i-roeg?referrer=RSS",
-     "published": "2026-12-26T19:33+00:00"
+     "title": "Harry Potter-forfatter forsvarer udskældt stjerne: 'Han er fænomenal'",
+     "link": "https://www.bt.dk/int-kendte/harry-potter-forfatter-forsvarer-udskaeldt-stjerne-han-er-faenomenal?referrer=RSS",
+     "published": "2026-12-26T22:28+00:00"
     },
     {
-     "title": "Svenske afbrændere koster Liverpool point mod Hull",
-     "link": "https://www.bt.dk/fodbold/svenske-afbraendere-koster-liverpool-point-mod-hull?referrer=RSS",
-     "published": "2026-12-26T19:31+00:00"
+     "title": "Kendt journalist bryder sammen for åben skærm",
+     "link": "https://www.bt.dk/int-kendte/kendt-journalist-bryder-sammen-for-aaben-skaerm?referrer=RSS",
+     "published": "2026-12-26T22:13+00:00"
     },
     {
-     "title": "Stampe rammer bunden: Værst af alle i ny måling",
-     "link": "https://www.bt.dk/politik/stampe-rammer-bunden-vaerst-af-alle-i-ny-maaling?referrer=RSS",
-     "published": "2026-12-26T19:16+00:00"
+     "title": "Haaland scorer for syvende kamp i træk i City-sejr",
+     "link": "https://www.bt.dk/fodbold/haaland-scorer-for-syvende-kamp-i-traek-i-city-sejr?referrer=RSS",
+     "published": "2026-12-26T22:01+00:00"
+    },
+    {
+     "title": "Priserne på dagligvarer er faldet de seneste seks måneder",
+     "link": "https://www.bt.dk/samfund/priserne-paa-dagligvarer-er-faldet-de-seneste-seks-maaneder?referrer=RSS",
+     "published": "2026-12-26T21:52+00:00"
     }
    ]
   }
