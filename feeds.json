@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T21:13+00:00",
+ "generated": "2026-12-28T01:03+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -7,6 +7,11 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Thomas Frank føler sig bortdømt mod Arsenal: 'Tydeligt hånd på bolden'",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110804#liveblog-embed",
+     "published": "2026-12-27T21:43+00:00"
+    },
     {
      "title": "Thomas Franks Crystal Palace tager point mod Arsenal",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110698#liveblog-embed",
@@ -76,11 +81,6 @@
      "title": "Israelsk militær varsler evakueringer i Libanon",
      "link": "https://www.dr.dk/nyheder/seneste/israelsk-militaer-varsler-evakueringer-i-libanon",
      "published": "2026-12-27T07:06+00:00"
-    },
-    {
-     "title": "City-træner vil 'hvile' Donarumma efter gentagne fejl",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105434#liveblog-embed",
-     "published": "2026-12-26T22:33+00:00"
     }
    ]
   },
@@ -91,6 +91,11 @@
    "status": "ok",
    "items": [
     {
+     "title": "Thomas Frank føler sig bortdømt mod Arsenal: 'Tydeligt hånd på bolden'",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110804#liveblog-embed",
+     "published": "2026-12-27T21:43+00:00"
+    },
+    {
      "title": "Thomas Franks Crystal Palace tager point mod Arsenal",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110698#liveblog-embed",
      "published": "2026-12-27T21:03+00:00"
@@ -159,11 +164,6 @@
      "title": "Israelsk militær varsler evakueringer i Libanon",
      "link": "https://www.dr.dk/nyheder/seneste/israelsk-militaer-varsler-evakueringer-i-libanon",
      "published": "2026-12-27T07:06+00:00"
-    },
-    {
-     "title": "City-træner vil 'hvile' Donarumma efter gentagne fejl",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105434#liveblog-embed",
-     "published": "2026-12-26T22:33+00:00"
     }
    ]
   },
@@ -257,6 +257,11 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trump nægter at underskrive lovforslag om mikrochips - men lader den træde i kraft",
+     "link": "https://www.dr.dk/nyheder/udland/trump-vil-ikke-stille-sig-i-vejen-lovforslag-om-mikrochips-men-han-vil-heller-ikke-underskrive-det",
+     "published": "2026-12-27T22:25+00:00"
+    },
+    {
      "title": "Kemiprofessor står til sejr i serbisk valg overskygget af eksplosion",
      "link": "https://www.dr.dk/nyheder/udland/kemiprofessor-staar-til-sejr-i-serbisk-valg-overskygget-af-eksplosion",
      "published": "2026-12-27T20:53+00:00"
@@ -325,11 +330,6 @@
      "title": "Hizbollahs militære stabschef meldes ramt i israelsk angreb",
      "link": "https://www.dr.dk/nyheder/udland/hizbollahs-militaere-stabschef-meldes-draebt",
      "published": "2026-12-26T21:08+00:00"
-    },
-    {
-     "title": "'Bye bye Arabs': Nye demonstrationer i Israel",
-     "link": "https://www.dr.dk/nyheder/udland/bye-bye-arabs-nye-demonstrationer-i-israel",
-     "published": "2026-12-26T20:41+00:00"
     }
    ]
   },
@@ -506,6 +506,36 @@
    "status": "ok",
    "items": [
     {
+     "title": "AI-boss bruger millioner på at sikre sig selv",
+     "link": "https://ekstrabladet.dk/forbrug/Teknologi/ai-boss-ruster-sig-til-katastrofen-bruger-millioner-paa-at-sikre-sig-selv/11395787",
+     "published": "2026-12-27T22:29+00:00"
+    },
+    {
+     "title": "Giver dødsdom til OnlyFans",
+     "link": "https://ekstrabladet.dk/underholdning/udlandkendte/sophie-rain-frygter-for-fremtiden-onlyfans-er-doeende/11395679",
+     "published": "2026-12-27T22:29+00:00"
+    },
+    {
+     "title": "Måber i udlandet:\nFroholdt klar til PL",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/bournemouth-profil-froholdt-er-klar-til-pl/11395461",
+     "published": "2026-12-27T22:19+00:00"
+    },
+    {
+     "title": "Er det den\nførste rulbare \nSamsung-mobil?",
+     "link": "https://ekstrabladet.dk/forbrug/Teknologi/kan-z-flex-vaere-navnet-paa-foerste-rulbare-samsung-mobil/11391182",
+     "published": "2026-12-27T22:04+00:00"
+    },
+    {
+     "title": "Mistænker Rusland: Ryanair og easyJet blandt de ramte",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/mistaenker-rusland-ryanair-og-easyjet-blandt-de-ramte/11395635",
+     "published": "2026-12-27T21:36+00:00"
+    },
+    {
+     "title": "Pogacar på plads:\nPludselig stod han der",
+     "link": "https://ekstrabladet.dk/sport/cykling/pludselig-moedte-pogacar-op-til-crossloeb/11395460",
+     "published": "2026-12-27T21:26+00:00"
+    },
+    {
      "title": "Taler ud efter bortførelse: - Det er ubarmhjertigt",
      "link": "https://ekstrabladet.dk/underholdning/udlandkendte/taler-ud-efter-bortfoerelse-det-er-ubarmhjertigt/11395729",
      "published": "2026-12-27T21:02+00:00"
@@ -524,36 +554,6 @@
      "title": "Historisk! Tysker leverer vanvittig ni-darter ved VM",
      "link": "https://ekstrabladet.dk/sport/anden_sport/anden_sport/historisk-tysker-leverer-vanvittig-ni-darter-ved-vm/11395773",
      "published": "2026-12-27T20:48+00:00"
-    },
-    {
-     "title": "Stikker helt af:\nPolitiet\nkimet ned",
-     "link": "https://ekstrabladet.dk/krimi/flere-politikredse-rykker-ud-til-ulovlig-affyring-af-fyrvaerkeri/11395762",
-     "published": "2026-12-27T20:42+00:00"
-    },
-    {
-     "title": "Anholdt: Skød to foran tysk kebabforretning",
-     "link": "https://ekstrabladet.dk/krimi/anholdt-skoed-to-foran-tysk-kebabforretning/11395287",
-     "published": "2026-12-27T20:23+00:00"
-    },
-    {
-     "title": "Kemiprofessor står til storsejr i serbisk valg overskygget af eksplosion",
-     "link": "https://ekstrabladet.dk/nyheder/politik/kemiprofessor-staar-til-storsejr-i-serbisk-valg-overskygget-af-eksplosion/11395761",
-     "published": "2026-12-27T20:21+00:00"
-    },
-    {
-     "title": "Efter fødevareskandale: Ansatte slår alarm",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/efter-foedevareskandale-ansatte-slaar-alarm/11395661",
-     "published": "2026-12-27T20:06+00:00"
-    },
-    {
-     "title": "Russiske fly\nhar krænket\nNorges luftrum",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/russiske-fly-har-kraenket-norges-luftrum-to-gange-i-aar/11395743",
-     "published": "2026-12-27T19:55+00:00"
-    },
-    {
-     "title": "Tauson hylder veninden:\n- Er sprunget i luften",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/tennis/tauson-hylder-veninden-kostyuk-hun-er-sprunget-i-luften/11380871",
-     "published": "2026-12-27T19:48+00:00"
     }
    ]
   },
@@ -563,6 +563,11 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Mistænker Rusland: Ryanair og easyJet blandt de ramte",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/mistaenker-rusland-ryanair-og-easyjet-blandt-de-ramte/11395635",
+     "published": "2026-12-27T21:36+00:00"
+    },
     {
      "title": "'Farlig røg\ni området'",
      "link": "https://ekstrabladet.dk/krimi/politiet-advarer-om-farlig-roeg/11395785",
@@ -607,11 +612,6 @@
      "title": "Byder sig til som mægler mellem USA og Cuba",
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/organisation-byder-sig-til-som-maegler-mellem-usa-og-cuba/11395669",
      "published": "2026-12-27T17:33+00:00"
-    },
-    {
-     "title": "Ladebokse til elbiler\nbliver dyrere\nefter nytår",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/sidste-chance-nye-ladebokse-til-elbiler-bliver-dyrere-efter-nytaar/11394755",
-     "published": "2026-12-27T17:12+00:00"
     }
    ]
   },
@@ -622,9 +622,39 @@
    "status": "ok",
    "items": [
     {
-     "title": "Brand i elbil i Viborg udvikler farlig røg",
-     "link": "https://www.bt.dk/krimi/brand-i-elbil-i-viborg-udvikler-farlig-roeg?referrer=RSS",
-     "published": "2026-12-27T21:08+00:00"
+     "title": "Trump vil lade lov om AI-chips træde i kraft uden underskrift",
+     "link": "https://www.bt.dk/udland/trump-vil-lade-lov-om-ai-chips-traede-i-kraft-uden-underskrift?referrer=RSS",
+     "published": "2026-12-28T00:30+00:00"
+    },
+    {
+     "title": "Brand i elbil i Viborg er slukket",
+     "link": "https://www.bt.dk/krimi/brand-i-elbil-i-viborg-er-slukket?referrer=RSS",
+     "published": "2026-12-28T00:15+00:00"
+    },
+    {
+     "title": "Joachim B. Olsen fælder dom over året i politik: Venstres rejse og Løkkes smøg i fokus",
+     "link": "https://www.bt.dk/politik/joachim-b-olsen-faelder-dom-over-aaret-i-politik-venstres-rejse-og-loekkes-smoeg-i-fokus?referrer=RSS",
+     "published": "2026-12-27T22:43+00:00"
+    },
+    {
+     "title": "Undgik forvaring: Dømt fem gange for voldtægt",
+     "link": "https://www.bt.dk/krimi/undgik-forvaring-doemt-fem-gange-for-voldtaegt?referrer=RSS",
+     "published": "2026-12-27T22:10+00:00"
+    },
+    {
+     "title": "Efter 56 år: Cheerleader-drab meldes opklaret",
+     "link": "https://www.bt.dk/udland/efter-56-aarcheerleader-drab-meldes-opklaret?referrer=RSS",
+     "published": "2026-12-27T22:04+00:00"
+    },
+    {
+     "title": "Rystende sigtelse: Står bag ni andre sager",
+     "link": "https://www.bt.dk/krimi/rystende-sigtelse-staar-bag-ni-andre-sager?referrer=RSS",
+     "published": "2026-12-27T21:25+00:00"
+    },
+    {
+     "title": "Kemiprofessor står til storsejr i serbisk valg overskygget af eksplosion",
+     "link": "https://www.bt.dk/udland/kemiprofessor-staar-til-storsejr-i-serbisk-valg-overskygget-af-eksplosion?referrer=RSS",
+     "published": "2026-12-27T21:21+00:00"
     },
     {
      "title": "MrBeast afslører gigantisk beløb: Så meget har jeg tjent på én YouTube-video",
@@ -632,44 +662,14 @@
      "published": "2026-12-27T21:07+00:00"
     },
     {
-     "title": "Kemiprofessor står til storsejr i serbisk valg overskygget af eksplosion",
-     "link": "https://www.bt.dk/udland/kemiprofessor-staar-til-storsejr-i-serbisk-valg-overskygget-af-eksplosion?referrer=RSS",
-     "published": "2026-12-27T20:49+00:00"
-    },
-    {
-     "title": "LIGE NU: Voldsom og farlig røg",
-     "link": "https://www.bt.dk/krimi/lige-nu-voldsom-og-farlig-roeg?referrer=RSS",
+     "title": "Voldsom og farlig røg",
+     "link": "https://www.bt.dk/krimi/voldsom-og-farlig-roeg?referrer=RSS",
      "published": "2026-12-27T20:47+00:00"
     },
     {
      "title": "Flere politikredse rykker ud til ulovlig affyring af fyrværkeri",
      "link": "https://www.bt.dk/krimi/flere-politikredse-rykker-ud-til-ulovlig-affyring-af-fyrvaerkeri?referrer=RSS",
      "published": "2026-12-27T20:40+00:00"
-    },
-    {
-     "title": "LIGE NU: Rykker ud flere steder i landet",
-     "link": "https://www.bt.dk/krimi/lige-nu-rykker-ud-flere-steder-i-landet?referrer=RSS",
-     "published": "2026-12-27T20:38+00:00"
-    },
-    {
-     "title": "Grønlands leder forklarer sit markante USA-budskab: 'De havde brug for at høre det'",
-     "link": "https://www.bt.dk/politik/groenlands-leder-forklarer-sit-markante-usa-budskab-de-havde-brug-for-at-hoere-det?referrer=RSS",
-     "published": "2026-12-27T20:34+00:00"
-    },
-    {
-     "title": "Deler mystisk video: Var det Rusland?",
-     "link": "https://www.bt.dk/udland/deler-mystisk-video-var-det-rusland?referrer=RSS",
-     "published": "2026-12-27T20:01+00:00"
-    },
-    {
-     "title": "Zelenskyj: Ukraine bruger nye ballistiske missiler mod russisk fabrik",
-     "link": "https://www.bt.dk/udland/zelenskyj-ukraine-bruger-nye-ballistiske-missiler-mod-russisk-fabrik?referrer=RSS",
-     "published": "2026-12-27T19:50+00:00"
-    },
-    {
-     "title": "Brand i etageejendom",
-     "link": "https://www.bt.dk/krimi/brand-i-etageejendom?referrer=RSS",
-     "published": "2026-12-27T19:33+00:00"
     }
    ]
   },
@@ -680,54 +680,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Thomas Franks tropper kæmper sig til uafgjort mod Arsenal",
-     "link": "https://www.bt.dk/fodbold/thomas-franks-tropper-kaemper-sig-til-uafgjort-mod-arsenal?referrer=RSS",
-     "published": "2026-12-27T21:12+00:00"
+     "title": "Trump vil lade lov om AI-chips træde i kraft uden underskrift",
+     "link": "https://www.bt.dk/udland/trump-vil-lade-lov-om-ai-chips-traede-i-kraft-uden-underskrift?referrer=RSS",
+     "published": "2026-12-28T00:30+00:00"
     },
     {
-     "title": "Brand i elbil i Viborg udvikler farlig røg",
-     "link": "https://www.bt.dk/krimi/brand-i-elbil-i-viborg-udvikler-farlig-roeg?referrer=RSS",
-     "published": "2026-12-27T21:08+00:00"
+     "title": "Brand i elbil i Viborg er slukket",
+     "link": "https://www.bt.dk/krimi/brand-i-elbil-i-viborg-er-slukket?referrer=RSS",
+     "published": "2026-12-28T00:15+00:00"
     },
     {
-     "title": "MrBeast afslører gigantisk beløb: Så meget har jeg tjent på én YouTube-video",
-     "link": "https://www.bt.dk/int-kendte/mrbeast-afsloerer-gigantisk-beloeb-saa-meget-har-jeg-tjent-paa-en-youtube-video?referrer=RSS",
-     "published": "2026-12-27T21:07+00:00"
+     "title": "Kongehuseksperter ikke i tvivl om årets kongelige skandale: 'Det gav rystelser i hele verden'",
+     "link": "https://www.bt.dk/royale/kongehuseksperter-ikke-i-tvivl-om-aarets-kongelige-skandale-det-gav-rystelser-i-hele-verden?referrer=RSS",
+     "published": "2026-12-27T22:49+00:00"
+    },
+    {
+     "title": "Joachim B. Olsen fælder dom over året i politik: Venstres rejse og Løkkes smøg i fokus",
+     "link": "https://www.bt.dk/politik/joachim-b-olsen-faelder-dom-over-aaret-i-politik-venstres-rejse-og-loekkes-smoeg-i-fokus?referrer=RSS",
+     "published": "2026-12-27T22:43+00:00"
+    },
+    {
+     "title": "Dansk musiker åbner op om vægttab: Har tabt sig 16 kilo",
+     "link": "https://www.bt.dk/danske-kendte/dansk-musiker-aabner-op-om-vaegttab-har-tabt-sig-16-kilo?referrer=RSS",
+     "published": "2026-12-27T22:34+00:00"
+    },
+    {
+     "title": "Undgik forvaring: Dømt fem gange for voldtægt",
+     "link": "https://www.bt.dk/krimi/undgik-forvaring-doemt-fem-gange-for-voldtaegt?referrer=RSS",
+     "published": "2026-12-27T22:10+00:00"
+    },
+    {
+     "title": "Efter 56 år: Cheerleader-drab meldes opklaret",
+     "link": "https://www.bt.dk/udland/efter-56-aarcheerleader-drab-meldes-opklaret?referrer=RSS",
+     "published": "2026-12-27T22:04+00:00"
+    },
+    {
+     "title": "Rystende sigtelse: Står bag ni andre sager",
+     "link": "https://www.bt.dk/krimi/rystende-sigtelse-staar-bag-ni-andre-sager?referrer=RSS",
+     "published": "2026-12-27T21:25+00:00"
     },
     {
      "title": "Kemiprofessor står til storsejr i serbisk valg overskygget af eksplosion",
      "link": "https://www.bt.dk/udland/kemiprofessor-staar-til-storsejr-i-serbisk-valg-overskygget-af-eksplosion?referrer=RSS",
-     "published": "2026-12-27T20:49+00:00"
+     "published": "2026-12-27T21:21+00:00"
     },
     {
-     "title": "LIGE NU: Voldsom og farlig røg",
-     "link": "https://www.bt.dk/krimi/lige-nu-voldsom-og-farlig-roeg?referrer=RSS",
-     "published": "2026-12-27T20:47+00:00"
-    },
-    {
-     "title": "Flere politikredse rykker ud til ulovlig affyring af fyrværkeri",
-     "link": "https://www.bt.dk/krimi/flere-politikredse-rykker-ud-til-ulovlig-affyring-af-fyrvaerkeri?referrer=RSS",
-     "published": "2026-12-27T20:40+00:00"
-    },
-    {
-     "title": "LIGE NU: Rykker ud flere steder i landet",
-     "link": "https://www.bt.dk/krimi/lige-nu-rykker-ud-flere-steder-i-landet?referrer=RSS",
-     "published": "2026-12-27T20:38+00:00"
-    },
-    {
-     "title": "Grønlands leder forklarer sit markante USA-budskab: 'De havde brug for at høre det'",
-     "link": "https://www.bt.dk/politik/groenlands-leder-forklarer-sit-markante-usa-budskab-de-havde-brug-for-at-hoere-det?referrer=RSS",
-     "published": "2026-12-27T20:34+00:00"
-    },
-    {
-     "title": "Volvo-boss i chok: 'Det bliver bare værre og værre'",
-     "link": "https://www.bt.dk/biler/volvo-boss-i-chok-det-bliver-bare-vaerre-og-vaerre?referrer=RSS",
-     "published": "2026-12-27T20:17+00:00"
-    },
-    {
-     "title": "Deler mystisk video: Var det Rusland?",
-     "link": "https://www.bt.dk/udland/deler-mystisk-video-var-det-rusland?referrer=RSS",
-     "published": "2026-12-27T20:01+00:00"
+     "title": "Thomas Franks tropper kæmper sig til uafgjort mod Arsenal",
+     "link": "https://www.bt.dk/fodbold/thomas-franks-tropper-kaemper-sig-til-uafgjort-mod-arsenal?referrer=RSS",
+     "published": "2026-12-27T21:12+00:00"
     }
    ]
   }
