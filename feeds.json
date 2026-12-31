@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T23:21+00:00",
+ "generated": "2026-12-31T03:46+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -7,6 +7,16 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Putin og Xi ønsker hinanden godt nytår og vil styrke forholdet i 2027",
+     "link": "https://www.dr.dk/nyheder/seneste/putin-og-xi-oensker-hinanden-godt-nytaar-og-vil-styrke-forholdet-i-2027",
+     "published": "2026-12-31T03:17+00:00"
+    },
+    {
+     "title": "Mindst 37 døde under ekstrem hedebølge med op til 55 grader i Argentina",
+     "link": "https://www.dr.dk/nyheder/seneste/mindst-37-doede-under-ekstrem-hedeboelge-med-op-til-55-grader-i-argentina",
+     "published": "2026-12-31T00:56+00:00"
+    },
     {
      "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
      "link": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
@@ -71,16 +81,6 @@
      "title": "Medarbejder sat til at vogte over Københavns Zoo nytårsaften",
      "link": "https://www.dr.dk/nyheder/seneste/medarbejder-sat-til-vogte-over-koebenhavns-zoo-nytaarsaften",
      "published": "2026-12-30T06:50+00:00"
-    },
-    {
-     "title": "Astronauter færdige med reparation på rumstation",
-     "link": "https://www.dr.dk/nyheder/seneste/astronauter-faerdige-med-reparation-paa-rumstation",
-     "published": "2026-12-30T06:06+00:00"
-    },
-    {
-     "title": "Apoteker og Matas stopper salg af øjendråber med PFAS-stof",
-     "link": "https://www.dr.dk/nyheder/seneste/apoteker-og-matas-stopper-salg-af-oejendraaber-med-pfas-stof",
-     "published": "2026-12-29T19:31+00:00"
     }
    ]
   },
@@ -91,6 +91,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Putin og Xi ønsker hinanden godt nytår og vil styrke forholdet i 2027",
+     "link": "https://www.dr.dk/nyheder/seneste/putin-og-xi-oensker-hinanden-godt-nytaar-og-vil-styrke-forholdet-i-2027",
+     "published": "2026-12-31T03:17+00:00"
+    },
+    {
+     "title": "Mindst 37 døde under ekstrem hedebølge med op til 55 grader i Argentina",
+     "link": "https://www.dr.dk/nyheder/seneste/mindst-37-doede-under-ekstrem-hedeboelge-med-op-til-55-grader-i-argentina",
+     "published": "2026-12-31T00:56+00:00"
+    },
+    {
      "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
      "link": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
      "published": "2026-12-30T22:56+00:00"
@@ -154,16 +164,6 @@
      "title": "Medarbejder sat til at vogte over Københavns Zoo nytårsaften",
      "link": "https://www.dr.dk/nyheder/seneste/medarbejder-sat-til-vogte-over-koebenhavns-zoo-nytaarsaften",
      "published": "2026-12-30T06:50+00:00"
-    },
-    {
-     "title": "Astronauter færdige med reparation på rumstation",
-     "link": "https://www.dr.dk/nyheder/seneste/astronauter-faerdige-med-reparation-paa-rumstation",
-     "published": "2026-12-30T06:06+00:00"
-    },
-    {
-     "title": "Apoteker og Matas stopper salg af øjendråber med PFAS-stof",
-     "link": "https://www.dr.dk/nyheder/seneste/apoteker-og-matas-stopper-salg-af-oejendraaber-med-pfas-stof",
-     "published": "2026-12-29T19:31+00:00"
     }
    ]
   },
@@ -173,6 +173,11 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
    "status": "ok",
    "items": [
+    {
+     "title": "Nu må du fyre nytårskrudtet af",
+     "link": "https://www.dr.dk/nyheder/seneste/nu-maa-du-fyre-nytaarskrudtet-af",
+     "published": "2026-12-31T00:09+00:00"
+    },
     {
      "title": "Dagbog fra Nuuk: Her er ti dage, Grønland aldrig glemmer",
      "link": "https://www.dr.dk/nyheder/indland/groenland/dagbog-fra-nuuk-her-er-ti-dage-groenland-aldrig-glemmer",
@@ -242,11 +247,6 @@
      "title": "Sådan passer du bedst på dit hus, så det ikke futter af nytårsaften",
      "link": "https://www.dr.dk/nyheder/indland/saadan-passer-du-bedst-paa-dit-hus-saa-det-ikke-futter-af-nytaarsaften",
      "published": "2026-12-30T09:32+00:00"
-    },
-    {
-     "title": "Sengekabale på presset hospital: Patienter må ligge på andre afdelinger",
-     "link": "https://www.dr.dk/nyheder/indland/sengekabale-paa-presset-hospital-patienter-maa-ligge-paa-andre-afdelinger",
-     "published": "2026-12-30T09:00+00:00"
     }
    ]
   },
@@ -256,6 +256,11 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
    "status": "ok",
    "items": [
+    {
+     "title": "Netanyahu har mistet magten, men holder fast i premierministerbolig",
+     "link": "https://www.dr.dk/nyheder/udland/netanyahu-har-mistet-magten-men-holder-fast-i-premierministerbolig",
+     "published": "2026-12-31T03:00+00:00"
+    },
     {
      "title": "USA's Cuba-retorik vækker minder om 1962 - men parallellen halter, mener Samuel Rachlin",
      "link": "https://www.dr.dk/nyheder/udland/usa-s-cuba-retorik-vaekker-minder-om-1962-men-parallellen-halter-mener-samuel-rachlin",
@@ -325,11 +330,6 @@
      "title": "Trump: USA's tålmodighed med det cubanske diktatur er ikke ubegrænset",
      "link": "https://www.dr.dk/nyheder/udland/trump-usa-s-taalmodighed-med-cuba-er-ikke-ubegraenset",
      "published": "2026-12-30T00:37+00:00"
-    },
-    {
-     "title": "Hacker har stjålet kode fra to af Googles AI-modeller",
-     "link": "https://www.dr.dk/nyheder/udland/hacker-har-stjaalet-kode-fra-af-googles-ai-modeller",
-     "published": "2026-12-29T20:18+00:00"
     }
    ]
   },
@@ -622,6 +622,31 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dommer afviser techgiganters krav i sag om ny lov i Californien",
+     "link": "https://www.bt.dk/udland/dommer-afviser-techgiganters-krav-i-sag-om-ny-lov-i-californien?referrer=RSS",
+     "published": "2026-12-31T03:34+00:00"
+    },
+    {
+     "title": "Kilder: Trump-rådgivere mødes om Iran og muligvis Cuba",
+     "link": "https://www.bt.dk/udland/kilder-trump-raadgivere-moedes-om-iran-og-muligvis-cuba?referrer=RSS",
+     "published": "2026-12-31T01:52+00:00"
+    },
+    {
+     "title": "Kameramand dræbt i droneangreb på hotel i Sudan",
+     "link": "https://www.bt.dk/udland/kameramand-draebt-i-droneangreb-paa-hotel-i-sudan?referrer=RSS",
+     "published": "2026-12-31T01:44+00:00"
+    },
+    {
+     "title": "Ekspræsident i Panama får ti års fængsel for hvidvask af penge",
+     "link": "https://www.bt.dk/udland/ekspraesident-i-panama-faar-ti-aars-faengsel-for-hvidvask-af-penge?referrer=RSS",
+     "published": "2026-12-31T00:56+00:00"
+    },
+    {
+     "title": "37 mister livet på dage med ekstrem varme i Argentina",
+     "link": "https://www.bt.dk/udland/37-mister-livet-paa-dage-med-ekstrem-varme-i-argentina?referrer=RSS",
+     "published": "2026-12-31T00:29+00:00"
+    },
+    {
      "title": "'Sindsygt mange penge': Københavnernes affaldsgebyr betaler for undervisning med Greta Thunberg",
      "link": "https://www.bt.dk/nyheder/sindsygt-mange-penge-koebenhavnernes-affaldsgebyr-betaler-for-undervisning-med-greta-thunberg?referrer=RSS",
      "published": "2026-12-30T22:49+00:00"
@@ -645,31 +670,6 @@
      "title": "Nytår begynder med våbenhvile mellem Ukraine og Rusland",
      "link": "https://www.bt.dk/udland/nytaar-begynder-med-vaabenhvile-mellem-ukraine-og-rusland?referrer=RSS",
      "published": "2026-12-30T21:07+00:00"
-    },
-    {
-     "title": "Kvinde alvorligt kvæstet efter påkørsel ved jernbaneoverskæring",
-     "link": "https://www.bt.dk/krimi/kvinde-alvorligt-kvaestet-efter-paakoersel-ved-jernbaneoverskaering?referrer=RSS",
-     "published": "2026-12-30T20:57+00:00"
-    },
-    {
-     "title": "Amerikansk centralbank forventer flere rentestigninger i 2027",
-     "link": "https://www.bt.dk/erhverv/amerikansk-centralbank-forventer-flere-rentestigninger-i-2027?referrer=RSS",
-     "published": "2026-12-30T20:49+00:00"
-    },
-    {
-     "title": "Brandvæsen og politi rykker ud: Bygningsbrand i Ballerup",
-     "link": "https://www.bt.dk/krimi/brandvaesen-og-politi-rykker-ud-bygningsbrand-i-ballerup?referrer=RSS",
-     "published": "2026-12-30T20:40+00:00"
-    },
-    {
-     "title": "Sagesløs familiefar ramt af håndgranat: Dræbt ved en fejl",
-     "link": "https://www.bt.dk/krimi/sagesloes-familiefar-ramt-af-haandgranat-draebt-ved-en-fejl?referrer=RSS",
-     "published": "2026-12-30T20:30+00:00"
-    },
-    {
-     "title": "Alvorligt uheld: Togdrift indstillet på strækning",
-     "link": "https://www.bt.dk/trafik/alvorligt-uheld-togdrift-indstillet-paa-straekning?referrer=RSS",
-     "published": "2026-12-30T20:30+00:00"
     }
    ]
   },
@@ -679,6 +679,36 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Dommer afviser techgiganters krav i sag om ny lov i Californien",
+     "link": "https://www.bt.dk/udland/dommer-afviser-techgiganters-krav-i-sag-om-ny-lov-i-californien?referrer=RSS",
+     "published": "2026-12-31T03:34+00:00"
+    },
+    {
+     "title": "Kilder: Trump-rådgivere mødes om Iran og muligvis Cuba",
+     "link": "https://www.bt.dk/udland/kilder-trump-raadgivere-moedes-om-iran-og-muligvis-cuba?referrer=RSS",
+     "published": "2026-12-31T01:52+00:00"
+    },
+    {
+     "title": "Kameramand dræbt i droneangreb på hotel i Sudan",
+     "link": "https://www.bt.dk/udland/kameramand-draebt-i-droneangreb-paa-hotel-i-sudan?referrer=RSS",
+     "published": "2026-12-31T01:44+00:00"
+    },
+    {
+     "title": "Ekspræsident i Panama får ti års fængsel for hvidvask af penge",
+     "link": "https://www.bt.dk/udland/ekspraesident-i-panama-faar-ti-aars-faengsel-for-hvidvask-af-penge?referrer=RSS",
+     "published": "2026-12-31T00:56+00:00"
+    },
+    {
+     "title": "37 mister livet på dage med ekstrem varme i Argentina",
+     "link": "https://www.bt.dk/udland/37-mister-livet-paa-dage-med-ekstrem-varme-i-argentina?referrer=RSS",
+     "published": "2026-12-31T00:29+00:00"
+    },
+    {
+     "title": "Debutant slår rutineret spiller i dansk billard-finale",
+     "link": "https://www.bt.dk/sport/debutant-slaar-rutineret-spiller-i-dansk-billard-finale?referrer=RSS",
+     "published": "2026-12-31T00:06+00:00"
+    },
     {
      "title": "'Sindsygt mange penge': Københavnernes affaldsgebyr betaler for undervisning med Greta Thunberg",
      "link": "https://www.bt.dk/nyheder/sindsygt-mange-penge-koebenhavnernes-affaldsgebyr-betaler-for-undervisning-med-greta-thunberg?referrer=RSS",
@@ -698,36 +728,6 @@
      "title": "Dårlig opførsel indbringer superstjerne en fyreseddel i NHL",
      "link": "https://www.bt.dk/oevrig-sport/daarlig-opfoersel-indbringer-superstjerne-en-fyreseddel-i-nhl?referrer=RSS",
      "published": "2026-12-30T22:36+00:00"
-    },
-    {
-     "title": "Glemt italiener får hovedrolle i stort Liverpool-comeback",
-     "link": "https://www.bt.dk/fodbold/glemt-italiener-faar-hovedrolle-i-stort-liverpool-comeback?referrer=RSS",
-     "published": "2026-12-30T22:20+00:00"
-    },
-    {
-     "title": "Skød ekskonen ned bagfra: Ingen andre skulle have hende",
-     "link": "https://www.bt.dk/krimi/skoed-ekskonen-ned-bagfra-ingen-andre-skulle-have-hende?referrer=RSS",
-     "published": "2026-12-30T22:13+00:00"
-    },
-    {
-     "title": "Så meget tjener Sofie Linde og Joakim Ingversen",
-     "link": "https://www.bt.dk/danske-kendte/saa-meget-tjener-sofie-linde-ogjoakim-ingversen?referrer=RSS",
-     "published": "2026-12-30T21:49+00:00"
-    },
-    {
-     "title": "Putins finte kan blive Danmarks mareridt: 'Det er en tikkende bombe'",
-     "link": "https://www.bt.dk/krimi/putins-finte-kan-blive-danmarks-mareridt-det-er-en-tikkende-bombe?referrer=RSS",
-     "published": "2026-12-30T21:31+00:00"
-    },
-    {
-     "title": "Uniteds redningsmission fortsætter med ny hjemmesejr",
-     "link": "https://www.bt.dk/fodbold/uniteds-redningsmission-fortsaetter-med-ny-hjemmesejr?referrer=RSS",
-     "published": "2026-12-30T21:26+00:00"
-    },
-    {
-     "title": "Nytår begynder med våbenhvile mellem Ukraine og Rusland",
-     "link": "https://www.bt.dk/udland/nytaar-begynder-med-vaabenhvile-mellem-ukraine-og-rusland?referrer=RSS",
-     "published": "2026-12-30T21:07+00:00"
     }
    ]
   }
