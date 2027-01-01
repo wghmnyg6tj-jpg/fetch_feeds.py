@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T07:22+00:00",
+ "generated": "2027-01-01T15:56+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -7,6 +7,16 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Esbjergmotorvejen er helt åben igen efter uheld",
+     "link": "https://www.dr.dk/nyheder/seneste/uheld-spaerrer-straekning-paa-motorvej-mod-esbjerg",
+     "published": "2027-01-01T11:43+00:00"
+    },
+    {
+     "title": "Ung pige i kritisk tilstand efter påkørsel i nat",
+     "link": "https://www.dr.dk/nyheder/seneste/ung-pige-i-kritisk-tilstand-efter-paakoersel-i-nat",
+     "published": "2027-01-01T07:53+00:00"
+    },
     {
      "title": "Trump udpeger miljøchef til fungerende FN-ambassadør",
      "link": "https://www.dr.dk/nyheder/seneste/trump-udpeger-miljoechef-til-fungerende-fn-ambassadoer",
@@ -71,16 +81,6 @@
      "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
      "link": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
      "published": "2026-12-30T22:56+00:00"
-    },
-    {
-     "title": "Rødt kort kickstarter Liverpool-comeback, der ender i stor sejr",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13130018#liveblog-embed",
-     "published": "2026-12-30T22:18+00:00"
-    },
-    {
-     "title": "Crystal Palace skuffer på hjemmebane",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13129790#liveblog-embed",
-     "published": "2026-12-30T21:35+00:00"
     }
    ]
   },
@@ -91,6 +91,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Esbjergmotorvejen er helt åben igen efter uheld",
+     "link": "https://www.dr.dk/nyheder/seneste/uheld-spaerrer-straekning-paa-motorvej-mod-esbjerg",
+     "published": "2027-01-01T11:43+00:00"
+    },
+    {
+     "title": "Ung pige i kritisk tilstand efter påkørsel i nat",
+     "link": "https://www.dr.dk/nyheder/seneste/ung-pige-i-kritisk-tilstand-efter-paakoersel-i-nat",
+     "published": "2027-01-01T07:53+00:00"
+    },
+    {
      "title": "Trump udpeger miljøchef til fungerende FN-ambassadør",
      "link": "https://www.dr.dk/nyheder/seneste/trump-udpeger-miljoechef-til-fungerende-fn-ambassadoer",
      "published": "2026-12-31T21:47+00:00"
@@ -154,16 +164,6 @@
      "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
      "link": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
      "published": "2026-12-30T22:56+00:00"
-    },
-    {
-     "title": "Rødt kort kickstarter Liverpool-comeback, der ender i stor sejr",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13130018#liveblog-embed",
-     "published": "2026-12-30T22:18+00:00"
-    },
-    {
-     "title": "Crystal Palace skuffer på hjemmebane",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13129790#liveblog-embed",
-     "published": "2026-12-30T21:35+00:00"
     }
    ]
   },
@@ -173,6 +173,56 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
    "status": "ok",
    "items": [
+    {
+     "title": "Dansk webshop udsat for cyberangreb",
+     "link": "https://www.dr.dk/nyheder/indland/dansk-webshop-udsat-cyberangreb",
+     "published": "2027-01-01T15:50+00:00"
+    },
+    {
+     "title": "Drop de dårlige nytårsforsætter: Forskere har fundet ud af, hvad der får os til at holde fast",
+     "link": "https://www.dr.dk/nyheder/indland/drop-de-daarlige-nytaarsforsaetter-forskere-har-fundet-ud-af-hvad-der-faar-os-til-holde-fast",
+     "published": "2027-01-01T15:37+00:00"
+    },
+    {
+     "title": "Så stor betydning får AI, når du skal til lægen fremover",
+     "link": "https://www.dr.dk/nyheder/indland/reels/saa-stor-betydning-faar-ai-naar-du-skal-til-laegen-fremover",
+     "published": "2027-01-01T15:02+00:00"
+    },
+    {
+     "title": "Blandt Magnus’ venner i Lemvig er fritidsjobs helt normalt. I storbyerne ser det anderledes ud",
+     "link": "https://www.dr.dk/nyheder/indland/blandt-magnus-venner-i-lemvig-er-fritidsjobs-helt-normalt-i-storbyerne-ser-det-anderledes-ud",
+     "published": "2027-01-01T14:23+00:00"
+    },
+    {
+     "title": "Tandlægeformand forventer travlhed, når udsatte grupper fra nytår får gratis tandlæge",
+     "link": "https://www.dr.dk/nyheder/indland/tandlaegeformand-forventer-travlhed-naar-udsatte-grupper-fra-nytaar-faar-gratis-tandlaege",
+     "published": "2027-01-01T13:22+00:00"
+    },
+    {
+     "title": "Udenlandsk død person var ikke smittet med ebola",
+     "link": "https://www.dr.dk/nyheder/indland/udenlandsk-doed-person-var-ikke-smittet-med-ebola",
+     "published": "2027-01-01T12:44+00:00"
+    },
+    {
+     "title": "En lille bordbombe kan futte en container af: Sådan håndterer du nytårsskraldet",
+     "link": "https://www.dr.dk/nyheder/indland/en-lille-bordbombe-kan-futte-en-container-af-saadan-haandterer-du-nytaarsskraldet",
+     "published": "2027-01-01T10:44+00:00"
+    },
+    {
+     "title": "Fra i dag holder Kathrine åbent alle årets dage: 'Det er nok den helligdag, vi er mest spændte på'",
+     "link": "https://www.dr.dk/nyheder/indland/fra-i-dag-holder-kathrine-aabent-alle-aarets-dage-det-er-nok-den-helligdag-vi-er-mest-spaendte-paa",
+     "published": "2027-01-01T09:20+00:00"
+    },
+    {
+     "title": "Tip en 13'er: Kan du forudsige, hvad Mette Frederiksen taler om i år?",
+     "link": "https://www.dr.dk/nyheder/indland/tip-en-13-er-kan-du-forudsige-hvad-mette-frederiksen-taler-om-i-aar",
+     "published": "2027-01-01T08:23+00:00"
+    },
+    {
+     "title": "18 øjenskader nytårsnat - langt de fleste havde ikke beskyttelsesbriller",
+     "link": "https://www.dr.dk/nyheder/indland/18-oejenskader-nytaarsnat-langt-de-fleste-havde-ikke-beskyttelsesbriller",
+     "published": "2027-01-01T07:27+00:00"
+    },
     {
      "title": "Dreng på otte år har fået alvorlige skader i ansigtet og mistet flere fingre",
      "link": "https://www.dr.dk/nyheder/indland/paa-vej-mod-2027-foelg-med-i-livebloggen?focusId=13133870#liveblog-embed",
@@ -197,56 +247,6 @@
      "title": "Myndigheder tester for ebola efter dødsfald i Danmark",
      "link": "https://www.dr.dk/nyheder/indland/myndigheder-tester-ebola-efter-doedsfald-i-danmark",
      "published": "2026-12-31T16:41+00:00"
-    },
-    {
-     "title": "Børnene har ordet: ’Vi kan være forbilleder for de voksne’",
-     "link": "https://www.dr.dk/nyheder/indland/reels/boernene-har-ordet-vi-kan-vaere-forbilleder-de-voksne",
-     "published": "2026-12-31T16:15+00:00"
-    },
-    {
-     "title": "Kong Frederik holder nytårstale: Følg med her",
-     "link": "https://www.dr.dk/nyheder/indland/kong-frederik-holder-nytaarstale-foelg-med-her",
-     "published": "2026-12-31T16:10+00:00"
-    },
-    {
-     "title": "Vil din ven eller nabo tænde fyrværkeri i fuldskab? Sådan tager du snakken",
-     "link": "https://www.dr.dk/nyheder/indland/vil-din-ven-eller-nabo-taende-fyrvaerkeri-i-fuldskab-saadan-tager-du-snakken",
-     "published": "2026-12-31T15:47+00:00"
-    },
-    {
-     "title": "Professor afliver myten om hundes frygt for fyrværkeri",
-     "link": "https://www.dr.dk/nyheder/indland/professor-afliver-myten-om-hundes-frygt-fyrvaerkeri",
-     "published": "2026-12-31T15:05+00:00"
-    },
-    {
-     "title": "Nytårsmenuen er måske på plads, men hvad med samtalemenuen?",
-     "link": "https://www.dr.dk/nyheder/indland/nytaarsmenuen-er-maaske-paa-plads-men-hvad-med-samtalemenuen",
-     "published": "2026-12-31T14:43+00:00"
-    },
-    {
-     "title": "Nytårsfesten skulle gerne blive til fem nye venskaber",
-     "link": "https://www.dr.dk/nyheder/indland/nytaarsfesten-skulle-gerne-blive-til-fem-nye-venskaber",
-     "published": "2026-12-31T14:22+00:00"
-    },
-    {
-     "title": "Forsvaret vil slet ikke give Jonatan en chance",
-     "link": "https://www.dr.dk/nyheder/indland/reels/forsvaret-vil-slet-ikke-give-jonatan-en-chance",
-     "published": "2026-12-31T13:48+00:00"
-    },
-    {
-     "title": "Nytårsklassiker er spiseklar - men må ikke sælges",
-     "link": "https://www.dr.dk/nyheder/indland/nytaarsklassiker-er-spiseklar-men-maa-ikke-saelges",
-     "published": "2026-12-31T13:30+00:00"
-    },
-    {
-     "title": "Hvad var årets største øjeblikke i kongehuset? Stil spørgsmål til DR's kongehusredaktør",
-     "link": "https://www.dr.dk/nyheder/indland/hvad-var-aarets-stoerste-oejeblikke-i-kongehuset-stil-spoergsmaal-til-dr-s-kongehusredaktoer",
-     "published": "2026-12-31T13:30+00:00"
-    },
-    {
-     "title": "Brand raserede 33 hjem nytårsaften: 'Hvis det sker igen, mister vi alt'",
-     "link": "https://www.dr.dk/nyheder/indland/brand-raserede-33-hjem-nytaarsaften-hvis-det-sker-igen-mister-vi-alt",
-     "published": "2026-12-31T12:01+00:00"
     }
    ]
   },
@@ -256,6 +256,21 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
    "status": "ok",
    "items": [
+    {
+     "title": "Overlevende og pårørende mindes på etårsdagen for dødelig nytårsbrand",
+     "link": "https://www.dr.dk/nyheder/udland/overlevende-og-paaroerende-mindes-paa-etaarsdagen-doedelig-nytaarsbrand",
+     "published": "2027-01-01T15:42+00:00"
+    },
+    {
+     "title": "Kort pusterum i Ukraine, mens Zelenskyj langer ud efter Putin",
+     "link": "https://www.dr.dk/nyheder/udland/kort-pusterum-i-ukraine-mens-zelenskyj-langer-ud-efter-putin",
+     "published": "2027-01-01T14:22+00:00"
+    },
+    {
+     "title": "Han ‘gjorde sit bedste’, men havde oddsene imod sig",
+     "link": "https://www.dr.dk/nyheder/udland/reels/han-gjorde-sit-bedste-men-havde-oddsene-imod-sig",
+     "published": "2027-01-01T12:13+00:00"
+    },
     {
      "title": "Født i 2009 eller senere? Så må du aldrig købe cigaretter i Storbritannien",
      "link": "https://www.dr.dk/nyheder/udland/foedt-i-2009-eller-senere-saa-maa-du-aldrig-koebe-cigaretter-i-storbritannien",
@@ -315,21 +330,6 @@
      "title": "Fortiden spøger, og kriserne ramler: 2026 var udfordringernes år i flere kongehuse",
      "link": "https://www.dr.dk/nyheder/udland/fortiden-spoeger-og-kriserne-ramler-2026-var-udfordringernes-aar-i-flere-kongehuse",
      "published": "2026-12-30T20:02+00:00"
-    },
-    {
-     "title": "I dag er det 20 år siden, Saddam Hussein blev henrettet",
-     "link": "https://www.dr.dk/nyheder/udland/reels/i-dag-er-det-20-aar-siden-saddam-hussien-blev-henrettet",
-     "published": "2026-12-30T19:15+00:00"
-    },
-    {
-     "title": "Her får krigen lov til at stå uden for døren: 'Folk har lyst til at træde ind i et eventyr'",
-     "link": "https://www.dr.dk/nyheder/udland/her-faar-krigen-lov-til-staa-uden-doeren-folk-har-lyst-til-traede-ind-i-et-eventyr",
-     "published": "2026-12-30T18:31+00:00"
-    },
-    {
-     "title": "Overlever katten Larry med en hund i huset? Ansatte frygter det værste",
-     "link": "https://www.dr.dk/nyheder/udland/overlever-katten-larry-med-en-hund-i-huset-ansatte-frygter-det-vaerste",
-     "published": "2026-12-30T18:00+00:00"
     }
    ]
   },
@@ -339,6 +339,11 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/politik",
    "status": "ok",
    "items": [
+    {
+     "title": "ANALYSE Mette Frederiksen har tre hovedpiner med ind i det nye år",
+     "link": "https://www.dr.dk/nyheder/politik/analyse-mette-frederiksen-har-tre-hovedpiner-med-ind-i-det-nye-aar",
+     "published": "2027-01-01T09:55+00:00"
+    },
     {
      "title": "Største slagsmål i 2027? Analytikere kigger i spåkuglen",
      "link": "https://www.dr.dk/nyheder/politik/reels/stoerste-slagsmaal-i-2027-analytikere-kigger-i-spaakuglen",
@@ -408,11 +413,6 @@
      "title": "Ny enhed af grønlandske 'rangers' skal styrke Forsvaret",
      "link": "https://www.dr.dk/nyheder/politik/ny-enhed-af-groenlandske-rangers-skal-styrke-forsvaret",
      "published": "2026-12-26T15:09+00:00"
-    },
-    {
-     "title": "Kulturminister om ny medieombudsmand: Det var ikke min ide",
-     "link": "https://www.dr.dk/nyheder/politik/kulturminister-om-ny-medieombudsmand-det-var-ikke-min-ide",
-     "published": "2026-12-26T04:00+00:00"
     }
    ]
   },
@@ -506,54 +506,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Storklub lurer",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/italienskfodbold/sky-flere-klubber-vil-have-frendrup/11398579",
-     "published": "2027-01-01T07:09+00:00"
+     "title": "Politiet efterlyser Fritz i Brabrand",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/politiet-efterlyser-fritz-i-brabrand/11399274",
+     "published": "2027-01-01T15:38+00:00"
     },
     {
-     "title": "Louie Pérez \ner død",
-     "link": "https://ekstrabladet.dk/underholdning/udlandkendte/stod-bag-kaempehit-louie-perez-er-doed/11398981",
-     "published": "2027-01-01T07:08+00:00"
+     "title": "Porsche beslaglagt: Fører var fuld",
+     "link": "https://ekstrabladet.dk/krimi/porsche-beslaglagt-foerer-var-fuld/11399240",
+     "published": "2027-01-01T15:36+00:00"
     },
     {
-     "title": "AI-evner stikker af: \nStiger 73 procent",
-     "link": "https://ekstrabladet.dk/penge/ai-evner-dominerer-stiger-med-73-procent/11397858",
-     "published": "2027-01-01T07:06+00:00"
+     "title": "250 danskere fanget på færge",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/250-danskere-fanget-paa-faerge/11399262",
+     "published": "2027-01-01T15:24+00:00"
     },
     {
-     "title": "Overlæge: Tilskuer fik alvorlig øjenskade",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/overlaege-tilskuer-fik-alvorlig-oejenskade/11398977",
-     "published": "2027-01-01T06:37+00:00"
+     "title": "Holger Runes vanvidskontrakt: 261 millioner kroner!",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/tennis/holger-rune-faerdig-med-nike-laver-kaempe-fila-aftale/11399255",
+     "published": "2027-01-01T15:18+00:00"
     },
     {
-     "title": "Danskers vilde video gik viralt",
-     "link": "https://ekstrabladet.dk/sport/cykling/danskers-vilde-video-gik-viralt-lander-meget-heldigt/11398525",
-     "published": "2027-01-01T06:22+00:00"
+     "title": "Freddy Blak \nforlader Socialdemokratiet \nefter årtier",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/freddy-blak-forlader-socialdemokratiet-efter-aartier/11399239",
+     "published": "2027-01-01T15:13+00:00"
     },
     {
-     "title": "God form i 2027?\nSådan skal\ndu gøre",
-     "link": "https://ekstrabladet.dk/forbrug/sundhed/god-form-i-2027-saadan-kommer-du-i-gang-med-at-loebe/11397762",
-     "published": "2027-01-01T06:19+00:00"
+     "title": "Mette F. har sendt Zelenskyj de bedste nytårshilsner på vegne af Danmark",
+     "link": "https://ekstrabladet.dk/nyheder/politik/mette-f.-har-sendt-zelenskyj-de-bedste-nytaarshilsner-paa-vegne-af-danmark/11399233",
+     "published": "2027-01-01T15:07+00:00"
     },
     {
-     "title": "Tobias forsøgt dræbt med kniv:  - Jeg dør nu",
-     "link": "https://ekstrabladet.dk/krimi/brutale-drabsforsoeg-de-var-millimeter-fra-doeden/11370962",
-     "published": "2027-01-01T06:19+00:00"
+     "title": "I aften sker det for første gang",
+     "link": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/i-aften-sker-det-for-foerste-gang-isabella-til-taffel/11399137",
+     "published": "2027-01-01T14:51+00:00"
     },
     {
-     "title": "Ekspert:\nDe mest interessante\naktier i 2027",
-     "link": "https://ekstrabladet.dk/penge/ekspert-de-mest-interessante-aktier-i-2027/11386498",
-     "published": "2027-01-01T06:18+00:00"
+     "title": "Opfordrer: Giv russere lov",
+     "link": "https://ekstrabladet.dk/sport/ioc-praesident-vil-give-russere-lov-til-deltagelse/11399173",
+     "published": "2027-01-01T14:45+00:00"
     },
     {
-     "title": "Otteårig mister \nflere fingre i ulykke",
-     "link": "https://ekstrabladet.dk/krimi/otteaarig-mister-flere-fingre-i-ulykke-med-ulovligt-fyrvaerkeri/11398976",
-     "published": "2027-01-01T06:14+00:00"
+     "title": "Fængslet for knivstik nytårsnat",
+     "link": "https://ekstrabladet.dk/krimi/faengslet-for-knivstik-nytaarsnat/11399222",
+     "published": "2027-01-01T14:44+00:00"
     },
     {
-     "title": "Bygevejr med slud og sne venter i årets første weekend",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/vejret/bygevejr-med-slud-og-sne-venter-i-aarets-foerste-weekend/11398966",
-     "published": "2027-01-01T06:10+00:00"
+     "title": "Kiefer Sutherland tiltalt for vold og trusler",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/kiefer-sutherland-tiltalt-for-vold-og-trusler/11399035",
+     "published": "2027-01-01T14:39+00:00"
     }
    ]
   },
@@ -564,39 +564,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Overlæge: Tilskuer fik alvorlig øjenskade",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/overlaege-tilskuer-fik-alvorlig-oejenskade/11398977",
-     "published": "2027-01-01T06:37+00:00"
+     "title": "Politiet efterlyser Fritz i Brabrand",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/politiet-efterlyser-fritz-i-brabrand/11399274",
+     "published": "2027-01-01T15:38+00:00"
     },
     {
-     "title": "Bygevejr med slud og sne venter i årets første weekend",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/vejret/bygevejr-med-slud-og-sne-venter-i-aarets-foerste-weekend/11398966",
-     "published": "2027-01-01T06:10+00:00"
+     "title": "250 danskere fanget på færge",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/250-danskere-fanget-paa-faerge/11399262",
+     "published": "2027-01-01T15:24+00:00"
     },
     {
-     "title": "Storbritannien indfører livslangt forbud for cigaretter til unge",
-     "link": "https://ekstrabladet.dk/nyheder/politik/storbritannien-indfoerer-livslangt-forbud-for-cigaretter-til-unge/11398953",
-     "published": "2027-01-01T05:19+00:00"
+     "title": "Freddy Blak \nforlader Socialdemokratiet \nefter årtier",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/freddy-blak-forlader-socialdemokratiet-efter-aartier/11399239",
+     "published": "2027-01-01T15:13+00:00"
     },
     {
-     "title": "Zelenskyj: \n- Virkelig \nblevet et fænomen",
-     "link": "https://ekstrabladet.dk/nyheder/zelenskyj-virkelig-blevet-et-faenomen/11398938",
-     "published": "2026-12-31T22:55+00:00"
+     "title": "Mette F. har sendt Zelenskyj de bedste nytårshilsner på vegne af Danmark",
+     "link": "https://ekstrabladet.dk/nyheder/politik/mette-f.-har-sendt-zelenskyj-de-bedste-nytaarshilsner-paa-vegne-af-danmark/11399233",
+     "published": "2027-01-01T15:07+00:00"
     },
     {
-     "title": "Australsk politi slår alarm: Dødsensfarligt stof i omløb",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/australsk-politi-slaar-alarm-doedsensfarligt-stof-i-omloeb/11398055",
-     "published": "2026-12-31T22:20+00:00"
+     "title": "Danske myndigheder har ikke fundet ebola hos afdød udlænding",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/danske-myndigheder-har-ikke-fundet-ebola-hos-afdoed-udlaending/11399128",
+     "published": "2027-01-01T12:53+00:00"
     },
     {
-     "title": "Øjeblikkeligt! \nUdpeget af Trump",
-     "link": "https://ekstrabladet.dk/nyheder/donald-trump-udpeger-usas-fn-ambassadoer/11398936",
-     "published": "2026-12-31T21:22+00:00"
+     "title": "Langballe: Det kommer \nMette F til at tale om i aften",
+     "link": "https://ekstrabladet.dk/nyheder/politik/langballe-mette-f-skal-stjaele-loekkes-rampelys/11399050",
+     "published": "2027-01-01T12:40+00:00"
     },
     {
-     "title": "Klar besked til \nFrankrigs \nbefolkning",
-     "link": "https://ekstrabladet.dk/nyheder/klar-besked-til-frankrigs-befolkning/11398930",
-     "published": "2026-12-31T20:29+00:00"
+     "title": "Ukraines militær melder om seks dræbte under nytårsvåbenhvile",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/ukraines-militaer-melder-om-seks-draebte-under-nytaarsvaabenhvile/11399033",
+     "published": "2027-01-01T11:55+00:00"
+    },
+    {
+     "title": "Sundhedsministerium: Mindst 12 dræbte i Gaza nytårsdag",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/sundhedsministerium-mindst-12-draebte-i-gaza-nytaarsdag/11399085",
+     "published": "2027-01-01T11:20+00:00"
+    },
+    {
+     "title": "Syv biler i trafikuheld: Advarer mod meget glatte veje",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/syv-biler-i-trafikuheld-advarer-mod-meget-glatte-veje/11399086",
+     "published": "2027-01-01T11:10+00:00"
+    },
+    {
+     "title": "Svensk lokalpolitiker overfaldet: \nMand anholdt",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/svensk-lokalpolitiker-overfaldet-ved-sit-hjem-mand-anholdt/11398361",
+     "published": "2027-01-01T10:58+00:00"
     }
    ]
   },
@@ -607,54 +622,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Tiltale: Mænd gemte automatvåben i særlig zone i Odense",
-     "link": "https://www.bt.dk/krimi/tiltale-maend-gemte-automatvaaben-i-saerlig-zone-i-odense?referrer=RSS",
-     "published": "2027-01-01T07:18+00:00"
+     "title": "Manden bag Gucci-Helle forlader Socialdemokratiet",
+     "link": "https://www.bt.dk/politik/manden-bag-gucci-helle-forlader-socialdemokratiet?referrer=RSS",
+     "published": "2027-01-01T15:47+00:00"
     },
     {
-     "title": "Mette Frederiksen kan sætte ny dagsorden i sin nytårstale: Ét emne bliver særligt interessant",
-     "link": "https://www.bt.dk/politik/mette-frederiksen-kan-saette-ny-dagsorden-i-sin-nytaarstale-et-emne-bliver-saerligt-interessant?referrer=RSS",
-     "published": "2027-01-01T07:15+00:00"
+     "title": "Politiet efterlyser: Har du set Fritz?",
+     "link": "https://www.bt.dk/samfund/politiet-efterlyser-har-du-set-fritz?referrer=RSS",
+     "published": "2027-01-01T15:44+00:00"
     },
     {
-     "title": "Brande i nedgravede containere har krævet beredskabets tid",
-     "link": "https://www.bt.dk/krimi/brande-i-nedgravede-containere-har-kraevet-beredskabets-tid?referrer=RSS",
-     "published": "2027-01-01T07:14+00:00"
+     "title": "Trump forlader 2026 med et brag: Ny toldhammer",
+     "link": "https://www.bt.dk/udland/trump-forlader-2026-med-et-brag-ny-toldhammer?referrer=RSS",
+     "published": "2027-01-01T15:39+00:00"
     },
     {
-     "title": "Næsten halvdelen med øjenskader efter nytår var tilskuere",
-     "link": "https://www.bt.dk/samfund/naesten-halvdelen-med-oejenskader-efter-nytaar-var-tilskuere?referrer=RSS",
-     "published": "2027-01-01T07:10+00:00"
+     "title": "Mette F. har sendt Zelenskyj de bedste nytårshilsner på vegne af Danmark",
+     "link": "https://www.bt.dk/politik/mette-f-har-sendt-zelenskyj-de-bedste-nytaarshilsner-paa-vegne-af-danmark?referrer=RSS",
+     "published": "2027-01-01T15:33+00:00"
     },
     {
-     "title": "Mand stukket i halsen: Kørt på Rigshospitalet",
-     "link": "https://www.bt.dk/krimi/mand-stukket-i-halsen-koert-paa-rigshospitalet?referrer=RSS",
-     "published": "2027-01-01T06:54+00:00"
+     "title": "Næsten 300 mennesker fanget på færge",
+     "link": "https://www.bt.dk/samfund/naesten-300-mennesker-fanget-paa-faerge?referrer=RSS",
+     "published": "2027-01-01T15:14+00:00"
     },
     {
-     "title": "Brand i kolonihavehus: Afgået ved døden",
-     "link": "https://www.bt.dk/krimi/brand-i-kolonihavehus-afgaaet-ved-doeden?referrer=RSS",
-     "published": "2027-01-01T06:43+00:00"
+     "title": "Mette har talt med Zelenskyj: Godt nytår til ukrainerne",
+     "link": "https://www.bt.dk/politik/mette-har-talt-medzelenskyj-godt-nytaar-til-ukrainerne?referrer=RSS",
+     "published": "2027-01-01T15:03+00:00"
     },
     {
-     "title": "En alvorligt ramt: 18 øjenskader",
-     "link": "https://www.bt.dk/samfund/en-alvorligt-ramt-18-oejenskader?referrer=RSS",
-     "published": "2027-01-01T06:35+00:00"
+     "title": "Hollywood-skuespiller tiltalt for vold og trusler",
+     "link": "https://www.bt.dk/udland/hollywood-skuespiller-tiltalt-for-vold-og-trusler?referrer=RSS",
+     "published": "2027-01-01T15:02+00:00"
     },
     {
-     "title": "Godt nytår: Disse nye love træder i kraft i 2027",
-     "link": "https://www.bt.dk/politik/godt-nytaar-disse-nye-love-traeder-i-kraft-i-2027?referrer=RSS",
-     "published": "2027-01-01T06:02+00:00"
+     "title": "Mand nægter sig skyldig i drabsforsøg nytårsnat",
+     "link": "https://www.bt.dk/krimi/mand-naegter-sig-skyldig-i-drabsforsoeg-nytaarsnat?referrer=RSS",
+     "published": "2027-01-01T15:02+00:00"
     },
     {
-     "title": "Tandlæger forventer patienter med store behandlingsbehov",
-     "link": "https://www.bt.dk/samfund/tandlaeger-forventer-patienter-med-store-behandlingsbehov?referrer=RSS",
-     "published": "2027-01-01T06:00+00:00"
+     "title": "Politisk veteran trækker sig: 'Nyt år, ny beslutning'",
+     "link": "https://www.bt.dk/politik/politisk-veteran-traekker-sig-nyt-aar-ny-beslutning?referrer=RSS",
+     "published": "2027-01-01T14:56+00:00"
     },
     {
-     "title": "Bygevejr med slud og sne venter i årets første weekend",
-     "link": "https://www.bt.dk/samfund/bygevejr-med-slud-og-sne-venter-i-aarets-foerste-weekend?referrer=RSS",
-     "published": "2027-01-01T05:54+00:00"
+     "title": "Se videoen: Redder livet i sidste øjeblik",
+     "link": "https://www.bt.dk/udland/se-videoen-redder-livet-i-sidste-oejeblik?referrer=RSS",
+     "published": "2027-01-01T14:48+00:00"
     }
    ]
   },
@@ -665,54 +680,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Tiltale: Mænd gemte automatvåben i særlig zone i Odense",
-     "link": "https://www.bt.dk/krimi/tiltale-maend-gemte-automatvaaben-i-saerlig-zone-i-odense?referrer=RSS",
-     "published": "2027-01-01T07:18+00:00"
+     "title": "Manden bag Gucci-Helle forlader Socialdemokratiet",
+     "link": "https://www.bt.dk/politik/manden-bag-gucci-helle-forlader-socialdemokratiet?referrer=RSS",
+     "published": "2027-01-01T15:47+00:00"
     },
     {
-     "title": "Mette Frederiksen kan sætte ny dagsorden i sin nytårstale: Ét emne bliver særligt interessant",
-     "link": "https://www.bt.dk/politik/mette-frederiksen-kan-saette-ny-dagsorden-i-sin-nytaarstale-et-emne-bliver-saerligt-interessant?referrer=RSS",
-     "published": "2027-01-01T07:15+00:00"
+     "title": "Politiet efterlyser: Har du set Fritz?",
+     "link": "https://www.bt.dk/samfund/politiet-efterlyser-har-du-set-fritz?referrer=RSS",
+     "published": "2027-01-01T15:44+00:00"
     },
     {
-     "title": "Brande i nedgravede containere har krævet beredskabets tid",
-     "link": "https://www.bt.dk/krimi/brande-i-nedgravede-containere-har-kraevet-beredskabets-tid?referrer=RSS",
-     "published": "2027-01-01T07:14+00:00"
+     "title": "Trump forlader 2026 med et brag: Ny toldhammer",
+     "link": "https://www.bt.dk/udland/trump-forlader-2026-med-et-brag-ny-toldhammer?referrer=RSS",
+     "published": "2027-01-01T15:39+00:00"
     },
     {
-     "title": "Næsten halvdelen med øjenskader efter nytår var tilskuere",
-     "link": "https://www.bt.dk/samfund/naesten-halvdelen-med-oejenskader-efter-nytaar-var-tilskuere?referrer=RSS",
-     "published": "2027-01-01T07:10+00:00"
+     "title": "Mette F. har sendt Zelenskyj de bedste nytårshilsner på vegne af Danmark",
+     "link": "https://www.bt.dk/politik/mette-f-har-sendt-zelenskyj-de-bedste-nytaarshilsner-paa-vegne-af-danmark?referrer=RSS",
+     "published": "2027-01-01T15:33+00:00"
     },
     {
-     "title": "Kongehusekspert: 'Det menneskelige var den røde tråd'",
-     "link": "https://www.bt.dk/danske-kendte/kongehusekspert-det-menneskelige-var-den-roede-traad?referrer=RSS",
-     "published": "2027-01-01T07:07+00:00"
+     "title": "LIVE: Kongeparret afholder nytårskur",
+     "link": "https://www.bt.dk/royale/live-kongeparret-afholder-nytaarskur?referrer=RSS",
+     "published": "2027-01-01T15:31+00:00"
     },
     {
-     "title": "Mand stukket i halsen: Kørt på Rigshospitalet",
-     "link": "https://www.bt.dk/krimi/mand-stukket-i-halsen-koert-paa-rigshospitalet?referrer=RSS",
-     "published": "2027-01-01T06:54+00:00"
+     "title": "Van der Poel tværer konkurrenterne ud i belgisk mudder",
+     "link": "https://www.bt.dk/cykling/van-der-poel-tvaerer-konkurrenterne-ud-i-belgisk-mudder?referrer=RSS",
+     "published": "2027-01-01T15:14+00:00"
     },
     {
-     "title": "Flemming Østergaard forbereder sig på sit første år uden konen: 'Jeg har besluttet, at sorgen og savnet ikke må overskygge'",
-     "link": "https://www.bt.dk/danske-kendte/flemming-oestergaard-forbereder-sig-paa-sit-foerste-aar-uden-konen-jeg-har-besluttet-at-sorgen-og-savnet-ikke-maa-overskygge?referrer=RSS",
-     "published": "2027-01-01T06:50+00:00"
+     "title": "Næsten 300 mennesker fanget på færge",
+     "link": "https://www.bt.dk/samfund/naesten-300-mennesker-fanget-paa-faerge?referrer=RSS",
+     "published": "2027-01-01T15:14+00:00"
     },
     {
-     "title": "Brand i kolonihavehus: Afgået ved døden",
-     "link": "https://www.bt.dk/krimi/brand-i-kolonihavehus-afgaaet-ved-doeden?referrer=RSS",
-     "published": "2027-01-01T06:43+00:00"
+     "title": "Mette har talt med Zelenskyj: Godt nytår til ukrainerne",
+     "link": "https://www.bt.dk/politik/mette-har-talt-medzelenskyj-godt-nytaar-til-ukrainerne?referrer=RSS",
+     "published": "2027-01-01T15:03+00:00"
     },
     {
-     "title": "En alvorligt ramt: 18 øjenskader",
-     "link": "https://www.bt.dk/samfund/en-alvorligt-ramt-18-oejenskader?referrer=RSS",
-     "published": "2027-01-01T06:35+00:00"
+     "title": "Hollywood-skuespiller tiltalt for vold og trusler",
+     "link": "https://www.bt.dk/udland/hollywood-skuespiller-tiltalt-for-vold-og-trusler?referrer=RSS",
+     "published": "2027-01-01T15:02+00:00"
     },
     {
-     "title": "Var med i verdenshit: Louie Pérez er død",
-     "link": "https://www.bt.dk/musik/var-med-i-verdenshitlouie-perez-er-doed?referrer=RSS",
-     "published": "2027-01-01T06:27+00:00"
+     "title": "Mand nægter sig skyldig i drabsforsøg nytårsnat",
+     "link": "https://www.bt.dk/krimi/mand-naegter-sig-skyldig-i-drabsforsoeg-nytaarsnat?referrer=RSS",
+     "published": "2027-01-01T15:02+00:00"
     }
    ]
   }
