@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T19:00+00:00",
+ "generated": "2027-01-01T00:24+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -7,6 +7,16 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Trump udpeger miljøchef til fungerende FN-ambassadør",
+     "link": "https://www.dr.dk/nyheder/seneste/trump-udpeger-miljoechef-til-fungerende-fn-ambassadoer",
+     "published": "2026-12-31T21:47+00:00"
+    },
+    {
+     "title": "Kvinde i 80'erne død i lejlighedsbrand i Risskov",
+     "link": "https://www.dr.dk/nyheder/seneste/kvinde-i-80-erne-doed-i-lejlighedsbrand-i-risskov",
+     "published": "2026-12-31T21:10+00:00"
+    },
     {
      "title": "Mette Frederiksen reagerer på 'krudtkrig' i Odense",
      "link": "https://www.dr.dk/nyheder/seneste/mette-frederiksen-reagerer-paa-krudtkrig-i-odense",
@@ -71,16 +81,6 @@
      "title": "Crystal Palace skuffer på hjemmebane",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13129790#liveblog-embed",
      "published": "2026-12-30T21:35+00:00"
-    },
-    {
-     "title": "Mindst 4.400 migranter er døde eller forsvundet til søs i år",
-     "link": "https://www.dr.dk/nyheder/seneste/mindst-4-400-migranter-er-doede-eller-forsvundet-til-soes-i-aar",
-     "published": "2026-12-30T19:34+00:00"
-    },
-    {
-     "title": "Nu kører der igen tog mellem Varde og Nr. Nebel",
-     "link": "https://www.dr.dk/nyheder/seneste/faerdselsuheld-forstyrrer-togtrafikken-mellem-varde-og-nr-nebel",
-     "published": "2026-12-30T18:12+00:00"
     }
    ]
   },
@@ -91,6 +91,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trump udpeger miljøchef til fungerende FN-ambassadør",
+     "link": "https://www.dr.dk/nyheder/seneste/trump-udpeger-miljoechef-til-fungerende-fn-ambassadoer",
+     "published": "2026-12-31T21:47+00:00"
+    },
+    {
+     "title": "Kvinde i 80'erne død i lejlighedsbrand i Risskov",
+     "link": "https://www.dr.dk/nyheder/seneste/kvinde-i-80-erne-doed-i-lejlighedsbrand-i-risskov",
+     "published": "2026-12-31T21:10+00:00"
+    },
+    {
      "title": "Mette Frederiksen reagerer på 'krudtkrig' i Odense",
      "link": "https://www.dr.dk/nyheder/seneste/mette-frederiksen-reagerer-paa-krudtkrig-i-odense",
      "published": "2026-12-31T17:10+00:00"
@@ -154,16 +164,6 @@
      "title": "Crystal Palace skuffer på hjemmebane",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13129790#liveblog-embed",
      "published": "2026-12-30T21:35+00:00"
-    },
-    {
-     "title": "Mindst 4.400 migranter er døde eller forsvundet til søs i år",
-     "link": "https://www.dr.dk/nyheder/seneste/mindst-4-400-migranter-er-doede-eller-forsvundet-til-soes-i-aar",
-     "published": "2026-12-30T19:34+00:00"
-    },
-    {
-     "title": "Nu kører der igen tog mellem Varde og Nr. Nebel",
-     "link": "https://www.dr.dk/nyheder/seneste/faerdselsuheld-forstyrrer-togtrafikken-mellem-varde-og-nr-nebel",
-     "published": "2026-12-30T18:12+00:00"
     }
    ]
   },
@@ -506,54 +506,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Årets sidste sviner: Ville elske det",
-     "link": "https://ekstrabladet.dk/sport/formel_1/aarets-sidste-sviner-ville-elske-det/11398789",
-     "published": "2026-12-31T18:56+00:00"
+     "title": "Zelenskyj: \n- Virkelig \nblevet et fænomen",
+     "link": "https://ekstrabladet.dk/nyheder/zelenskyj-virkelig-blevet-et-faenomen/11398938",
+     "published": "2026-12-31T22:55+00:00"
     },
     {
-     "title": "Engell om kongens nytårstale: - Forsigtig og lidt rodet",
-     "link": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/engell-om-kongens-nytaarstale-forsigtig-og-lidt-rodet/11398919",
-     "published": "2026-12-31T18:29+00:00"
+     "title": "Australsk politi slår alarm: Dødsensfarligt stof i omløb",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/australsk-politi-slaar-alarm-doedsensfarligt-stof-i-omloeb/11398055",
+     "published": "2026-12-31T22:20+00:00"
     },
     {
-     "title": "Usædvanlige scener: \nPansrede køretøjer sat ind i \nCubas \nhovedstad",
-     "link": "https://ekstrabladet.dk/nyheder/usaedvanlige-scener-pansrede-koeretoejer-sat-ind-i-cubas-hovedstad/11398909",
-     "published": "2026-12-31T17:56+00:00"
+     "title": "Kunne ikke svømme: Jeg bad og tryglede",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/efter-doedsulykken-jeg-bad-og-tryglede/11398869",
+     "published": "2026-12-31T22:19+00:00"
     },
     {
-     "title": "Kongehuskommentator: Var det en stikpille til Trump?",
-     "link": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/kongehuskommentator-var-det-en-stikpille-til-trump/11398906",
-     "published": "2026-12-31T17:47+00:00"
+     "title": "Stephanie Salvarli raser over mandens næsepilleri: Har lyst til at slå ham ihjel",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/stephanie-salvarli-raser-over-mandens-naesepilleri-har-lyst-til-at-slaa-ham-ihjel/11398370",
+     "published": "2026-12-31T21:28+00:00"
     },
     {
-     "title": "Lig fundet i fryser: 52-årig mand fængslet",
-     "link": "https://ekstrabladet.dk/krimi/lig-fundet-i-fryser-52-aarig-mand-faengslet/11397799",
-     "published": "2026-12-31T17:44+00:00"
+     "title": "Øjeblikkeligt! \nUdpeget af Trump",
+     "link": "https://ekstrabladet.dk/nyheder/donald-trump-udpeger-usas-fn-ambassadoer/11398936",
+     "published": "2026-12-31T21:22+00:00"
     },
     {
-     "title": "Erkender: Hårdt mentalt",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/wind-erkender-har-vaeret-mentalt-haardt/11398612",
-     "published": "2026-12-31T17:12+00:00"
+     "title": "Kvinde død i lejlighedsbrand",
+     "link": "https://ekstrabladet.dk/krimi/kvinde-doed-i-lejlighedsbrand/11398933",
+     "published": "2026-12-31T20:54+00:00"
     },
     {
-     "title": "Kongen: Danmark står stærkere tilbage efter Grønland-aftale",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/kongen-danmark-staar-staerkere-tilbage-efter-groenland-aftale/11398899",
-     "published": "2026-12-31T17:10+00:00"
+     "title": "Klar besked til \nFrankrigs \nbefolkning",
+     "link": "https://ekstrabladet.dk/nyheder/klar-besked-til-frankrigs-befolkning/11398930",
+     "published": "2026-12-31T20:29+00:00"
     },
     {
-     "title": "STANDS RUSLAND",
-     "link": "https://ekstrabladet.dk/nyheder/lederen/stands-rusland/11398874",
-     "published": "2026-12-31T17:00+00:00"
+     "title": "Forfatter i ballade \nefter Seth Rogen-\nkommentar",
+     "link": "https://ekstrabladet.dk/underholdning/filmogtv/forfatter-i-ballade-efter-seth-rogen-kommentar/11398303",
+     "published": "2026-12-31T20:15+00:00"
     },
     {
-     "title": "Sammenstød nær landegrænse: MANGE dræbte",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/23-soldater-og-23-militante-draebt-i-pakistan/11398895",
-     "published": "2026-12-31T16:51+00:00"
+     "title": "Historiker \noverrasket \nover Fredes 'USA-svirp'",
+     "link": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/historiker-overrasket-over-fredes-usa-svirp/11398926",
+     "published": "2026-12-31T19:17+00:00"
     },
     {
-     "title": "Melder ud: \n26 miner fjernet",
-     "link": "https://ekstrabladet.dk/nyheder/melder-ud-26-miner-fjernet/11398866",
-     "published": "2026-12-31T16:41+00:00"
+     "title": "Kong Haakons første nytårstale: Talte ikke om sorgen",
+     "link": "https://ekstrabladet.dk/underholdning/kongelige/udenlandskekongelige/kong-haakons-foerste-nytaarstale-talte-ikke-om-sorgen/11398927",
+     "published": "2026-12-31T19:05+00:00"
     }
    ]
   },
@@ -563,6 +563,26 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Zelenskyj: \n- Virkelig \nblevet et fænomen",
+     "link": "https://ekstrabladet.dk/nyheder/zelenskyj-virkelig-blevet-et-faenomen/11398938",
+     "published": "2026-12-31T22:55+00:00"
+    },
+    {
+     "title": "Australsk politi slår alarm: Dødsensfarligt stof i omløb",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/australsk-politi-slaar-alarm-doedsensfarligt-stof-i-omloeb/11398055",
+     "published": "2026-12-31T22:20+00:00"
+    },
+    {
+     "title": "Øjeblikkeligt! \nUdpeget af Trump",
+     "link": "https://ekstrabladet.dk/nyheder/donald-trump-udpeger-usas-fn-ambassadoer/11398936",
+     "published": "2026-12-31T21:22+00:00"
+    },
+    {
+     "title": "Klar besked til \nFrankrigs \nbefolkning",
+     "link": "https://ekstrabladet.dk/nyheder/klar-besked-til-frankrigs-befolkning/11398930",
+     "published": "2026-12-31T20:29+00:00"
+    },
     {
      "title": "Usædvanlige scener: \nPansrede køretøjer sat ind i \nCubas \nhovedstad",
      "link": "https://ekstrabladet.dk/nyheder/usaedvanlige-scener-pansrede-koeretoejer-sat-ind-i-cubas-hovedstad/11398909",
@@ -592,26 +612,6 @@
      "title": "Død i Danmark \nefter rejse",
      "link": "https://ekstrabladet.dk/nyheder/samfund/doed-i-danmark-efter-rejse/11398894",
      "published": "2026-12-31T16:27+00:00"
-    },
-    {
-     "title": "Markant \nbolig-boom",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/der-var-markant-flere-boligsalg-i-2026-end-normalt/11398892",
-     "published": "2026-12-31T16:18+00:00"
-    },
-    {
-     "title": "Kæmpe udslip:\n400.000 liter olie \nfossede ud",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/kaempe-udslip-400.000-liter-olie-fossede-ud/11398167",
-     "published": "2026-12-31T16:17+00:00"
-    },
-    {
-     "title": "Putin i hård nytårs-melding: Vi vinder!",
-     "link": "https://ekstrabladet.dk/nyheder/putin-i-haard-nytaars-melding-vi-vinder/11398855",
-     "published": "2026-12-31T14:48+00:00"
-    },
-    {
-     "title": "Efter massiv kritik: Nu lukker DR's guldarkiv",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/efter-massiv-kritik-nu-lukker-drs-guldarkiv/11398808",
-     "published": "2026-12-31T13:40+00:00"
     }
    ]
   },
@@ -622,54 +622,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Vild panik: Elefant går amok",
-     "link": "https://www.bt.dk/udland/vild-panik-elefant-gaar-amok?referrer=RSS",
-     "published": "2026-12-31T17:43+00:00"
+     "title": "Trump genantænder handelskrig med Canada med forhøjet biltold",
+     "link": "https://www.bt.dk/udland/trump-genantaender-handelskrig-med-canada-med-forhoejet-biltold?referrer=RSS",
+     "published": "2027-01-01T00:10+00:00"
     },
     {
-     "title": "Kongen: Danmark står stærkere tilbage efter Grønland-aftale",
-     "link": "https://www.bt.dk/samfund/kongen-danmark-staar-staerkere-tilbage-efter-groenland-aftale?referrer=RSS",
-     "published": "2026-12-31T17:16+00:00"
+     "title": "Lejlighedsopgang evakueret efter brand",
+     "link": "https://www.bt.dk/krimi/lejlighedsopgang-evakueret-efter-brand?referrer=RSS",
+     "published": "2027-01-01T00:09+00:00"
     },
     {
-     "title": "Mette om krudtkrig: 'Grænseoverskridende rædselsfuldt'",
-     "link": "https://www.bt.dk/politik/mette-om-krudtkrig-graenseoverskridende-raedselsfuldt?referrer=RSS",
-     "published": "2026-12-31T16:54+00:00"
+     "title": "Kim Jong-un opfordrer Cuba til at forsvare sin suverænitet",
+     "link": "https://www.bt.dk/udland/kim-jong-un-opfordrer-cuba-til-at-forsvare-sin-suveraenitet?referrer=RSS",
+     "published": "2027-01-01T00:01+00:00"
     },
     {
-     "title": "Myndigheder tester for ebola efter dødsfald i Danmark",
-     "link": "https://www.bt.dk/samfund/myndigheder-tester-for-ebola-efter-doedsfald-i-danmark?referrer=RSS",
-     "published": "2026-12-31T16:48+00:00"
+     "title": "Til stede ved brand på Domkirkepladsen: Tæt på fyrværkeri-plads",
+     "link": "https://www.bt.dk/krimi/til-stede-ved-brand-paa-domkirkepladsen-taet-paa-fyrvaerkeri-plads?referrer=RSS",
+     "published": "2026-12-31T23:50+00:00"
     },
     {
-     "title": "Udenlandsk person død i Danmark: Myndigheder tester for ebola",
-     "link": "https://www.bt.dk/krimi/udenlandsk-person-doed-i-danmark-myndigheder-tester-for-ebola?referrer=RSS",
-     "published": "2026-12-31T16:24+00:00"
+     "title": "Zelenskyj kalder Ukraine for en såret løvinde i sin nytårstale",
+     "link": "https://www.bt.dk/udland/zelenskyj-kalder-ukraine-for-en-saaret-loevinde-i-sin-nytaarstale?referrer=RSS",
+     "published": "2026-12-31T23:18+00:00"
     },
     {
-     "title": "Der var markant flere boligsalg i 2026 end normalt",
-     "link": "https://www.bt.dk/samfund/der-var-markant-flere-boligsalg-i-2026-end-normalt?referrer=RSS",
-     "published": "2026-12-31T15:59+00:00"
+     "title": "Trump føler sig forskelsbehandlet: Da Obama bombede, fik han fredspris",
+     "link": "https://www.bt.dk/udland/trump-foeler-sig-forskelsbehandlet-da-obama-bombede-fik-han-fredspris?referrer=RSS",
+     "published": "2026-12-31T22:51+00:00"
     },
     {
-     "title": "Eksplosion ved idrætscenter: Fire unge sigtet efter antændelse af benzindunke",
-     "link": "https://www.bt.dk/krimi/eksplosion-ved-idraetscenter-fire-unge-sigtet-efter-antaendelse-af-benzindunke?referrer=RSS",
-     "published": "2026-12-31T15:19+00:00"
+     "title": "Eksploderer: Flere fyrværkeriforhandlere overholder ikke reglerne",
+     "link": "https://www.bt.dk/samfund/eksploderer-flere-fyrvaerkeriforhandlere-overholder-ikke-reglerne?referrer=RSS",
+     "published": "2026-12-31T22:42+00:00"
     },
     {
-     "title": "Putin i nytårstale til russerne: Sammen vil vi vinde",
-     "link": "https://www.bt.dk/udland/putin-i-nytaarstale-til-russerne-sammen-vil-vi-vinde?referrer=RSS",
-     "published": "2026-12-31T15:01+00:00"
+     "title": "Trump udpeger ny fungerende FN-ambassadør",
+     "link": "https://www.bt.dk/udland/trump-udpeger-ny-fungerende-fn-ambassadoer?referrer=RSS",
+     "published": "2026-12-31T21:54+00:00"
     },
     {
-     "title": "Endnu en techboss med dyster AI-advarsel: 'Jeg føler mig dybt rystet'",
-     "link": "https://www.bt.dk/udland/endnu-en-techboss-med-dyster-ai-advarsel-jeg-foeler-mig-dybt-rystet?referrer=RSS",
-     "published": "2026-12-31T14:42+00:00"
+     "title": "Gigantisk fyrværkerishow i aften: 'Smider alle hæmninger'",
+     "link": "https://www.bt.dk/samfund/gigantisk-fyrvaerkerishow-i-aften-smider-alle-haemninger?referrer=RSS",
+     "published": "2026-12-31T21:52+00:00"
     },
     {
-     "title": "Majbrits nytårsmenu røg på gulvet: Fik ikke en undskyldning",
-     "link": "https://www.bt.dk/samfund/majbrits-nytaarsmenu-roeg-paa-gulvet-fik-ikke-en-undskyldning?referrer=RSS",
-     "published": "2026-12-31T14:33+00:00"
+     "title": "Epsteins russiske kvinder: Fløj til Moskva og ledte efter prostituerede",
+     "link": "https://www.bt.dk/udland/epsteins-russiske-kvinder-floej-til-moskva-og-ledte-efter-prostituerede?referrer=RSS",
+     "published": "2026-12-31T21:24+00:00"
     }
    ]
   },
@@ -680,54 +680,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Bubber jubler over Kongens tale: Men én ting manglede",
-     "link": "https://www.bt.dk/danske-kendte/bubber-jubler-over-kongens-tale-men-en-ting-manglede?referrer=RSS",
-     "published": "2026-12-31T18:59+00:00"
+     "title": "Trump genantænder handelskrig med Canada med forhøjet biltold",
+     "link": "https://www.bt.dk/udland/trump-genantaender-handelskrig-med-canada-med-forhoejet-biltold?referrer=RSS",
+     "published": "2027-01-01T00:10+00:00"
     },
     {
-     "title": "Kongefamilien er taget videre",
-     "link": "https://www.bt.dk/royale/kongefamilien-er-taget-videre?referrer=RSS",
-     "published": "2026-12-31T18:50+00:00"
+     "title": "Lejlighedsopgang evakueret efter brand",
+     "link": "https://www.bt.dk/krimi/lejlighedsopgang-evakueret-efter-brand?referrer=RSS",
+     "published": "2027-01-01T00:09+00:00"
     },
     {
-     "title": "Christian Fuhlendorff besvimede pludseligt: Vågnede til grædende kone og barn",
-     "link": "https://www.bt.dk/danske-kendte/christian-fuhlendorff-besvimede-pludseligt-vaagnede-til-graedende-kone-og-barn?referrer=RSS",
-     "published": "2026-12-31T18:42+00:00"
+     "title": "Kim Jong-un opfordrer Cuba til at forsvare sin suverænitet",
+     "link": "https://www.bt.dk/udland/kim-jong-un-opfordrer-cuba-til-at-forsvare-sin-suveraenitet?referrer=RSS",
+     "published": "2027-01-01T00:01+00:00"
     },
     {
-     "title": "Janni Ree: 'Der måtte jeg fælde en tåre'",
-     "link": "https://www.bt.dk/danske-kendte/janni-ree-der-maatte-jeg-faelde-en-taare?referrer=RSS",
-     "published": "2026-12-31T18:24+00:00"
+     "title": "Til stede ved brand på Domkirkepladsen: Tæt på fyrværkeri-plads",
+     "link": "https://www.bt.dk/krimi/til-stede-ved-brand-paa-domkirkepladsen-taet-paa-fyrvaerkeri-plads?referrer=RSS",
+     "published": "2026-12-31T23:50+00:00"
     },
     {
-     "title": "Troels Mylenbergs datter om sin fars død: 'Føles meningsløst'",
-     "link": "https://www.bt.dk/danske-kendte/troels-mylenbergs-datter-om-sin-fars-doed-foeles-meningsloest?referrer=RSS",
-     "published": "2026-12-31T18:07+00:00"
+     "title": "Zelenskyj kalder Ukraine for en såret løvinde i sin nytårstale",
+     "link": "https://www.bt.dk/udland/zelenskyj-kalder-ukraine-for-en-saaret-loevinde-i-sin-nytaarstale?referrer=RSS",
+     "published": "2026-12-31T23:18+00:00"
     },
     {
-     "title": "B.T.'s redaktør efter nytårstalen: Kong Frederiks klart bedste tale - én stikpille mindede næsten om dronning Margrethe",
-     "link": "https://www.bt.dk/royale/bts-redaktoer-efter-nytaarstalen-kong-frederiks-klart-bedste-tale-en-stikpille-mindede-naesten-om-dronning-margrethe?referrer=RSS",
-     "published": "2026-12-31T17:58+00:00"
+     "title": "Trump føler sig forskelsbehandlet: Da Obama bombede, fik han fredspris",
+     "link": "https://www.bt.dk/udland/trump-foeler-sig-forskelsbehandlet-da-obama-bombede-fik-han-fredspris?referrer=RSS",
+     "published": "2026-12-31T22:51+00:00"
     },
     {
-     "title": "Vild panik: Elefant går amok",
-     "link": "https://www.bt.dk/udland/vild-panik-elefant-gaar-amok?referrer=RSS",
-     "published": "2026-12-31T17:43+00:00"
+     "title": "Eksploderer: Flere fyrværkeriforhandlere overholder ikke reglerne",
+     "link": "https://www.bt.dk/samfund/eksploderer-flere-fyrvaerkeriforhandlere-overholder-ikke-reglerne?referrer=RSS",
+     "published": "2026-12-31T22:42+00:00"
     },
     {
-     "title": "Her er retorikerens dom over kong Frederiks nytårstale: 'Mekanisk og uautentisk'",
-     "link": "https://www.bt.dk/royale/her-er-retorikerens-dom-over-kong-frederiks-nytaarstale-mekanisk-og-uautentisk?referrer=RSS",
-     "published": "2026-12-31T17:38+00:00"
+     "title": "Woody Allen om ægteskabet til sin adoptivdatter: 'Jeg er et råddent menneske'",
+     "link": "https://www.bt.dk/int-kendte/woody-allen-om-aegteskabet-til-sin-adoptivdatter-jeg-er-et-raaddent-menneske?referrer=RSS",
+     "published": "2026-12-31T22:39+00:00"
     },
     {
-     "title": "Kongen: Danmark står stærkere tilbage efter Grønland-aftale",
-     "link": "https://www.bt.dk/samfund/kongen-danmark-staar-staerkere-tilbage-efter-groenland-aftale?referrer=RSS",
-     "published": "2026-12-31T17:16+00:00"
+     "title": "Pas på de ikke bliver nappet: Nye regler fra 1. januar",
+     "link": "https://www.bt.dk/rejser/pas-paa-de-ikke-bliver-nappet-nye-regler-fra-1-januar?referrer=RSS",
+     "published": "2026-12-31T22:26+00:00"
     },
     {
-     "title": "Peter Ingemann aflyser nytårsplaner i sidste øjeblik: 'Vi trængte bare til at være alene'",
-     "link": "https://www.bt.dk/danske-kendte/peter-ingemann-aflyser-nytaarsplaner-i-sidste-oejeblik-vi-traengte-bare-til-at-vaere-alene?referrer=RSS",
-     "published": "2026-12-31T17:13+00:00"
+     "title": "B.T. genser '90-års fødselsdagen': Trist skæbne – han blev kun 59 år!",
+     "link": "https://www.bt.dk/anmeldelser/bt-genser-90-aars-foedselsdagen-trist-skaebne--han-blev-kun-59-aar?referrer=RSS",
+     "published": "2026-12-31T22:09+00:00"
     }
    ]
   }
