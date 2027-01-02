@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T02:18+00:00",
+ "generated": "2027-01-02T09:24+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -7,6 +7,11 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Dartstjernen Luke Littler stormer videre mod VM-hattrick",
+     "link": "https://www.dr.dk/sporten/seneste-sport/dartstjernen-luke-littler-stormer-videre-mod-vm-hattrick",
+     "published": "2027-01-02T05:15+00:00"
+    },
     {
      "title": "Iranske statsmedier melder om eksplosioner i Teheran",
      "link": "https://www.dr.dk/nyheder/seneste/iranske-statsmedier-melder-om-eksplosioner-i-teheran",
@@ -76,11 +81,6 @@
      "title": "Putin og Xi ønsker hinanden godt nytår og vil styrke forholdet i 2027",
      "link": "https://www.dr.dk/nyheder/seneste/putin-og-xi-oensker-hinanden-godt-nytaar-og-vil-styrke-forholdet-i-2027",
      "published": "2026-12-31T03:17+00:00"
-    },
-    {
-     "title": "Mindst 37 døde under ekstrem hedebølge med op til 55 grader i Argentina",
-     "link": "https://www.dr.dk/nyheder/seneste/mindst-37-doede-under-ekstrem-hedeboelge-med-op-til-55-grader-i-argentina",
-     "published": "2026-12-31T00:56+00:00"
     }
    ]
   },
@@ -91,6 +91,11 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dartstjernen Luke Littler stormer videre mod VM-hattrick",
+     "link": "https://www.dr.dk/sporten/seneste-sport/dartstjernen-luke-littler-stormer-videre-mod-vm-hattrick",
+     "published": "2027-01-02T05:15+00:00"
+    },
+    {
      "title": "Iranske statsmedier melder om eksplosioner i Teheran",
      "link": "https://www.dr.dk/nyheder/seneste/iranske-statsmedier-melder-om-eksplosioner-i-teheran",
      "published": "2027-01-01T22:45+00:00"
@@ -159,11 +164,6 @@
      "title": "Putin og Xi ønsker hinanden godt nytår og vil styrke forholdet i 2027",
      "link": "https://www.dr.dk/nyheder/seneste/putin-og-xi-oensker-hinanden-godt-nytaar-og-vil-styrke-forholdet-i-2027",
      "published": "2026-12-31T03:17+00:00"
-    },
-    {
-     "title": "Mindst 37 døde under ekstrem hedebølge med op til 55 grader i Argentina",
-     "link": "https://www.dr.dk/nyheder/seneste/mindst-37-doede-under-ekstrem-hedeboelge-med-op-til-55-grader-i-argentina",
-     "published": "2026-12-31T00:56+00:00"
     }
    ]
   },
@@ -173,6 +173,21 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
    "status": "ok",
    "items": [
+    {
+     "title": "Brand på tankskib er slukket, og besætning er i god behold",
+     "link": "https://www.dr.dk/nyheder/indland/brand-paa-tankskib-er-slukket-og-besaetning-er-i-god-behold",
+     "published": "2027-01-02T06:22+00:00"
+    },
+    {
+     "title": "Lægerne flytter på sig",
+     "link": "https://www.dr.dk/nyheder/indland/laegerne-flytter-paa-sig",
+     "published": "2027-01-02T05:47+00:00"
+    },
+    {
+     "title": "Besætning evakueret fra brændende tankskib ud for Hirtshals",
+     "link": "https://www.dr.dk/nyheder/indland/besaetning-evakueret-fra-braendende-tankskib-ud-hirtshals",
+     "published": "2027-01-02T04:53+00:00"
+    },
     {
      "title": "Grønlands regeringsleder gør status efter turbulent år: Sociale problemer skal adresseres",
      "link": "https://www.dr.dk/nyheder/indland/groenland/groenlands-regeringsleder-goer-status-efter-turbulent-aar-sociale-problemer-skal-adresseres",
@@ -232,21 +247,6 @@
      "title": "Tip en 13'er: Kan du forudsige, hvad Mette Frederiksen taler om i år?",
      "link": "https://www.dr.dk/nyheder/indland/tip-en-13-er-kan-du-forudsige-hvad-mette-frederiksen-taler-om-i-aar",
      "published": "2027-01-01T08:23+00:00"
-    },
-    {
-     "title": "18 øjenskader nytårsnat - langt de fleste havde ikke beskyttelsesbriller",
-     "link": "https://www.dr.dk/nyheder/indland/18-oejenskader-nytaarsnat-langt-de-fleste-havde-ikke-beskyttelsesbriller",
-     "published": "2027-01-01T07:27+00:00"
-    },
-    {
-     "title": "Dreng på otte år har fået alvorlige skader i ansigtet og mistet flere fingre",
-     "link": "https://www.dr.dk/nyheder/indland/paa-vej-mod-2027-foelg-med-i-livebloggen?focusId=13133870#liveblog-embed",
-     "published": "2027-01-01T06:24+00:00"
-    },
-    {
-     "title": "Sådan får DR rådhusklokkerne hjem i din stue",
-     "link": "https://www.dr.dk/nyheder/indland/reels/saadan-faar-dr-raadhusklokkerne-hjem-i-din-stue",
-     "published": "2027-01-01T04:32+00:00"
     }
    ]
   },
@@ -256,6 +256,36 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
    "status": "ok",
    "items": [
+    {
+     "title": "Overblik: Her er flytrafikken påvirket",
+     "link": "https://www.dr.dk/nyheder/udland/iran-lukker-sit-luftrum-efter-meldinger-eksplosioner-fra-iransk-stats-tv?focusId=13138808#liveblog-embed",
+     "published": "2027-01-02T09:20+00:00"
+    },
+    {
+     "title": "'Alle bombers moder' bruges kun meget sjældent",
+     "link": "https://www.dr.dk/nyheder/udland/iran-lukker-sit-luftrum-efter-meldinger-eksplosioner-fra-iransk-stats-tv?focusId=13138497#liveblog-embed",
+     "published": "2027-01-02T08:02+00:00"
+    },
+    {
+     "title": "USA: Iran har 'stadig mere omfattende' attentatplaner mod Trump",
+     "link": "https://www.dr.dk/nyheder/udland/iran-lukker-sit-luftrum-efter-meldinger-eksplosioner-fra-iransk-stats-tv?focusId=13138454#liveblog-embed",
+     "published": "2027-01-02T07:32+00:00"
+    },
+    {
+     "title": "Iran varsler 'knusende' modsvar",
+     "link": "https://www.dr.dk/nyheder/udland/iran-lukker-sit-luftrum-efter-meldinger-eksplosioner-fra-iransk-stats-tv?focusId=13138311#liveblog-embed",
+     "published": "2027-01-02T07:00+00:00"
+    },
+    {
+     "title": "Sådan er flytrafikken påvirket",
+     "link": "https://www.dr.dk/nyheder/udland/iran-lukker-sit-luftrum-efter-meldinger-eksplosioner-fra-iransk-stats-tv?focusId=13138299#liveblog-embed",
+     "published": "2027-01-02T06:36+00:00"
+    },
+    {
+     "title": "Flere golfstater ramt af iranske gengældelsesangreb - i Dubai med flyaflysninger til følge",
+     "link": "https://www.dr.dk/nyheder/udland/flere-golfstater-ramt-af-iranske-gengaeldelsesangreb-i-dubai-med-flyaflysninger-til-foelge",
+     "published": "2027-01-02T04:36+00:00"
+    },
     {
      "title": "DR's USA-korrespondent: Det er en meget omfattende eskalering",
      "link": "https://www.dr.dk/nyheder/udland/iran-lukker-sit-luftrum-efter-meldinger-eksplosioner-fra-iransk-stats-tv?focusId=13137757#liveblog-embed",
@@ -300,36 +330,6 @@
      "title": "Født i 2009 eller senere? Så må du aldrig købe cigaretter i Storbritannien",
      "link": "https://www.dr.dk/nyheder/udland/foedt-i-2009-eller-senere-saa-maa-du-aldrig-koebe-cigaretter-i-storbritannien",
      "published": "2027-01-01T05:20+00:00"
-    },
-    {
-     "title": "Operahuset i Sydney, Akropolis i Athen og Brandenburger Tor i Berlin: Kom med til alverdens nytårsfejringer",
-     "link": "https://www.dr.dk/nyheder/udland/operahuset-i-sydney-akropolis-i-athen-og-brandenburger-tor-i-berlin-kom-med-til-alverdens",
-     "published": "2027-01-01T03:34+00:00"
-    },
-    {
-     "title": "Lavine begraver landsby i Kashmir og koster mindst 65 mennesker livet",
-     "link": "https://www.dr.dk/nyheder/udland/lavine-begraver-landsby-i-kashmir-og-koster-mindst-65-mennesker-livet",
-     "published": "2027-01-01T03:06+00:00"
-    },
-    {
-     "title": "Trump trækker igen toldvåbnet mod Canadas bilindustri",
-     "link": "https://www.dr.dk/nyheder/udland/trump-traekker-igen-toldvaabnet-mod-canadas-bilindustri",
-     "published": "2027-01-01T01:33+00:00"
-    },
-    {
-     "title": "Nytårsvåbenhvile giver ro hos ukrainer",
-     "link": "https://www.dr.dk/nyheder/udland/reels/nytaarsvaabenhvile-giver-ro-hos-ukrainer",
-     "published": "2026-12-31T17:18+00:00"
-    },
-    {
-     "title": "Trump, Putin – og Dolly Parton? Her er årets største dramaer og skæverter i international politik",
-     "link": "https://www.dr.dk/nyheder/udland/stjerner-og-striber/trump-putin-og-dolly-parton-her-er-aarets-stoerste-dramaer-og-skaeverter-i-international-politik",
-     "published": "2026-12-31T12:46+00:00"
-    },
-    {
-     "title": "Flere europæiske tv-stationer skrotter traditionsrig nytårskoncert",
-     "link": "https://www.dr.dk/nyheder/udland/flere-europaeiske-tv-stationer-skrotter-traditionsrig-nytaarskoncert",
-     "published": "2026-12-31T12:23+00:00"
     }
    ]
   },
@@ -339,6 +339,11 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/politik",
    "status": "ok",
    "items": [
+    {
+     "title": "Statsministerens strammerkurs mod datacentre er 'sød musik' for nogen, men 'skurrer' i andres ører",
+     "link": "https://www.dr.dk/nyheder/politik/statsministerens-strammerkurs-mod-datacentre-er-soed-musik-nogen-men-skurrer-i-andres-oerer",
+     "published": "2027-01-02T06:00+00:00"
+    },
     {
      "title": "Analytiker: Bag optimismen gemmer sig en dyster analyse",
      "link": "https://www.dr.dk/nyheder/politik/reels/analytiker-bag-optimismen-gemmer-sig-en-dyster-analyse",
@@ -408,11 +413,6 @@
      "title": "81-årige Evald: Havde jeg været yngre, havde jeg skudt den",
      "link": "https://www.dr.dk/nyheder/politik/reels/81-aarige-evald-havde-jeg-vaeret-yngre-havde-jeg-skudt-den",
      "published": "2026-12-28T10:37+00:00"
-    },
-    {
-     "title": "'Vi kommer til at æde ham!': Øjeblikke 2026 vil huskes for",
-     "link": "https://www.dr.dk/nyheder/politik/reels/vi-kommer-til-aede-ham-oejeblikke-2026-vil-huskes",
-     "published": "2026-12-28T09:00+00:00"
     }
    ]
   },
@@ -506,54 +506,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Dartfænomenet Littler er klar til semifinalebrag mod navnebror",
-     "link": "https://ekstrabladet.dk/sport/dartfaenomenet-littler-er-klar-til-semifinalebrag-mod-navnebror/11399477",
-     "published": "2027-01-01T22:59+00:00"
+     "title": "Så er det officielt!",
+     "link": "https://ekstrabladet.dk/sport/haandbold/henrik-moellgaard-bliver-cheftraener-for-tth/11399616",
+     "published": "2027-01-02T09:18+00:00"
     },
     {
-     "title": "Meldinger om eksplosioner i Irans hovedstad og næststørste by",
-     "link": "https://ekstrabladet.dk/nyheder/meldinger-om-eksplosioner-i-irans-hovedstad-og-naeststoerste-by/11399481",
-     "published": "2027-01-01T22:51+00:00"
+     "title": "Farshad Kholghi chokeret og euforisk: Håber på regimets fald",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/farshad-kholghi-chokeret-og-euforisk-haaber-paa-regimets-fald/11399597",
+     "published": "2027-01-02T09:13+00:00"
     },
     {
-     "title": "Grønt lys: Landsholdsspiller flyver til Danmark",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/fcm-faar-groent-lys-kinesisk-landsholdsspiller-flyver-til-danmark/11399125",
-     "published": "2027-01-01T22:44+00:00"
+     "title": "Krig i Mellemøsten:\nOliepriserne stiger",
+     "link": "https://ekstrabladet.dk/nyheder/ekspert-hoejere-oliepriser-paa-mandag/11399614",
+     "published": "2027-01-02T09:12+00:00"
     },
     {
-     "title": "Frit udsyn: \nViaplay slipper brysterne fri",
-     "link": "https://ekstrabladet.dk/underholdning/filmogtv/bryster-paa-tv-viaplay-dropper-brystcensur/11397281",
-     "published": "2027-01-01T22:26+00:00"
+     "title": "Komplet dansk triumf",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/tennis/komplet-dansk-triumf-i-perths-utrolige-varme/11399611",
+     "published": "2027-01-02T09:04+00:00"
     },
     {
-     "title": "Ville se kvinder i bad:\nLyserød hacker \ntog røven på dem",
-     "link": "https://ekstrabladet.dk/forbrug/Teknologi/ville-se-kvinder-i-bad-lyseroed-hacker-tog-roeven-paa-dem/11399447",
-     "published": "2027-01-01T21:56+00:00"
+     "title": "Meldinger om angreb på flere amerikanske ambassader i Mellemøsten",
+     "link": "https://ekstrabladet.dk/nyheder/meldinger-om-angreb-paa-flere-amerikanske-ambassader-i-mellemoesten/11399585",
+     "published": "2027-01-02T09:04+00:00"
     },
     {
-     "title": "Zelenskyj regner med samme danske milliardstøtte i 2027",
-     "link": "https://ekstrabladet.dk/nyheder/zelenskyj-regner-med-samme-danske-milliardstoette-i-2027/11399468",
-     "published": "2027-01-01T21:45+00:00"
+     "title": "Københavns Lufthavn: Følger situationen tæt",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/koebenhavns-lufthavn-foelger-situationen-taet/11399589",
+     "published": "2027-01-02T08:29+00:00"
     },
     {
-     "title": "Teaser for dansk stjernes comeback",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/spanskfodbold/flick-teaser-for-ac-comeback/11399168",
-     "published": "2027-01-01T21:40+00:00"
+     "title": "Kylet ud af 'Paradise Hotel': - Jeg er skuffet over mig selv",
+     "link": "https://ekstrabladet.dk/underholdning/filmogtv/kylet-ud-af-paradise-hotel-jeg-er-skuffet-over-mig-selv/11398836",
+     "published": "2027-01-02T08:12+00:00"
     },
     {
-     "title": "Mindst 29 medlemmer af væbnet gruppe meldes dræbt i Colombia",
-     "link": "https://ekstrabladet.dk/nyheder/mindst-29-medlemmer-af-vaebnet-gruppe-meldes-draebt-i-colombia/11399467",
-     "published": "2027-01-01T21:32+00:00"
+     "title": "Sådan får\ndu nemt\nmaks protein",
+     "link": "https://ekstrabladet.dk/forbrug/sundhed/ekspert-saadan-faar-du-nemt-maksimal-protein/11388619",
+     "published": "2027-01-02T07:49+00:00"
     },
     {
-     "title": "Prinsesse Isabella til Ekstra Bladet: - Jeg glæder mig bestemt",
-     "link": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/prinsesse-isabella-til-ekstra-bladet-jeg-glaeder-mig-bestemt/11399388",
-     "published": "2027-01-01T21:17+00:00"
+     "title": "Bemærkelsesværdig video",
+     "link": "https://ekstrabladet.dk/sport/cykling/asgreen-hylder-joergen-leth-i-bemaerkelsesvaerdig-video/11399110",
+     "published": "2027-01-02T07:48+00:00"
     },
     {
-     "title": "Fra klassekamp til kongekors",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/nye-tider-fra-klassekamp-til-kongekors/11399408",
-     "published": "2027-01-01T21:15+00:00"
+     "title": "Her er mordernes\nbortforklaringer",
+     "link": "https://ekstrabladet.dk/krimi/hun-saa-pludselig-daemonisk-ud-her-er-mordernes-bortforklaringer/11371322",
+     "published": "2027-01-02T07:43+00:00"
     }
    ]
   },
@@ -564,54 +564,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Meldinger om eksplosioner i Irans hovedstad og næststørste by",
-     "link": "https://ekstrabladet.dk/nyheder/meldinger-om-eksplosioner-i-irans-hovedstad-og-naeststoerste-by/11399481",
-     "published": "2027-01-01T22:51+00:00"
+     "title": "Krig i Mellemøsten:\nOliepriserne stiger",
+     "link": "https://ekstrabladet.dk/nyheder/ekspert-hoejere-oliepriser-paa-mandag/11399614",
+     "published": "2027-01-02T09:12+00:00"
     },
     {
-     "title": "Zelenskyj regner med samme danske milliardstøtte i 2027",
-     "link": "https://ekstrabladet.dk/nyheder/zelenskyj-regner-med-samme-danske-milliardstoette-i-2027/11399468",
-     "published": "2027-01-01T21:45+00:00"
+     "title": "Meldinger om angreb på flere amerikanske ambassader i Mellemøsten",
+     "link": "https://ekstrabladet.dk/nyheder/meldinger-om-angreb-paa-flere-amerikanske-ambassader-i-mellemoesten/11399585",
+     "published": "2027-01-02T09:04+00:00"
     },
     {
-     "title": "Mindst 29 medlemmer af væbnet gruppe meldes dræbt i Colombia",
-     "link": "https://ekstrabladet.dk/nyheder/mindst-29-medlemmer-af-vaebnet-gruppe-meldes-draebt-i-colombia/11399467",
-     "published": "2027-01-01T21:32+00:00"
+     "title": "Københavns Lufthavn: Følger situationen tæt",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/koebenhavns-lufthavn-foelger-situationen-taet/11399589",
+     "published": "2027-01-02T08:29+00:00"
     },
     {
-     "title": "Fra klassekamp til kongekors",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/nye-tider-fra-klassekamp-til-kongekors/11399408",
-     "published": "2027-01-01T21:15+00:00"
+     "title": "Iransk stats-tv melder over 30 dræbte i angreb mod Iran",
+     "link": "https://ekstrabladet.dk/nyheder/iransk-stats-tv-melder-over-30-draebte-i-angreb-mod-iran/11399571",
+     "published": "2027-01-02T07:35+00:00"
     },
     {
-     "title": "Våbenhvile udløbet: Alarm over Ukraine",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/vaabenhvile-udloebet-alarm-over-ukraine/11399454",
-     "published": "2027-01-01T21:14+00:00"
+     "title": "Iransk statsmedie: Saeed Jalili er død",
+     "link": "https://ekstrabladet.dk/nyheder/iransk-statsmedie-saeed-jalili-er-doed/11399529",
+     "published": "2027-01-02T05:57+00:00"
     },
     {
-     "title": "Zelenskyjs tre udfordringer for 2027",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/2027-bliver-et-haardt-aar-zelenskyjs-tre-udfordringer/11398058",
-     "published": "2027-01-01T20:55+00:00"
+     "title": "Eisenkot varsler mulighed for langvarig indsats mod Iran",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/eisenkot-varsler-mulighed-for-langvarig-indsats-mod-iran/11399505",
+     "published": "2027-01-02T05:27+00:00"
     },
     {
-     "title": "Gav dem 65 timer og 32 minutter: \n'Mener I det alvorligt?'",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/gav-dem-65-timer-og-32-minutter-nu-hagler-kritikken-ned/11397984",
-     "published": "2027-01-01T19:50+00:00"
+     "title": "Demokrater vil bruge flertal til at stoppe Trumps krig mod Iran",
+     "link": "https://ekstrabladet.dk/nyheder/politik/demokrater-vil-bruge-flertal-til-at-stoppe-trumps-krig-mod-iran/11399487",
+     "published": "2027-01-02T05:26+00:00"
     },
     {
-     "title": "Brugte Novo-midler: Patienter skal have erstatning for alvorlig øjensygdom",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/brugte-novo-midler-patienter-skal-have-erstatning-for-alvorlig-oejensygdom/11399376",
-     "published": "2027-01-01T19:33+00:00"
+     "title": "Trump indkalder til pressemøde om angreb på Iran",
+     "link": "https://ekstrabladet.dk/nyheder/trump-indkalder-til-pressemoede-om-angreb-paa-iran/11399510",
+     "published": "2027-01-02T05:25+00:00"
     },
     {
-     "title": "Færge sad fast: Sejler ikke resten af dagen",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/faerge-sad-fast-sejler-ikke-resten-af-dagen/11399371",
-     "published": "2027-01-01T19:11+00:00"
+     "title": "Flere steder i Mellemøsten melder om iranske angreb",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/flere-steder-i-mellemoesten-melder-om-iranske-angreb/11399512",
+     "published": "2027-01-02T05:25+00:00"
     },
     {
-     "title": "Storbritannien trækker personale ud af Iran",
-     "link": "https://ekstrabladet.dk/nyheder/storbritannien-traekker-personale-ud-af-iran/11399355",
-     "published": "2027-01-01T19:04+00:00"
+     "title": "Minister: Kontrol af kiosker afslører grotesk meget snyd",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/minister-kontrol-af-kiosker-afsloerer-grotesk-meget-snyd/11399523",
+     "published": "2027-01-02T05:25+00:00"
     }
    ]
   },
@@ -622,54 +622,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Eisenkot varsler mulighed for langvarig indsats mod Iran",
-     "link": "https://www.bt.dk/udland/eisenkot-varsler-mulighed-for-langvarig-indsats-mod-iran?referrer=RSS",
-     "published": "2027-01-02T01:50+00:00"
+     "title": "Politiet fandt sko på havnen: Leder med vandscooter",
+     "link": "https://www.bt.dk/krimi/politiet-fandt-sko-paa-havnen-leder-med-vandscooter?referrer=RSS",
+     "published": "2027-01-02T09:14+00:00"
     },
     {
-     "title": "Trump indkalder til pressemøde om angreb på Iran",
-     "link": "https://www.bt.dk/udland/trump-indkalder-til-pressemoede-om-angreb-paa-iran?referrer=RSS",
-     "published": "2027-01-02T01:40+00:00"
+     "title": "Bæver bygger dæmning igen og igen: Kan koste ejere dyrt",
+     "link": "https://www.bt.dk/samfund/baever-bygger-daemning-igen-og-igen-kan-koste-ejere-dyrt?referrer=RSS",
+     "published": "2027-01-02T09:08+00:00"
     },
     {
-     "title": "Demokrater vil bruge flertal til at stoppe Trumps krig mod Iran",
-     "link": "https://www.bt.dk/udland/demokrater-vil-bruge-flertal-til-at-stoppe-trumps-krig-mod-iran?referrer=RSS",
-     "published": "2027-01-02T00:55+00:00"
+     "title": "Trump: Vi har forsøgt at angribe Irans øverste leder",
+     "link": "https://www.bt.dk/udland/trump-vi-har-forsoegt-at-angribe-irans-oeverste-leder?referrer=RSS",
+     "published": "2027-01-02T09:04+00:00"
     },
     {
-     "title": "Trump og Israel bekræfter stort angreb mod Iran",
-     "link": "https://www.bt.dk/udland/trump-og-israel-bekraefter-stort-angreb-mod-iran?referrer=RSS",
-     "published": "2027-01-02T00:04+00:00"
+     "title": "Iransk stats-tv melder over 30 dræbte i angreb mod Iran",
+     "link": "https://www.bt.dk/udland/iransk-stats-tv-melder-over-30-draebte-i-angreb-mod-iran?referrer=RSS",
+     "published": "2027-01-02T08:56+00:00"
     },
     {
-     "title": "USA og Israel bekræfter: Vi har angrebet Iran",
-     "link": "https://www.bt.dk/udland/usa-og-israel-bekraefter-vi-har-angrebet-iran?referrer=RSS",
-     "published": "2027-01-01T23:22+00:00"
+     "title": "Scandlines indsætter plugin-færge på Rødby-Puttgarden",
+     "link": "https://www.bt.dk/erhverv/scandlines-indsaetter-plugin-faerge-paa-roedby-puttgarden?referrer=RSS",
+     "published": "2027-01-02T08:43+00:00"
     },
     {
-     "title": "Vinterligt vejr i weekenden: Våd sne i vente",
-     "link": "https://www.bt.dk/vejret/vinterligt-vejr-i-weekenden-vaad-sne-i-vente?referrer=RSS",
-     "published": "2027-01-01T22:54+00:00"
+     "title": "Derfor angriber Trump Iran netop nu: 'Panik før lukketid'",
+     "link": "https://www.bt.dk/udland/derfor-angriber-trump-iran-netop-nu-panik-foer-lukketid?referrer=RSS",
+     "published": "2027-01-02T08:10+00:00"
     },
     {
-     "title": "Grønlands leder adresserer sociale problemer i nytårstale",
-     "link": "https://www.bt.dk/politik/groenlands-leder-adresserer-sociale-problemer-i-nytaarstale?referrer=RSS",
-     "published": "2027-01-01T22:48+00:00"
+     "title": "Drama i Nordvest: Brandmænd beskudt med fyrværkeri",
+     "link": "https://www.bt.dk/krimi/drama-i-nordvest-brandmaend-beskudt-med-fyrvaerkeri?referrer=RSS",
+     "published": "2027-01-02T07:42+00:00"
     },
     {
-     "title": "Eksplosioner i Teheran fredag aften",
-     "link": "https://www.bt.dk/udland/eksplosioner-iteheran-fredag-aften?referrer=RSS",
-     "published": "2027-01-01T22:44+00:00"
+     "title": "B.T.s internationale korrespondent: Iran har overspillet sin hånd",
+     "link": "https://www.bt.dk/udland/bts-internationale-korrespondent-iran-har-overspillet-sin-haand?referrer=RSS",
+     "published": "2027-01-02T07:28+00:00"
     },
     {
-     "title": "Jens-Frederik Nielsen melder ud: Skal tage opgør med Alkohol",
-     "link": "https://www.bt.dk/samfund/jens-frederik-nielsen-melder-ud-skal-tage-opgoer-med-alkohol?referrer=RSS",
-     "published": "2027-01-01T22:22+00:00"
+     "title": "Langt de fleste nye personbiler kørte på el i 2026",
+     "link": "https://www.bt.dk/erhverv/langt-de-fleste-nye-personbiler-koerte-paa-el-i-2026?referrer=RSS",
+     "published": "2027-01-02T06:30+00:00"
     },
     {
-     "title": "Zelenskyj regner med samme danske milliardstøtte i 2027",
-     "link": "https://www.bt.dk/udland/zelenskyj-regner-med-samme-danske-milliardstoette-i-2027?referrer=RSS",
-     "published": "2027-01-01T22:11+00:00"
+     "title": "Eisenkot og Trump varsler: 'Det kan blive en langvarig indsats'",
+     "link": "https://www.bt.dk/udland/eisenkot-og-trump-varsler-det-kan-blive-en-langvarig-indsats?referrer=RSS",
+     "published": "2027-01-02T06:27+00:00"
     }
    ]
   },
@@ -680,54 +680,54 @@
    "status": "ok",
    "items": [
     {
-     "title": "Eisenkot varsler mulighed for langvarig indsats mod Iran",
-     "link": "https://www.bt.dk/udland/eisenkot-varsler-mulighed-for-langvarig-indsats-mod-iran?referrer=RSS",
-     "published": "2027-01-02T01:50+00:00"
+     "title": "Henrik Møllgaard bliver cheftræner for TTH",
+     "link": "https://www.bt.dk/haandbold/henrik-moellgaard-bliver-cheftraener-for-tth?referrer=RSS",
+     "published": "2027-01-02T09:17+00:00"
     },
     {
-     "title": "Trump indkalder til pressemøde om angreb på Iran",
-     "link": "https://www.bt.dk/udland/trump-indkalder-til-pressemoede-om-angreb-paa-iran?referrer=RSS",
-     "published": "2027-01-02T01:40+00:00"
+     "title": "Politiet fandt sko på havnen: Leder med vandscooter",
+     "link": "https://www.bt.dk/krimi/politiet-fandt-sko-paa-havnen-leder-med-vandscooter?referrer=RSS",
+     "published": "2027-01-02T09:14+00:00"
     },
     {
-     "title": "Demokrater vil bruge flertal til at stoppe Trumps krig mod Iran",
-     "link": "https://www.bt.dk/udland/demokrater-vil-bruge-flertal-til-at-stoppe-trumps-krig-mod-iran?referrer=RSS",
-     "published": "2027-01-02T00:55+00:00"
+     "title": "Bæver bygger dæmning igen og igen: Kan koste ejere dyrt",
+     "link": "https://www.bt.dk/samfund/baever-bygger-daemning-igen-og-igen-kan-koste-ejere-dyrt?referrer=RSS",
+     "published": "2027-01-02T09:08+00:00"
     },
     {
-     "title": "Trump og Israel bekræfter stort angreb mod Iran",
-     "link": "https://www.bt.dk/udland/trump-og-israel-bekraefter-stort-angreb-mod-iran?referrer=RSS",
-     "published": "2027-01-02T00:04+00:00"
+     "title": "Trump: Vi har forsøgt at angribe Irans øverste leder",
+     "link": "https://www.bt.dk/udland/trump-vi-har-forsoegt-at-angribe-irans-oeverste-leder?referrer=RSS",
+     "published": "2027-01-02T09:04+00:00"
     },
     {
-     "title": "USA og Israel bekræfter: Vi har angrebet Iran",
-     "link": "https://www.bt.dk/udland/usa-og-israel-bekraefter-vi-har-angrebet-iran?referrer=RSS",
-     "published": "2027-01-01T23:22+00:00"
+     "title": "Iransk stats-tv melder over 30 dræbte i angreb mod Iran",
+     "link": "https://www.bt.dk/udland/iransk-stats-tv-melder-over-30-draebte-i-angreb-mod-iran?referrer=RSS",
+     "published": "2027-01-02T08:56+00:00"
     },
     {
-     "title": "Vinterligt vejr i weekenden: Våd sne i vente",
-     "link": "https://www.bt.dk/vejret/vinterligt-vejr-i-weekenden-vaad-sne-i-vente?referrer=RSS",
-     "published": "2027-01-01T22:54+00:00"
+     "title": "Rune slår verdens nummer syv og fuldender dansk sejr",
+     "link": "https://www.bt.dk/tennis/rune-slaar-verdens-nummer-syv-og-fuldender-dansk-sejr?referrer=RSS",
+     "published": "2027-01-02T08:53+00:00"
     },
     {
-     "title": "Grønlands leder adresserer sociale problemer i nytårstale",
-     "link": "https://www.bt.dk/politik/groenlands-leder-adresserer-sociale-problemer-i-nytaarstale?referrer=RSS",
-     "published": "2027-01-01T22:48+00:00"
+     "title": "Scandlines indsætter plugin-færge på Rødby-Puttgarden",
+     "link": "https://www.bt.dk/erhverv/scandlines-indsaetter-plugin-faerge-paa-roedby-puttgarden?referrer=RSS",
+     "published": "2027-01-02T08:43+00:00"
     },
     {
-     "title": "Dramatisk nytår: Justin Bieber skubber fotograf",
-     "link": "https://www.bt.dk/int-kendte/dramatisk-nytaar-justin-bieber-skubber-fotograf?referrer=RSS",
-     "published": "2027-01-01T22:45+00:00"
+     "title": "Dronning Mary bar spritny kjole til nytårskuren – kendt designer fik særligt opkald for måneder siden",
+     "link": "https://www.bt.dk/royale/dronning-mary-bar-spritny-kjole-til-nytaarskuren--kendt-designer-fik-saerligt-opkald-for-maaneder-siden?referrer=RSS",
+     "published": "2027-01-02T08:29+00:00"
     },
     {
-     "title": "Eksplosioner i Teheran fredag aften",
-     "link": "https://www.bt.dk/udland/eksplosioner-iteheran-fredag-aften?referrer=RSS",
-     "published": "2027-01-01T22:44+00:00"
+     "title": "Richard Ragnvald har aldrig været syg: 'Hemmeligheden er …'",
+     "link": "https://www.bt.dk/danske-kendte/richard-ragnvald-har-aldrig-vaeret-syg-hemmeligheden-er-?referrer=RSS",
+     "published": "2027-01-02T08:28+00:00"
     },
     {
-     "title": "Dartfænomenet Littler er klar til semifinalebrag mod navnebror",
-     "link": "https://www.bt.dk/sport/dartfaenomenet-littler-er-klar-til-semifinalebrag-mod-navnebror?referrer=RSS",
-     "published": "2027-01-01T22:33+00:00"
+     "title": "Derfor angriber Trump Iran netop nu: 'Panik før lukketid'",
+     "link": "https://www.bt.dk/udland/derfor-angriber-trump-iran-netop-nu-panik-foer-lukketid?referrer=RSS",
+     "published": "2027-01-02T08:10+00:00"
     }
    ]
   }
